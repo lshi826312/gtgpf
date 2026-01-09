@@ -1,0 +1,516 @@
+﻿Log file open, 01/09/26 17:00:44
+AppSettings: Version: 19.1.4-0+UE5
+AppSettings: CommandLine: "C:\Program Files\Epic Games\Launcher\Portal\Binaries\Win64\EpicGamesLauncher.exe" -silent -launchcontext=boot -AllowSoftwareRendering
+AppSettings: RunningCommandlet: false
+AppSettings: ForwardMessage: false
+AppSettings: ForcedRestart: false
+AppSettings: bAllowMultipleInstances: false
+AppSettings: bBootstrap: false
+AppSettings: bSilent: true
+AppSettings: bForceDeprecated: false
+AppSettings: bDoesCompiledPlatformMatch: true
+AppSettings: bIsUnattended: false
+AppSettings: bAllowFullAppTesting: false
+AppSettings: bIsExecutingAutomation: false
+AppSettings: bIsURI: false
+AppSettings: bStartedViaURI: false
+AppSettings: bCrashedRecently: false
+AppSettings: Mode: default
+LogInit: WinPlatform: User is admin: true
+LogInit: WinPlatform: Process ran as admin: false
+LogInit: WinPlatform: Process is elevated: false
+LogInit: WinPlatform: Process integrity level: Medium
+LogInit: WinPlatform: Running 64bit App: true
+LogInit: WinPlatform: Running 64bit OS: true
+LogInit: UE4ConfigsDir=C:/Users/memes/AppData/Local/EpicGamesLauncher/Saved/Config/Windows
+LogInit: UE5ConfigsDir=C:/Users/memes/AppData/Local/EpicGamesLauncher/Saved/Config/WindowsEditor
+LogStandaloneRenderer: D3D11 adapters settings:
+LogStandaloneRenderer: bAllowSoftwareRendering=true
+LogStandaloneRenderer: D3D11 adapters:
+LogStandaloneRenderer: Testing D3D11 adapter: 0. Description: 'NVIDIA GeForce RTX 4070'. VendorId: 10de. DeviceId: 2786.
+LogICUInternationalization: ICU TimeZone Detection - Raw Offset: -5:00, Platform Override: ''
+LogInit: Session CrashGUID >====================================================
+         Session CrashGUID >   UECC-Windows-AB84183A41EB9FA45F48B8B840CABCDC
+         Session CrashGUID >====================================================
+LogStandaloneRenderer:   0. 'NVIDIA GeForce RTX 4070'. Feature level: 11_1
+LogStandaloneRenderer: Testing D3D11 adapter: 1. Description: 'AMD Radeon(TM) Graphics'. VendorId: 1002. DeviceId: 164e.
+LogStandaloneRenderer:   1. 'AMD Radeon(TM) Graphics'. Feature level: 11_1
+LogStandaloneRenderer: Testing D3D11 adapter: 2. Description: 'Microsoft Basic Render Driver'. VendorId: 1414. DeviceId: 008c.
+LogStandaloneRenderer:   2. 'Microsoft Basic Render Driver'. Feature level: 11_1
+LogStandaloneRenderer: Testing D3D11 adapter: 3. Description: 'NVIDIA GeForce RTX 4070'. VendorId: 10de. DeviceId: 2786.
+LogConfig: No local boot hotfix file found at: [C:/Users/memes/AppData/Local/EpicGamesLauncher/Saved/PersistentDownloadDir/HotfixForNextBoot.txt]
+LogInit: ExecutableName: EpicGamesLauncher.exe
+LogInit: Build: 19.1.4-49337254+++UE5+Release-Distro-5.5
+LogInit: Platform=WindowsEditor
+LogInit: MachineId=7fbf3c474efec815d00010a05ae2326e
+LogInit: DeviceId=
+LogInit: Engine Version: 5.5.4-0+UE5
+LogInit: Compatible Engine Version: 5.5.0-0+UE5
+LogInit: Net CL: 0
+LogInit: OS: Windows 11 (25H2) [10.0.26200.7462] (), CPU: AMD Ryzen 7 7800X3D 8-Core Processor           , GPU: NVIDIA GeForce RTX 4070
+LogInit: Compiled (64-bit): Dec 16 2025 18:49:03
+LogInit: Architecture: x64
+LogInit: Compiled with Visual C++: 19.38.33130.00
+LogInit: Build Configuration: Shipping
+LogInit: Branch Name: UE5
+LogInit: Command Line: "C:\Program Files\Epic Games\Launcher\Portal\Binaries\Win64\EpicGamesLauncher.exe" -silent -launchcontext=boot -AllowSoftwareRendering -SaveToUserDir -Messaging -enablehighdpi
+LogInit: Base Directory: C:/Program Files/Epic Games/Launcher/Portal/Binaries/Win64/
+LogInit: Allocator: Binned2
+LogInit: Installed Engine Build: 1
+LogInit: This binary is optimized with LTO: no, PGO: no, instrumented for PGO data collection: no
+LogInit: Presizing for max 100000 objects, including 0 objects not considered by GC.
+LogInit: Object subsystem initialized
+LogStandaloneRenderer:   3. 'NVIDIA GeForce RTX 4070'. Feature level: 11_1
+LogStandaloneRenderer: Selected D3D11 Description: 'NVIDIA GeForce RTX 4070'. VendorId: 10de. DeviceId: 2786.
+LogWindows: Attached monitors:
+LogWindows:     resolution: 2560x1440, work area: (0, 0) -> (2560, 1392), device: '\\.\DISPLAY1' [PRIMARY]
+LogWindows:     resolution: 2560x1440, work area: (-2560, 77) -> (0, 1469), device: '\\.\DISPLAY2'
+LogWindows: Found 2 attached monitors.
+LogWindows: Gathering driver information using Windows Setup API
+LogConfig: Applying CVar settings from Section [ConsoleVariables] File [Engine]
+[2026.01.09-22.00.44:713][  0]LogConfig: Set CVar [[memory.MemoryPressureCriticalThresholdMB:512]]
+[2026.01.09-22.00.44:716][  0]LogInit: Computer: LARRYPC
+[2026.01.09-22.00.44:716][  0]LogInit: User: memes
+[2026.01.09-22.00.44:717][  0]LogInit: CPU Page size=4096, Cores=8
+[2026.01.09-22.00.44:717][  0]LogInit: High frequency timer resolution =10.000000 MHz
+[2026.01.09-22.00.44:891][  0]LogMemory: Memory total: Physical=31.1GB (32GB approx) Virtual=38.1GB
+[2026.01.09-22.00.44:891][  0]LogMemory: Platform Memory Stats for WindowsEditor
+[2026.01.09-22.00.44:891][  0]LogMemory: Process Physical Memory: 66.04 MB used, 66.82 MB peak
+[2026.01.09-22.00.44:891][  0]LogMemory: Process Virtual Memory: 126.30 MB used, 126.30 MB peak
+[2026.01.09-22.00.44:891][  0]LogMemory: Physical Memory: 16721.79 MB used,  15128.20 MB free, 31849.98 MB total
+[2026.01.09-22.00.44:892][  0]LogMemory: Virtual Memory: 22391.15 MB used,  16626.83 MB free, 39017.98 MB total
+[2026.01.09-22.00.44:925][  0]LogAssetRegistry: FAssetRegistry took 0.0011 seconds to start up
+[2026.01.09-22.00.44:928][  0]LogUObjectArray: 1497 objects as part of root set at end of initial load.
+[2026.01.09-22.00.44:928][  0]LogUObjectArray: CloseDisregardForGC: 0/0 objects in disregard for GC pool
+[2026.01.09-22.00.44:934][  0]LogInit: Using OS detected language (en-US).
+[2026.01.09-22.00.44:934][  0]LogInit: Using OS detected locale (en-US).
+[2026.01.09-22.00.44:943][  0]LogTextLocalizationManager: No specific localization for 'en-US' exists, so 'en' will be used for the language.
+[2026.01.09-22.00.44:944][  0]LogInit: Using OS detected language (en-US).
+[2026.01.09-22.00.44:944][  0]LogInit: Using OS detected locale (en-US).
+[2026.01.09-22.00.44:944][  0]LogTextLocalizationManager: No specific localization for 'en-US' exists, so 'en' will be used for the language.
+[2026.01.09-22.00.44:952][  0]LogPackageLocalizationCache: Processed 2 localized package path(s) for 1 prioritized culture(s) in 0.000097 seconds
+[2026.01.09-22.00.45:036][  0]LogInit: Using libcurl 8.4.0
+[2026.01.09-22.00.45:036][  0]LogInit:  - built for Windows
+[2026.01.09-22.00.45:036][  0]LogInit:  - supports SSL with OpenSSL/1.1.1t
+[2026.01.09-22.00.45:036][  0]LogInit:  - supports HTTP deflate (compression) using libz 1.3
+[2026.01.09-22.00.45:036][  0]LogInit:  - other features:
+[2026.01.09-22.00.45:037][  0]LogInit:      CURL_VERSION_SSL
+[2026.01.09-22.00.45:037][  0]LogInit:      CURL_VERSION_LIBZ
+[2026.01.09-22.00.45:037][  0]LogInit:      CURL_VERSION_IPV6
+[2026.01.09-22.00.45:037][  0]LogInit:      CURL_VERSION_ASYNCHDNS
+[2026.01.09-22.00.45:037][  0]LogInit:      CURL_VERSION_LARGEFILE
+[2026.01.09-22.00.45:037][  0]LogInit:      CURL_VERSION_HTTP2
+[2026.01.09-22.00.45:037][  0]LogInit:  CurlRequestOptions (configurable via config and command line):
+[2026.01.09-22.00.45:037][  0]LogInit:  - bVerifyPeer = true  - Libcurl will verify peer certificate
+[2026.01.09-22.00.45:037][  0]LogInit:  - bUseHttpProxy = false  - Libcurl will NOT use HTTP proxy
+[2026.01.09-22.00.45:037][  0]LogInit:  - bDontReuseConnections = false  - Libcurl will reuse connections
+[2026.01.09-22.00.45:037][  0]LogInit:  - MaxHostConnections = 0  - Libcurl will NOT limit the number of connections to a host
+[2026.01.09-22.00.45:037][  0]LogInit:  - LocalHostAddr = Default
+[2026.01.09-22.00.45:037][  0]LogInit:  - BufferSize = 524288
+[2026.01.09-22.00.45:037][  0]LogInit: CreateHttpThread using FCurlMultiPollEventLoopHttpThread
+[2026.01.09-22.00.45:037][  0]LogInit: Creating http thread with maximum 2147483647 concurrent requests
+[2026.01.09-22.00.45:059][  0]LogAnalytics: Display: [UnrealEngineLauncher.Release] APIServer = https://datarouter.ol.epicgames.comdatarouter/api/v1/public/data. AppVersion = 19.1.4-0+UE5
+[2026.01.09-22.00.45:059][  0]LogAnalytics: Display: [UnrealEngineLauncher.Release] APIServer = https://api.epicgames.dev/telemetry/data. AppVersion = 19.1.4-0+UE5
+[2026.01.09-22.00.45:178][  0]LogWebBrowser: Loaded CEF3 version 90.6.7.2358 from C:/Program Files/Epic Games/Launcher/Engine/Binaries/ThirdParty/CEF3/Win64
+[2026.01.09-22.00.45:194][  0]LogCEFBrowser: CEF GPU acceleration enabled
+[2026.01.09-22.00.45:407][  0]LogWindowsTextInputMethodSystem: Available input methods:
+[2026.01.09-22.00.45:407][  0]LogWindowsTextInputMethodSystem:   - English (United States) - (Keyboard).
+[2026.01.09-22.00.45:407][  0]LogWindowsTextInputMethodSystem:   - English (United States) - Touch Input Correction (TSF IME).
+[2026.01.09-22.00.45:407][  0]LogWindowsTextInputMethodSystem: Activated input method: English (United States) - (Keyboard).
+[2026.01.09-22.00.45:488][  0]LogSlate: Using FreeType 2.10.0
+[2026.01.09-22.00.45:508][  0]LogSlate: SlateFontServices - WITH_FREETYPE: 1, WITH_HARFBUZZ: 1
+[2026.01.09-22.00.45:559][  0]LogSlate: New Slate User Created. Platform User Id 0, User Index 0, Is Virtual User: 0
+[2026.01.09-22.00.45:559][  0]LogSlate: Slate User Registered.  User Index 0, Is Virtual User: 0
+[2026.01.09-22.00.45:917][  0]Portal: Constructing App Data Access Layer
+[2026.01.09-22.00.45:918][  0]LogBuildInfoRepository: Using LauncherLabel Live-Jonesy
+[2026.01.09-22.00.45:925][  0]LogEmsContentProvider: FindBackupEmsFiles - Found 314 Ems files from C:/Program Files/Epic Games/Launcher/Portal/SysFiles/
+[2026.01.09-22.00.45:933][  0]LogEmsContentProvider: InitializeEmsFiles - Forced Prime: 0, Empty Dir: 0, Manifest Invalid: 0
+[2026.01.09-22.00.45:944][  0]LogEmsContentProvider: EnumerateFileSet - Initialised the content map with 327 current and 0 local files
+[2026.01.09-22.00.45:944][  0]LogEmsContentProvider: Warning: RestoreMissingEmsFiles - Mismatch in file count. Content map: 327 files, Manifest: 331 files
+[2026.01.09-22.00.45:944][  0]LogEmsContentProvider: Warning: RestoreMissingEmsFiles - Restore of EA/EAappInstaller.exe declined. The file was not found in EMS backup.
+[2026.01.09-22.00.45:944][  0]LogEmsContentProvider: Warning: RestoreMissingEmsFiles - Restore of Origin/Autorun/ThinSetup.json declined. The file was not found in EMS backup.
+[2026.01.09-22.00.45:944][  0]LogEmsContentProvider: Warning: RestoreMissingEmsFiles - Restore of Origin/OriginThinSetup.exe declined. The file was not found in EMS backup.
+[2026.01.09-22.00.45:944][  0]LogEmsContentProvider: Warning: RestoreMissingEmsFiles - Restore of UbisoftConnect/UbisoftConnectInstaller.exe declined. The file was not found in EMS backup.
+[2026.01.09-22.00.46:220][  0]LogSelfUpdateService: Initialising for EpicGamesLauncher:EpicGamesLauncher:EpicGamesLauncher:19.1.4-49337254+++UE5+Release-Distro-5.5-Windows.
+[2026.01.09-22.00.46:220][  0]LogStreaming: Warning: Failed to read file 'C:/ProgramData/Epic/EpicGamesLauncher/Data/LauncherUpdate.manifest' error.
+[2026.01.09-22.00.46:221][  0]SetEpicOverlayLocation: EOSH is installed and OverlayInstallSupported found, skipping setting OverlayPath
+[2026.01.09-22.00.46:221][  0]LogOverlayUpdater: FEpicOverlayUpdater::Initialize Overlay Ownership: EOSH Overlay path: C:\Program Files (x86)\Epic Games\Epic Online Services\managedArtifacts\98bc04bc842e4906993fd6d6644ffb8d EOS Installed State: True
+[2026.01.09-22.00.46:227][  0]LogBuildNotificationRepository: Warning: Image path for notification toast EGS_LOGIN_CTA is not set or incorrect. Default image will be used.
+[2026.01.09-22.00.46:234][  0]WinReg: Registry key: SOFTWARE\Epic Games\EOS/ModSdkAppToCheck already set to value: EpicGamesLauncher.exe
+[2026.01.09-22.00.46:234][  0]WinReg: Registry key: SOFTWARE\Epic Games\EOS/ModSdkCommand already set to value: C:/Program Files/Epic Games/Launcher/Portal/Binaries/Win64/EpicGamesLauncher.exe
+[2026.01.09-22.00.46:234][  0]WinReg: Registry key: SOFTWARE\Epic Games\EOS/ModSdkArguments already set to value: -ApplicationMode=ModSdk
+[2026.01.09-22.00.46:234][  0]WinReg: Registry key: SOFTWARE\Epic Games\EOS/ModSdkMetadataDir already set to value: C:/ProgramData/Epic/EpicGamesLauncher/Data/Manifests
+[2026.01.09-22.00.46:249][  0]LogGeForceNowManager: GeForceNow SDK initialized: 1
+[2026.01.09-22.00.46:249][  0]LogGeForceNowManager: GeForceNow SDK is running in cloud state: false
+[2026.01.09-22.00.46:249][  0]Portal: Constructing App Domain Layer
+[2026.01.09-22.00.46:258][  0]LogInit: Startup::ClearAllChecks
+[2026.01.09-22.00.46:260][  0]FAccountService::AutoSignIn
+[2026.01.09-22.00.46:260][  0]LogOnlineIdentity: OSS: Sending Login request. url=https://account-public-service-prod03.ol.epicgames.com/account, type=refresh, id=[REDACTED]
+[2026.01.09-22.00.46:310][  0]LogWebBrowser: Registering ContextId=TEMP.
+[2026.01.09-22.00.46:310][  0]LogCommunityPortalOSS: FCommunityPortalOSSImpl::InitialiseOSS
+[2026.01.09-22.00.46:314][  0]LogSelfUpdateService: ExecuteEpicGamesUpdater: Executing: "C:/Program Files/Epic Games/Launcher/Portal/Binaries/Win64/EpicGamesUpdater.exe" queryinstallation
+[2026.01.09-22.00.46:329][  0]LogSelfUpdateService: ExecuteEpicGamesUpdater: "C:/Program Files/Epic Games/Launcher/Portal/Binaries/Win64/EpicGamesUpdater.exe" queryinstallation - SUCCESS.
+[2026.01.09-22.00.46:345][  0]FCommunityPortalWinPlatform::GetApplicationPerformanceState failed not supported [Err:87]
+[2026.01.09-22.00.46:347][  0]LogCommunityPortalAppManager: FCommunityPortalEnumerateInstalledRunnable: Discovered 2 item files.
+[2026.01.09-22.00.46:356][  0]LogEOSInstallService: Detected valid EOS installation at path C:\Program Files (x86)\Epic Games\Epic Online Services\service\EpicOnlineServicesHost.exe.
+[2026.01.09-22.00.46:356][  0]LogEOSInstallService: EOS detected during initialization: true.
+[2026.01.09-22.00.46:356][  0]LogEOSMessageService: Error: Unable to find port.
+[2026.01.09-22.00.46:357][  0]LogSelfUpdateService: ExecuteEpicGamesUpdater: Executing: "C:/Program Files/Epic Games/Launcher/Portal/Binaries/Win64/EpicGamesUpdater.exe" queryinstallation
+[2026.01.09-22.00.46:362][  0]LogCommunityPortalAppManager: FCommunityPortalEnumerateInstalledRunnable: Loaded 2 sidecars in 0.0 secs
+[2026.01.09-22.00.46:362][  0]Manifest Check: 0x000001B6C7FE90C0 38e211ced4e448a5a653a8d1e13fef18:27556e7cd968479daee8cc7bd77aebdd:575efd0b5dd54429b035ffc8fe2d36d0:1.1.2809676 CPAM Line: 3846 Desc: HandleInstalledManifestReceived 
+[2026.01.09-22.00.46:362][  0]LogCommunityPortalAppManager: FCommunityPortalAppManagerImpl: Found Installed Manifest for 38e211ced4e448a5a653a8d1e13fef18:27556e7cd968479daee8cc7bd77aebdd:575efd0b5dd54429b035ffc8fe2d36d0:1.1.2809676
+[2026.01.09-22.00.46:362][  0]LogCommunityPortalAppManager: FCommunityPortalAppManagerImpl: Keeping discovered manifest
+[2026.01.09-22.00.46:362][  0]Manifest Check: 0x000001B6C7FE9200 fn:4fe75bbc5a674f4f9b356b5c90567da5:Fortnite:++Fortnite+Release-39.20-CL-49564179-Windows CPAM Line: 3846 Desc: HandleInstalledManifestReceived 
+[2026.01.09-22.00.46:363][  0]LogCommunityPortalAppManager: FCommunityPortalAppManagerImpl: Found Installed Manifest for fn:4fe75bbc5a674f4f9b356b5c90567da5:Fortnite:++Fortnite+Release-39.20-CL-49564179-Windows
+[2026.01.09-22.00.46:363][  0]LogCommunityPortalAppManager: FCommunityPortalAppManagerImpl: Keeping discovered manifest
+[2026.01.09-22.00.46:369][  0]LogSelfUpdateService: ExecuteEpicGamesUpdater: "C:/Program Files/Epic Games/Launcher/Portal/Binaries/Win64/EpicGamesUpdater.exe" queryinstallation - SUCCESS.
+[2026.01.09-22.00.46:370][  0]Portal: Constructing App SysTrayPresentation Layer
+[2026.01.09-22.00.46:372][  0]Portal: Constructing App System Tray UI Layer
+[2026.01.09-22.00.46:374][  1]LogInit: Error: WinPlatform::FixLauncherInstallDirectoryPermissions: SetNamedSecurityInfo failed with 5. Could not set new DACL on the directory.
+[2026.01.09-22.00.46:385][  1]LogEOSMessageService: Error: Unable to find port.
+[2026.01.09-22.00.46:409][  1]LogSelfUpdateService: ExecuteEpicGamesUpdater: Executing: "C:/Program Files/Epic Games/Launcher/Portal/Binaries/Win64/EpicGamesUpdater.exe" queryinstallation
+[2026.01.09-22.00.46:422][  1]LogSelfUpdateService: ExecuteEpicGamesUpdater: "C:/Program Files/Epic Games/Launcher/Portal/Binaries/Win64/EpicGamesUpdater.exe" queryinstallation - SUCCESS.
+[2026.01.09-22.00.46:431][  2]LogEOSMessageService: Error: Unable to find port.
+[2026.01.09-22.00.46:531][  5]FAccountService::OnLoginComplete - 0 TRUE 7516d08efb7a43cb973c0366e8eaaef1 
+[2026.01.09-22.00.46:532][  5]Portal: Constructing User Data Access Layer
+[2026.01.09-22.00.46:532][  5]Portal: Constructing User Domain Layer
+[2026.01.09-22.00.46:555][  5]LogWebBrowser: Registering ContextId=userdomain.
+[2026.01.09-22.00.46:575][  5]LogPortalCatalog: Error: FItemRepository(poodle)::RequestById(dd13a9fbb44f44368d973c9521cfb0d1) - Request for Item unfulfilled because neither an enumeration has happened or on demand mode been enabled.
+[2026.01.09-22.00.46:575][  5]LogPortalCatalog: Error: FItemRepository(poodle)::RequestById(22b3fe13958b41a8b8c60d1d1a2d43f4) - Request for Item unfulfilled because neither an enumeration has happened or on demand mode been enabled.
+[2026.01.09-22.00.46:575][  5]LogPortalCatalog: Error: FItemRepository(poodle)::RequestById(74a25acdf6f2400797f34e51295fb023) - Request for Item unfulfilled because neither an enumeration has happened or on demand mode been enabled.
+[2026.01.09-22.00.46:575][  5]LogPortalCatalog: Error: FItemRepository(poodle)::RequestById(f73ce1191a0a4abea23fb07451653451) - Request for Item unfulfilled because neither an enumeration has happened or on demand mode been enabled.
+[2026.01.09-22.00.46:575][  5]LogPortalCatalog: Error: FItemRepository(poodle)::RequestById(7bfa8b7a676841e6b48023913aad1794) - Request for Item unfulfilled because neither an enumeration has happened or on demand mode been enabled.
+[2026.01.09-22.00.46:575][  5]LogPortalCatalog: Error: FItemRepository(poodle)::RequestById(9d11e621f1774e20ab41e077dcfc6726) - Request for Item unfulfilled because neither an enumeration has happened or on demand mode been enabled.
+[2026.01.09-22.00.46:575][  5]LogPortalCatalog: Error: FItemRepository(poodle)::RequestById(efdbab32fbd34792b47acdab4a544e15) - Request for Item unfulfilled because neither an enumeration has happened or on demand mode been enabled.
+[2026.01.09-22.00.46:575][  5]LogPortalCatalog: Error: FItemRepository(poodle)::RequestById(03f89c46c900491c8909d4bcef28898f) - Request for Item unfulfilled because neither an enumeration has happened or on demand mode been enabled.
+[2026.01.09-22.00.46:575][  5]LogPortalCatalog: Error: FItemRepository(poodle)::RequestById(853e1fab9e8e4981b68b44702cd4de51) - Request for Item unfulfilled because neither an enumeration has happened or on demand mode been enabled.
+[2026.01.09-22.00.46:575][  5]LogPortalCatalog: Error: FItemRepository(poodle)::RequestById(314f1e0b8aea49d98eb1e25454cf4488) - Request for Item unfulfilled because neither an enumeration has happened or on demand mode been enabled.
+[2026.01.09-22.00.46:575][  5]LogPortalCatalog: Error: FItemRepository(poodle)::RequestById(0912834051454acc91da3cb2c0bf232b) - Request for Item unfulfilled because neither an enumeration has happened or on demand mode been enabled.
+[2026.01.09-22.00.46:575][  5]LogPortalCatalog: Error: FItemRepository(poodle)::RequestById(1c95a571bdbe4d5790989ed9d81aecba) - Request for Item unfulfilled because neither an enumeration has happened or on demand mode been enabled.
+[2026.01.09-22.00.46:575][  5]LogPortalCatalog: Error: FItemRepository(poodle)::RequestById(1e19a8b901364ba58898dc84db51bb96) - Request for Item unfulfilled because neither an enumeration has happened or on demand mode been enabled.
+[2026.01.09-22.00.46:576][  5]LogPortalCatalog: Error: FItemRepository(poodle)::RequestById(a53695de856d489ba26b9ee240fc0769) - Request for Item unfulfilled because neither an enumeration has happened or on demand mode been enabled.
+[2026.01.09-22.00.46:576][  5]LogPortalCatalog: Error: FItemRepository(poodle)::RequestById(b0d851f9651b4a5888922123563bfbd1) - Request for Item unfulfilled because neither an enumeration has happened or on demand mode been enabled.
+[2026.01.09-22.00.46:576][  5]LogPortalCatalog: Error: FItemRepository(poodle)::RequestById(35ef1f5f526c4db6a6894794cf0b5e0f) - Request for Item unfulfilled because neither an enumeration has happened or on demand mode been enabled.
+[2026.01.09-22.00.46:576][  5]LogPortalCatalog: Error: FItemRepository(poodle)::RequestById(7cdcc11febb24c7a89058580d7d35d95) - Request for Item unfulfilled because neither an enumeration has happened or on demand mode been enabled.
+[2026.01.09-22.00.46:576][  5]LogPortalCatalog: Error: FItemRepository(poodle)::RequestById(9f36fa5c0acd4392b903e622a8339de0) - Request for Item unfulfilled because neither an enumeration has happened or on demand mode been enabled.
+[2026.01.09-22.00.46:576][  5]LogPortalCatalog: Error: FItemRepository(poodle)::RequestById(20c1539905fd466b8b821ce48f8b8c95) - Request for Item unfulfilled because neither an enumeration has happened or on demand mode been enabled.
+[2026.01.09-22.00.46:576][  5]LogPortalCatalog: Error: FItemRepository(poodle)::RequestById(388bd31c3dec4df8b525fc4405bae616) - Request for Item unfulfilled because neither an enumeration has happened or on demand mode been enabled.
+[2026.01.09-22.00.46:576][  5]LogPortalCatalog: Error: FItemRepository(poodle)::RequestById(ba03e8dfc19e45b1a370f07ed399c887) - Request for Item unfulfilled because neither an enumeration has happened or on demand mode been enabled.
+[2026.01.09-22.00.46:576][  5]LogPortalCatalog: Error: FItemRepository(poodle)::RequestById(1b576785bf00473daa66eb078a57a32e) - Request for Item unfulfilled because neither an enumeration has happened or on demand mode been enabled.
+[2026.01.09-22.00.46:576][  5]LogPortalCatalog: Error: FItemRepository(poodle)::RequestById(60da1f4fc5c6425e8d528919af40459a) - Request for Item unfulfilled because neither an enumeration has happened or on demand mode been enabled.
+[2026.01.09-22.00.46:576][  5]LogPortalCatalog: Error: FItemRepository(poodle)::RequestById(db2ac028dc1844f0a6ef62f9c5daee42) - Request for Item unfulfilled because neither an enumeration has happened or on demand mode been enabled.
+[2026.01.09-22.00.46:576][  5]LogPortalCatalog: Error: FItemRepository(poodle)::RequestById(a0230f273974460c8b5f7975350d20f1) - Request for Item unfulfilled because neither an enumeration has happened or on demand mode been enabled.
+[2026.01.09-22.00.46:576][  5]LogPortalCatalog: Error: FItemRepository(poodle)::RequestById(a6e024a657f84d4b976e5d7990c81bce) - Request for Item unfulfilled because neither an enumeration has happened or on demand mode been enabled.
+[2026.01.09-22.00.46:576][  5]LogPortalCatalog: Error: FItemRepository(poodle)::RequestById(7b443be3671842eeb181cc61facfe301) - Request for Item unfulfilled because neither an enumeration has happened or on demand mode been enabled.
+[2026.01.09-22.00.46:576][  5]LogPortalCatalog: Error: FItemRepository(ecc92c9d225843f5827847052fb9f5f3)::RequestById(fda5b658444f4e0388c1104c805712fc) - Request for Item unfulfilled because neither an enumeration has happened or on demand mode been enabled.
+[2026.01.09-22.00.46:576][  5]LogPortalCatalog: Error: FItemRepository(ecc92c9d225843f5827847052fb9f5f3)::RequestById(98649c22919d4cc0acebeb5281b46080) - Request for Item unfulfilled because neither an enumeration has happened or on demand mode been enabled.
+[2026.01.09-22.00.46:577][  5]LogPortalCatalog: Error: FItemRepository(ecc92c9d225843f5827847052fb9f5f3)::RequestById(9d08bd6804194209b3c4817995e3f494) - Request for Item unfulfilled because neither an enumeration has happened or on demand mode been enabled.
+[2026.01.09-22.00.46:577][  5]LogPortalCatalog: Error: FItemRepository(ecc92c9d225843f5827847052fb9f5f3)::RequestById(2d7bb152d977459eaf22a6ee405ad093) - Request for Item unfulfilled because neither an enumeration has happened or on demand mode been enabled.
+[2026.01.09-22.00.46:577][  5]LogRunningAppPresenceHandler: Display: No foreground apps with monitored presence: clearing override presence
+[2026.01.09-22.00.46:577][  5]LogInit: WinSock: version 1.1 (2.2), MaxSocks=32767, MaxUdp=65467
+[2026.01.09-22.00.46:585][  5]Portal: Constructing SysTrayUserPresentation Layer
+[2026.01.09-22.00.46:588][  5]LogProductRepository: FProductRepository::AddProductImplNoNotify adding a new product with namespace 38e211ced4e448a5a653a8d1e13fef18
+[2026.01.09-22.00.46:588][  5]LogProductRepository: FProductRepository::AddProductImplNoNotify adding a new product with namespace fn
+[2026.01.09-22.00.46:606][  5]LogOnline: Error: EOS auth token not yet received
+[2026.01.09-22.00.46:606][  5]LogSysTrayUserPresentation: FSysTrayUserPresentationImpl::AddSocialApplicationViewModel called for product with namespace (null), apps 0
+[2026.01.09-22.00.46:606][  5]LogSysTrayUserPresentation: FSysTrayUserPresentationImpl::AddSocialApplicationViewModel called for product with namespace (null), apps 0
+[2026.01.09-22.00.46:606][  5]LogSysTrayUserPresentation: FSysTrayUserPresentationImpl::AddSocialApplicationViewModel called for product with namespace poodle, apps 27
+[2026.01.09-22.00.46:606][  5]LogSysTrayUserPresentation: FSysTrayUserPresentationImpl::AddSocialApplicationViewModel called for product with namespace ecc92c9d225843f5827847052fb9f5f3, apps 4
+[2026.01.09-22.00.46:606][  5]LogSysTrayUserPresentation: FSysTrayUserPresentationImpl::AddSocialApplicationViewModel called for product with namespace ue, apps 37
+[2026.01.09-22.00.46:607][  5]LogSysTrayUserPresentation: FSysTrayUserPresentationImpl::AddSocialApplicationViewModel called for product with namespace (null), apps 0
+[2026.01.09-22.00.46:607][  5]LogSysTrayUserPresentation: FSysTrayUserPresentationImpl::AddSocialApplicationViewModel called for product with namespace (null), apps 0
+[2026.01.09-22.00.46:607][  5]LogSysTrayUserPresentation: FSysTrayUserPresentationImpl::AddSocialApplicationViewModel called for product with namespace poodle, apps 27
+[2026.01.09-22.00.46:607][  5]LogSysTrayUserPresentation: FSysTrayUserPresentationImpl::AddSocialApplicationViewModel called for product with namespace ecc92c9d225843f5827847052fb9f5f3, apps 4
+[2026.01.09-22.00.46:607][  5]LogSysTrayUserPresentation: FSysTrayUserPresentationImpl::AddSocialApplicationViewModel called for product with namespace ue, apps 37
+[2026.01.09-22.00.46:607][  5]Portal: Constructing System Tray User UI Layer
+[2026.01.09-22.00.46:618][  5]FAccountService::OnLoginChanged - LoggedIn 0
+[2026.01.09-22.00.46:618][  5]LogBuildNotificationToastHandler: Launching Toast: TST_EGS_BAU_ENG_FREE-GAMES_010826+EGS1152
+[2026.01.09-22.00.46:619][  5]LogSelectiveDownload: Found options for fn:4fe75bbc5a674f4f9b356b5c90567da5:Fortnite:++Fortnite+Release-39.20-CL-49564179-Windows in Fortnite-3920.v4sdmeta.
+[2026.01.09-22.00.46:633][  5]LogSysTrayUserPresentation: FSysTrayUserPresentationImpl::AddSocialApplicationViewModel called for product with namespace 38e211ced4e448a5a653a8d1e13fef18, apps 1
+[2026.01.09-22.00.46:633][  5]LogSysTrayUserPresentation: FSysTrayUserPresentationImpl::AddSocialApplicationViewModel called for product with namespace fn, apps 1
+[2026.01.09-22.00.46:667][  7]LogSelfUpdateService: Launcher build response EpicGamesLauncher:EpicGamesLauncher:EpicGamesLauncher:19.1.4-49337254+++UE5+Release-Distro-5.5-Windows.
+[2026.01.09-22.00.46:667][  7]LogInit: AllCheckComplete SelfUpdate=0 SignedIn=0 RequiresRestart=0
+[2026.01.09-22.00.46:667][  7]LogInit: AllCheckComplete SelfUpdate=1 SignedIn=0 RequiresRestart=0
+[2026.01.09-22.00.46:667][  7]LogSelfUpdateService: Launcher is up-to-date with the latest available version.
+[2026.01.09-22.00.46:667][  7]LogSelfUpdateService: Waiting for next version update.
+[2026.01.09-22.00.46:667][  7]LogInit: AllCheckComplete SelfUpdate=1 SignedIn=0 RequiresRestart=0
+[2026.01.09-22.00.46:668][  7]LogRunningAppPresenceHandler: Display: No foreground apps with monitored presence: clearing override presence
+[2026.01.09-22.00.46:670][  7]LogInit: OnSignIn 1
+[2026.01.09-22.00.46:670][  7]LogInit: AllCheckComplete SelfUpdate=1 SignedIn=1 RequiresRestart=0
+[2026.01.09-22.00.46:670][  7]LogInit: Startup::ClearAllChecks
+[2026.01.09-22.00.46:672][  7]WinPlatform: Checking if shortcut exists. LinkPath: C:\Users\Public\Desktop\Epic Games Launcher.lnk LinkTargetPath: C:\Program Files\Epic Games\Launcher\Engine\Binaries\Win64\UnrealEngineLauncher.exe LinkWorkingDir: C:\Program Files\Epic Games.
+[2026.01.09-22.00.46:690][  7]WinPlatform: Found existing shortcut. ExistingLinkTargetPath: C:\Program Files\Epic Games\Launcher\Portal\Binaries\Win64\EpicGamesLauncher.exe ExistingLinkWorkingDir: C:\Program Files\Epic Games
+[2026.01.09-22.00.46:690][  7]WinPlatform: Found matching shortcut: false
+[2026.01.09-22.00.46:690][  7]WinPlatform: Checking if shortcut exists. LinkPath: C:\Users\Public\Desktop\Epic Games Launcher.lnk LinkTargetPath: C:\Program Files\Epic Games\Launcher\Engine\Binaries\Win64\EpicGamesLauncher.exe LinkWorkingDir: C:\Program Files\Epic Games.
+[2026.01.09-22.00.46:692][  7]WinPlatform: Found existing shortcut. ExistingLinkTargetPath: C:\Program Files\Epic Games\Launcher\Portal\Binaries\Win64\EpicGamesLauncher.exe ExistingLinkWorkingDir: C:\Program Files\Epic Games
+[2026.01.09-22.00.46:692][  7]WinPlatform: Found matching shortcut: false
+[2026.01.09-22.00.46:692][  7]WinPlatform: Checking if shortcut exists. LinkPath: C:\Users\Public\Desktop\Epic Games Launcher.lnk LinkTargetPath: C:\Program Files\Epic Games\Launcher\Portal\Binaries\Win32\EpicGamesLauncher.exe LinkWorkingDir: C:\Program Files\Epic Games.
+[2026.01.09-22.00.46:692][  7]WinPlatform: Found existing shortcut. ExistingLinkTargetPath: C:\Program Files\Epic Games\Launcher\Portal\Binaries\Win64\EpicGamesLauncher.exe ExistingLinkWorkingDir: C:\Program Files\Epic Games
+[2026.01.09-22.00.46:692][  7]WinPlatform: Found matching shortcut: false
+[2026.01.09-22.00.46:692][  7]WinPlatform: Checking if shortcut exists. LinkPath: C:\Users\Public\Desktop\Epic Games Launcher.lnk LinkTargetPath: C:\Program Files\Epic Games\Launcher\Portal\Binaries\Win64\EpicGamesLauncher.exe LinkWorkingDir: C:\Program Files\Epic Games.
+[2026.01.09-22.00.46:693][  7]WinPlatform: Found existing shortcut. ExistingLinkTargetPath: C:\Program Files\Epic Games\Launcher\Portal\Binaries\Win64\EpicGamesLauncher.exe ExistingLinkWorkingDir: C:\Program Files\Epic Games
+[2026.01.09-22.00.46:693][  7]WinPlatform: Found matching shortcut: true
+[2026.01.09-22.00.46:693][  7]WinPlatform: Checking if shortcut exists. LinkPath: C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Epic Games Launcher.lnk LinkTargetPath: C:\Program Files\Epic Games\Launcher\Engine\Binaries\Win64\UnrealEngineLauncher.exe LinkWorkingDir: C:\Program Files\Epic Games.
+[2026.01.09-22.00.46:694][  7]WinPlatform: Found existing shortcut. ExistingLinkTargetPath: C:\Program Files\Epic Games\Launcher\Portal\Binaries\Win64\EpicGamesLauncher.exe ExistingLinkWorkingDir: C:\Program Files\Epic Games
+[2026.01.09-22.00.46:694][  7]WinPlatform: Found matching shortcut: false
+[2026.01.09-22.00.46:694][  7]WinPlatform: Checking if shortcut exists. LinkPath: C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Epic Games Launcher.lnk LinkTargetPath: C:\Program Files\Epic Games\Launcher\Engine\Binaries\Win64\EpicGamesLauncher.exe LinkWorkingDir: C:\Program Files\Epic Games.
+[2026.01.09-22.00.46:695][  7]WinPlatform: Found existing shortcut. ExistingLinkTargetPath: C:\Program Files\Epic Games\Launcher\Portal\Binaries\Win64\EpicGamesLauncher.exe ExistingLinkWorkingDir: C:\Program Files\Epic Games
+[2026.01.09-22.00.46:695][  7]WinPlatform: Found matching shortcut: false
+[2026.01.09-22.00.46:695][  7]WinPlatform: Checking if shortcut exists. LinkPath: C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Epic Games Launcher.lnk LinkTargetPath: C:\Program Files\Epic Games\Launcher\Portal\Binaries\Win32\EpicGamesLauncher.exe LinkWorkingDir: C:\Program Files\Epic Games.
+[2026.01.09-22.00.46:695][  7]WinPlatform: Found existing shortcut. ExistingLinkTargetPath: C:\Program Files\Epic Games\Launcher\Portal\Binaries\Win64\EpicGamesLauncher.exe ExistingLinkWorkingDir: C:\Program Files\Epic Games
+[2026.01.09-22.00.46:695][  7]WinPlatform: Found matching shortcut: false
+[2026.01.09-22.00.46:695][  7]WinPlatform: Checking if shortcut exists. LinkPath: C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Epic Games Launcher.lnk LinkTargetPath: C:\Program Files\Epic Games\Launcher\Portal\Binaries\Win64\EpicGamesLauncher.exe LinkWorkingDir: C:\Program Files\Epic Games.
+[2026.01.09-22.00.46:695][  7]WinPlatform: Found existing shortcut. ExistingLinkTargetPath: C:\Program Files\Epic Games\Launcher\Portal\Binaries\Win64\EpicGamesLauncher.exe ExistingLinkWorkingDir: C:\Program Files\Epic Games
+[2026.01.09-22.00.46:695][  7]WinPlatform: Found matching shortcut: true
+[2026.01.09-22.00.46:868][ 10]LogEmsContentProvider: Content build response EpicGamesLauncherContent:EpicGamesLauncherContent:EpicGamesLauncherContent:++Portal+Main+prod-CL-49664406-Windows.
+[2026.01.09-22.00.46:869][ 10]LogSelfUpdateService: Launcher build response EpicGamesLauncher:EpicGamesLauncher:EpicGamesLauncher:19.1.4-49337254+++UE5+Release-Distro-5.5-Windows.
+[2026.01.09-22.00.46:869][ 10]LogInit: AllCheckComplete SelfUpdate=1 SignedIn=0 RequiresRestart=0
+[2026.01.09-22.00.46:869][ 10]LogSelfUpdateService: Launcher is up-to-date with the latest available version.
+[2026.01.09-22.00.46:869][ 10]LogSelfUpdateService: Waiting for next version update.
+[2026.01.09-22.00.46:869][ 10]LogInit: AllCheckComplete SelfUpdate=1 SignedIn=0 RequiresRestart=0
+[2026.01.09-22.00.46:928][ 11]LogBuildPatchServices: Display: Creating thread EmsContentProvider #0
+[2026.01.09-22.00.46:928][ 11]LogEmsContentProvider: Installer started.
+[2026.01.09-22.00.46:928][ 11]LogBPSInstallerConfig: Build Config: InstallerId: 8A46DAE74E5B1D7A38462DAAD95FB8E9
+[2026.01.09-22.00.46:928][ 11]LogBPSInstallerConfig: Build Config: ActionType: Repair
+[2026.01.09-22.00.46:929][ 11]LogBPSInstallerConfig: Build Config: CurrentManifest: EpicGamesLauncherContent ++Portal+Main+prod-CL-49664406-Windows (jP1mvILTVmT4ijdAUewe2dyvnbA)
+[2026.01.09-22.00.46:929][ 11]LogBPSInstallerConfig: Build Config: InstallManifest: EpicGamesLauncherContent ++Portal+Main+prod-CL-49664406-Windows (jP1mvILTVmT4ijdAUewe2dyvnbA)
+[2026.01.09-22.00.46:929][ 11]LogBPSInstallerConfig: Build Config: InstallTags: 
+[2026.01.09-22.00.46:929][ 11]LogBPSInstallerConfig: Build Config: ValidTags: 
+[2026.01.09-22.00.46:929][ 11]LogBPSInstallerConfig: Build Config: ValidTags: EAappInstaller
+[2026.01.09-22.00.46:929][ 11]LogBPSInstallerConfig: Build Config: ValidTags: OriginThinSetup
+[2026.01.09-22.00.46:929][ 11]LogBPSInstallerConfig: Build Config: ValidTags: UbisoftConnectInstaller
+[2026.01.09-22.00.46:929][ 11]LogBPSInstallerConfig: Build Config: InstallDirectory: C:/ProgramData/Epic/EpicGamesLauncher/Data/EMS/EpicGamesLauncher
+[2026.01.09-22.00.46:929][ 11]LogBPSInstallerConfig: Build Config: StagingDirectory: C:/ProgramData/Epic/EpicGamesLauncher/Data/EMS/stage
+[2026.01.09-22.00.46:929][ 11]LogBPSInstallerConfig: Build Config: BackupDirectory: 
+[2026.01.09-22.00.46:929][ 11]LogBPSInstallerConfig: Build Config: CloudDirectories: http://download.epicgames.com/Builds/UnrealEngineLauncher/CloudDir
+[2026.01.09-22.00.46:929][ 11]LogBPSInstallerConfig: Build Config: CloudDirectories: http://epicgames-download1.akamaized.net/Builds/UnrealEngineLauncher/CloudDir
+[2026.01.09-22.00.46:929][ 11]LogBPSInstallerConfig: Build Config: CloudDirectories: http://fastly-download.epicgames.com/Builds/UnrealEngineLauncher/CloudDir
+[2026.01.09-22.00.46:929][ 11]LogBPSInstallerConfig: Build Config: CloudDirectories: http://cloudflare.epicgamescdn.com/Builds/UnrealEngineLauncher/CloudDir
+[2026.01.09-22.00.46:929][ 11]LogBPSInstallerConfig: Build Config: InstallMode: NonDestructiveInstall
+[2026.01.09-22.00.46:929][ 11]LogBPSInstallerConfig: Build Config: VerifyMode: ShaVerifyAllFiles
+[2026.01.09-22.00.46:929][ 11]LogBPSInstallerConfig: Build Config: DeltaPolicy: Skip
+[2026.01.09-22.00.46:929][ 11]LogBPSInstallerConfig: Build Config: bRunRequiredPrereqs: true
+[2026.01.09-22.00.46:929][ 11]LogBPSInstallerConfig: Build Config: bAllowConcurrentExecution: false
+[2026.01.09-22.00.46:930][ 11]LogBPSInstallerConfig: Build Config: DownloadRateLimitBps: 0
+[2026.01.09-22.00.46:930][ 11]LogBPSInstallerConfig: Build Config: bRejectSymlinks: false
+[2026.01.09-22.00.46:930][ 11]LogBuildPatchServices: Starting Installation
+[2026.01.09-22.00.46:941][ 11]LogBuildPatchServices: Requiring 0 files
+[2026.01.09-22.00.46:941][ 11]LogChunkData: Display: Using MinCompressionPct=10
+[2026.01.09-22.00.46:941][ 11]LogChunkData: Display: Using MinCompressionBytes=65536
+[2026.01.09-22.00.46:976][ 12]LogFriendsAndChatManager: OnEOSLoginComplete success 1 error 0
+[2026.01.09-22.00.47:080][ 12]LogInstallChunkSource: Useful Sources:0/2. Available Chunks:0/0.
+[2026.01.09-22.00.47:081][ 12]LogBuildPatchServices: Display: DiskOverflowStore is: Enabled - MaxSize = 0, Additional Headroom = 0
+[2026.01.09-22.00.47:081][ 12]LogBuildPatchServices: Display: ChunkStoreMemoryLimits: 13,049,262,080 using headroom of 2,097,152,000 (15,146,414,080 available memory, 214,802,432 used physical, 246,059,008 used virtual)
+[2026.01.09-22.00.47:081][ 12]LogBuildPatchServices: Display: Creating thread EmsContentProvider #1
+[2026.01.09-22.00.47:081][ 12]LogBPSInstallerConfig: Display: Chunk Locations: Cloud 0 Install 0 ChunkDb 0
+[2026.01.09-22.00.47:081][ 12]LogBuildPatchServices: Performing a repair operation
+[2026.01.09-22.00.47:081][ 12]LogBuildPatchServices: Can't find largest chunk size, using 1MB
+[2026.01.09-22.00.47:081][ 12]BuildPatchResumeData file found: false
+[2026.01.09-22.00.47:082][ 12]LogBuildPatchServices: Display: Construction done: 0.00 sec. Hash 0.0% Wait 0.0% ReadCheck 9.7% WriteStart 0.0% ReadDone 0.0% WriteDone 0.0% CloudTick 78.2% Unaccounted 12.1%
+[2026.01.09-22.00.47:082][ 12]LogBuildPatchServices: File construction complete
+[2026.01.09-22.00.47:082][ 12]LogBuildPatchServices: Staged install complete
+[2026.01.09-22.00.47:082][ 12]LogBuildPatchServices: Running backup and stage relocation
+[2026.01.09-22.00.47:087][ 12]LogBuildPatchServices: Relocation complete 1
+[2026.01.09-22.00.47:094][ 12]LogBuildPatchServices: Verifying install
+[2026.01.09-22.00.47:095][ 12]LogBuildPatchServices: Display: Creating thread EmsContentProvider #2
+[2026.01.09-22.00.47:096][ 12]LogBuildPatchServices: Display: Creating thread EmsContentProvider #3
+[2026.01.09-22.00.47:097][ 12]LogBuildPatchServices: Display: Creating thread EmsContentProvider #4
+[2026.01.09-22.00.47:254][ 13]LogExternalChatPresentation: HandleLoadUrl GET https://api.epicgames.dev/overlay-override/v1/launcher.html?user_id=7516d08efb7a43cb973c0366e8eaaef1&integrated_platform_name=egs&sdk_version=none&os_name=Windows&os_version=10.0.26200.1.256.64bit&sdk_version=EpicGamesLauncher&sdk_cl_number=19.1.4-49337254+++UE5+Release-Distro-5.5&product_id=42c61cfdc3d24af5a8333b3284d47240&deployment_id=83364c64d38841d49c4de2f6f0eb3360
+[2026.01.09-22.00.47:375][ 16]LogCommunityPortalOSS: Display: ...found 19 entitled apps
+[2026.01.09-22.00.47:375][ 16]LogSelectiveDownload: Found options for ca0530b485754032be50cb6f27be0c2c:84686da593b24598803ffbe7f9b1bb5e:a1e2ce30defe4a9187ebc14fc9d2bd8b:1.12.5.17.win64.full in KerbalSpaceProgram.v4sdmeta.
+[2026.01.09-22.00.47:375][ 16]LogSelectiveDownload: Found options for fn:4fe75bbc5a674f4f9b356b5c90567da5:Fortnite:++Fortnite+Release-39.20-CL-49564179-Windows in Fortnite-3920.v4sdmeta.
+[2026.01.09-22.00.47:377][ 16]FAppDiscoveryService: No appid specified
+[2026.01.09-22.00.47:378][ 16]LogProductRepository: FProductRepository::AddProductImplNoNotify adding a new product with namespace 207c42b0325d40ebb0414041dac29b19
+[2026.01.09-22.00.47:378][ 16]LogProductRepository: FProductRepository::AddProductImplNoNotify adding a new product with namespace 226306adde104c9092247dcd4bfa1499
+[2026.01.09-22.00.47:378][ 16]LogProductRepository: FProductRepository::AddProductImplNoNotify adding a new product with namespace 3ffb410dab2d409aacd39a1abc6fcbba
+[2026.01.09-22.00.47:378][ 16]LogProductRepository: FProductRepository::AddProductImplNoNotify adding a new product with namespace 428115def4ca4deea9d69c99c5a5a99e
+[2026.01.09-22.00.47:378][ 16]LogProductRepository: FProductRepository::AddProductImplNoNotify adding a new product with namespace 50118b7f954e450f8823df1614b24e80
+[2026.01.09-22.00.47:378][ 16]LogProductRepository: FProductRepository::AddProductImplNoNotify adding a new product with namespace 6009be9994c2409099588cde6f3a5ed0
+[2026.01.09-22.00.47:378][ 16]LogProductRepository: FProductRepository::AddProductImplNoNotify adding a new product with namespace 70d9536d99af4c70a55e4c23989f4225
+[2026.01.09-22.00.47:378][ 16]LogProductRepository: FProductRepository::AddProductImplNoNotify adding a new product with namespace 7563789523404ae7ba52588adc99963a
+[2026.01.09-22.00.47:378][ 16]LogProductRepository: FProductRepository::AddProductImplNoNotify adding a new product with namespace 7c7e1c220ce74bd8b5df4190ca7c3098
+[2026.01.09-22.00.47:378][ 16]LogProductRepository: FProductRepository::AddProductImplNoNotify adding a new product with namespace 952a41ababd44432b9958babf7d78f22
+[2026.01.09-22.00.47:378][ 16]LogProductRepository: FProductRepository::AddProductImplNoNotify adding a new product with namespace 9773aa1aa54f4f7b80e44bef04986cea
+[2026.01.09-22.00.47:378][ 16]LogProductRepository: FProductRepository::AddProductImplNoNotify adding a new product with namespace a93cd6111251461c953776a0c4ea4d80
+[2026.01.09-22.00.47:378][ 16]LogProductRepository: FProductRepository::AddProductImplNoNotify adding a new product with namespace anemone
+[2026.01.09-22.00.47:378][ 16]LogProductRepository: FProductRepository::AddProductImplNoNotify adding a new product with namespace b7b42e2078524ab386a8b2a9856ef557
+[2026.01.09-22.00.47:379][ 16]LogProductRepository: FProductRepository::AddProductImplNoNotify adding a new product with namespace ca0530b485754032be50cb6f27be0c2c
+[2026.01.09-22.00.47:379][ 16]LogProductRepository: FProductRepository::AddProductImplNoNotify adding a new product with namespace catnip
+[2026.01.09-22.00.47:379][ 16]LogProductRepository: FProductRepository::AddProductImplNoNotify adding a new product with namespace jackal
+[2026.01.09-22.00.47:381][ 16]LogSysTrayUserPresentation: FSysTrayUserPresentationImpl::AddSocialApplicationViewModel called for product with namespace 207c42b0325d40ebb0414041dac29b19, apps 1
+[2026.01.09-22.00.47:381][ 16]LogSysTrayUserPresentation: FSysTrayUserPresentationImpl::AddSocialApplicationViewModel called for product with namespace 226306adde104c9092247dcd4bfa1499, apps 1
+[2026.01.09-22.00.47:381][ 16]LogSysTrayUserPresentation: FSysTrayUserPresentationImpl::AddSocialApplicationViewModel called for product with namespace 3ffb410dab2d409aacd39a1abc6fcbba, apps 1
+[2026.01.09-22.00.47:381][ 16]LogSysTrayUserPresentation: FSysTrayUserPresentationImpl::AddSocialApplicationViewModel called for product with namespace 428115def4ca4deea9d69c99c5a5a99e, apps 1
+[2026.01.09-22.00.47:381][ 16]LogSysTrayUserPresentation: FSysTrayUserPresentationImpl::AddSocialApplicationViewModel called for product with namespace 50118b7f954e450f8823df1614b24e80, apps 1
+[2026.01.09-22.00.47:381][ 16]LogSysTrayUserPresentation: FSysTrayUserPresentationImpl::AddSocialApplicationViewModel called for product with namespace 6009be9994c2409099588cde6f3a5ed0, apps 1
+[2026.01.09-22.00.47:381][ 16]LogSysTrayUserPresentation: FSysTrayUserPresentationImpl::AddSocialApplicationViewModel called for product with namespace 70d9536d99af4c70a55e4c23989f4225, apps 1
+[2026.01.09-22.00.47:381][ 16]LogSysTrayUserPresentation: FSysTrayUserPresentationImpl::AddSocialApplicationViewModel called for product with namespace 7563789523404ae7ba52588adc99963a, apps 1
+[2026.01.09-22.00.47:381][ 16]LogSysTrayUserPresentation: FSysTrayUserPresentationImpl::AddSocialApplicationViewModel called for product with namespace 7c7e1c220ce74bd8b5df4190ca7c3098, apps 1
+[2026.01.09-22.00.47:381][ 16]LogSysTrayUserPresentation: FSysTrayUserPresentationImpl::AddSocialApplicationViewModel called for product with namespace 952a41ababd44432b9958babf7d78f22, apps 1
+[2026.01.09-22.00.47:381][ 16]LogSysTrayUserPresentation: FSysTrayUserPresentationImpl::AddSocialApplicationViewModel called for product with namespace 9773aa1aa54f4f7b80e44bef04986cea, apps 1
+[2026.01.09-22.00.47:381][ 16]LogSysTrayUserPresentation: FSysTrayUserPresentationImpl::AddSocialApplicationViewModel called for product with namespace a93cd6111251461c953776a0c4ea4d80, apps 1
+[2026.01.09-22.00.47:382][ 16]LogSysTrayUserPresentation: FSysTrayUserPresentationImpl::AddSocialApplicationViewModel called for product with namespace anemone, apps 1
+[2026.01.09-22.00.47:382][ 16]LogSysTrayUserPresentation: FSysTrayUserPresentationImpl::AddSocialApplicationViewModel called for product with namespace b7b42e2078524ab386a8b2a9856ef557, apps 1
+[2026.01.09-22.00.47:382][ 16]LogSysTrayUserPresentation: FSysTrayUserPresentationImpl::AddSocialApplicationViewModel called for product with namespace ca0530b485754032be50cb6f27be0c2c, apps 1
+[2026.01.09-22.00.47:382][ 16]LogSysTrayUserPresentation: FSysTrayUserPresentationImpl::AddSocialApplicationViewModel called for product with namespace catnip, apps 1
+[2026.01.09-22.00.47:382][ 16]LogSysTrayUserPresentation: FSysTrayUserPresentationImpl::AddSocialApplicationViewModel called for product with namespace jackal, apps 1
+[2026.01.09-22.00.47:440][ 17]LogBuildPatchServices: Verify stage complete 1
+[2026.01.09-22.00.47:441][ 17]LogBuildPatchServices: Deleting staging area.
+[2026.01.09-22.00.47:441][ 17]LogBuildPatchServices: Reset MM.
+[2026.01.09-22.00.47:476][ 18]LogBuildPatchServices: Build Stat: InstallerId: 8A46DAE74E5B1D7A38462DAAD95FB8E9
+[2026.01.09-22.00.47:476][ 18]LogBuildPatchServices: Build Stat: NumFilesInBuild: 327
+[2026.01.09-22.00.47:476][ 18]LogBuildPatchServices: Build Stat: NumFilesOutdated: 0
+[2026.01.09-22.00.47:476][ 18]LogBuildPatchServices: Build Stat: NumFilesToRemove: 0
+[2026.01.09-22.00.47:476][ 18]LogBuildPatchServices: Build Stat: NumChunksRequired: 0
+[2026.01.09-22.00.47:476][ 18]LogBuildPatchServices: Build Stat: ChunksQueuedForDownload: 0
+[2026.01.09-22.00.47:476][ 18]LogBuildPatchServices: Build Stat: ChunksLocallyAvailable: 0
+[2026.01.09-22.00.47:476][ 18]LogBuildPatchServices: Build Stat: ChunksInChunkDbs: 0
+[2026.01.09-22.00.47:476][ 18]LogBuildPatchServices: Build Stat: NumChunksDownloaded: 0
+[2026.01.09-22.00.47:476][ 18]LogBuildPatchServices: Build Stat: NumChunksRecycled: 0
+[2026.01.09-22.00.47:476][ 18]LogBuildPatchServices: Build Stat: NumChunksReadFromChunkDbs: 0
+[2026.01.09-22.00.47:476][ 18]LogBuildPatchServices: Build Stat: NumFailedDownloads: 0
+[2026.01.09-22.00.47:476][ 18]LogBuildPatchServices: Build Stat: NumBadDownloads: 0
+[2026.01.09-22.00.47:476][ 18]LogBuildPatchServices: Build Stat: NumAbortedDownloads: 0
+[2026.01.09-22.00.47:476][ 18]LogBuildPatchServices: Build Stat: NumRecycleFailures: 0
+[2026.01.09-22.00.47:476][ 18]LogBuildPatchServices: Build Stat: NumDriveStoreLostChunks: 0
+[2026.01.09-22.00.47:476][ 18]LogBuildPatchServices: Build Stat: NumDriveStoreChunkLoads: 0
+[2026.01.09-22.00.47:476][ 18]LogBuildPatchServices: Build Stat: NumDriveStoreLoadFailures: 0
+[2026.01.09-22.00.47:476][ 18]LogBuildPatchServices: Build Stat: NumChunkDbChunksFailed: 0
+[2026.01.09-22.00.47:476][ 18]LogBuildPatchServices: Build Stat: TotalDownloadedData: 0
+[2026.01.09-22.00.47:476][ 18]LogBuildPatchServices: Build Stat: ActiveRequestCountPeak : 0
+[2026.01.09-22.00.47:476][ 18]LogBuildPatchServices: Build Stat: AverageDownloadSpeed: 0 bytes (0 B, 0 B) /sec
+[2026.01.09-22.00.47:476][ 18]LogBuildPatchServices: Build Stat: PeakDownloadSpeed: 0 bytes (0 B, 0 B) /sec
+[2026.01.09-22.00.47:476][ 18]LogBuildPatchServices: Build Stat: TotalReadData: 60,364,934
+[2026.01.09-22.00.47:476][ 18]LogBuildPatchServices: Build Stat: AverageDiskReadSpeed: 1,387,240,226.497 bytes (1.387 GB, 1.291 GiB) /sec
+[2026.01.09-22.00.47:476][ 18]LogBuildPatchServices: Build Stat: PeakDiskReadSpeed: 1,524,560,424 bytes (1.524 GB, 1.419 GiB) /sec
+[2026.01.09-22.00.47:476][ 18]LogBuildPatchServices: Build Stat: TotalWrittenData: 0
+[2026.01.09-22.00.47:476][ 18]LogBuildPatchServices: Build Stat: AverageDiskWriteSpeed: 0 bytes (0 B, 0 B) /sec
+[2026.01.09-22.00.47:476][ 18]LogBuildPatchServices: Build Stat: PeakDiskWriteSpeed: 0 bytes (0 B, 0 B) /sec
+[2026.01.09-22.00.47:476][ 18]LogBuildPatchServices: Build Stat: NumFilesConstructed: 0
+[2026.01.09-22.00.47:476][ 18]LogBuildPatchServices: Build Stat: InitializeTime: 154.469 ms
+[2026.01.09-22.00.47:476][ 18]LogBuildPatchServices: Build Stat: TheoreticalDownloadTime: 0 us
+[2026.01.09-22.00.47:476][ 18]LogBuildPatchServices: Build Stat: ConstructTime: 958 us
+[2026.01.09-22.00.47:476][ 18]LogBuildPatchServices: Build Stat: TotalDecryptTime: 0 us
+[2026.01.09-22.00.47:476][ 18]LogBuildPatchServices: Build Stat: UninstallActionTime: 3 us
+[2026.01.09-22.00.47:476][ 18]LogBuildPatchServices: Build Stat: MoveFromStageTime: 4.075 ms
+[2026.01.09-22.00.47:476][ 18]LogBuildPatchServices: Build Stat: FileAttributesTime: 7.412 ms
+[2026.01.09-22.00.47:476][ 18]LogBuildPatchServices: Build Stat: VerifyTime: 346.076 ms
+[2026.01.09-22.00.47:476][ 18]LogBuildPatchServices: Build Stat: CleanUpTime: 1.025 ms
+[2026.01.09-22.00.47:477][ 18]LogBuildPatchServices: Build Stat: PrereqTime: 0 us
+[2026.01.09-22.00.47:477][ 18]LogBuildPatchServices: Build Stat: ProcessPausedTime: 0 us
+[2026.01.09-22.00.47:477][ 18]LogBuildPatchServices: Build Stat: ProcessActiveTime: 513.180 ms
+[2026.01.09-22.00.47:477][ 18]LogBuildPatchServices: Build Stat: ProcessExecuteTime: 513.180 ms
+[2026.01.09-22.00.47:477][ 18]LogBuildPatchServices: Build Stat: ProcessSuccess: TRUE
+[2026.01.09-22.00.47:477][ 18]LogBuildPatchServices: Build Stat: ErrorCode: OK
+[2026.01.09-22.00.47:477][ 18]LogBuildPatchServices: Build Stat: FailureReasonText: The operation was successful.
+[2026.01.09-22.00.47:477][ 18]LogBuildPatchServices: Build Stat: FailureType: NoError
+[2026.01.09-22.00.47:477][ 18]LogBuildPatchServices: Build Stat: NumInstallRetries: 0
+[2026.01.09-22.00.47:477][ 18]LogBuildPatchServices: Build Stat: MaxDiskSpaceNeededWhenDeletingChunkDbsIfRequested: 0
+[2026.01.09-22.00.47:477][ 18]LogBuildPatchServices: Build Stat: FinalProgressValue: 1.000000
+[2026.01.09-22.00.47:477][ 18]LogBuildPatchServices: Build Stat: OverallRequestSuccessRate: 0.000000
+[2026.01.09-22.00.47:477][ 18]LogBuildPatchServices: Build Stat: ExcellentDownloadHealthTime: 0 us
+[2026.01.09-22.00.47:477][ 18]LogBuildPatchServices: Build Stat: GoodDownloadHealthTime: 0 us
+[2026.01.09-22.00.47:477][ 18]LogBuildPatchServices: Build Stat: OkDownloadHealthTime: 0 us
+[2026.01.09-22.00.47:478][ 18]LogBuildPatchServices: Build Stat: PoorDownloadHealthTime: 0 us
+[2026.01.09-22.00.47:478][ 18]LogBuildPatchServices: Build Stat: DisconnectedDownloadHealthTime: 0 us
+[2026.01.09-22.00.47:478][ 18]LogBuildPatchServices: Build Stat: DriveStorePeakBytes: 0
+[2026.01.09-22.00.47:478][ 18]LogBuildPatchServices: Build Stat: MemoryStoreSizePeakBytes: 0
+[2026.01.09-22.00.47:478][ 18]LogBuildPatchServices: Build Stat: MemoryStoreSizeLimitBytes: 13,049,262,080
+[2026.01.09-22.00.47:478][ 18]LogBuildPatchServices: Build Stat: ProcessRequiredDiskSpace: 0
+[2026.01.09-22.00.47:478][ 18]LogBuildPatchServices: Build Stat: ProcessAvailableDiskSpace: 0
+[2026.01.09-22.00.47:478][ 18]LogEmsContentProvider: Installer complete. Success:1.
+[2026.01.09-22.00.47:478][ 18]LogEmsContentProvider: EnumerateFileSet - Initialised the content map with 327 current and 0 local files
+[2026.01.09-22.00.47:478][ 18]LogEmsContentProvider: EMS setup completed with alert code: ok
+[2026.01.09-22.00.47:478][ 18]LogEmsContentProvider: Waiting for next version update.
+[2026.01.09-22.00.47:631][ 21]LogExternalChatPresentation: HandleLoadUrl GET https://social-overlay.ol.epicgames.com/af7a7bf7417550623e0029d76e384d7534c21956-prod-social-web-component/assets/analytics-handler-BhoX0NSH.js
+[2026.01.09-22.00.47:631][ 21]LogExternalChatPresentation: HandleLoadUrl GET https://social-overlay.ol.epicgames.com/af7a7bf7417550623e0029d76e384d7534c21956-prod-social-web-component/assets/current-account-type-for-id-selector-DGP1NRkc.js
+[2026.01.09-22.00.47:635][ 21]LogExternalChatPresentation: HandleLoadUrl GET https://social-overlay.ol.epicgames.com/af7a7bf7417550623e0029d76e384d7534c21956-prod-social-web-component/assets/app-CnvrM0Je.js
+[2026.01.09-22.00.47:635][ 21]LogExternalChatPresentation: HandleLoadUrl GET https://social-overlay.ol.epicgames.com/af7a7bf7417550623e0029d76e384d7534c21956-prod-social-web-component/assets/analytics-handler-P652VuuP.css
+[2026.01.09-22.00.47:635][ 21]LogExternalChatPresentation: HandleLoadUrl GET https://social-overlay.ol.epicgames.com/af7a7bf7417550623e0029d76e384d7534c21956-prod-social-web-component/assets/app-3QPOGVVg.css
+[2026.01.09-22.00.47:635][ 21]LogExternalChatPresentation: HandleLoadUrl GET https://social-overlay.ol.epicgames.com/af7a7bf7417550623e0029d76e384d7534c21956-prod-social-web-component/assets/sw-registration-launcher-C8MR_oaU.js
+[2026.01.09-22.00.47:945][ 27]FAppDiscoveryService: No appid specified
+[2026.01.09-22.00.48:074][ 30]LogExternalChatPresentation: HandleLoadUrl POST https://o10593.ingest.us.sentry.io/api/4510409055993856/envelope/?sentry_key=a06760b9b9eab5921b841de008a93078&sentry_version=7&sentry_client=sentry.javascript.browser%2F8.40.0
+[2026.01.09-22.00.48:210][ 33]LogExternalChatPresentation: HandleLoadUrl POST https://api.epicgames.dev/overlay-graphql/v1/graphql
+[2026.01.09-22.00.48:210][ 33]LogExternalChatPresentation: HandleLoadUrl POST https://api.epicgames.dev/overlay-graphql/v1/graphql
+[2026.01.09-22.00.48:251][ 34]LogExternalChatPresentation: HandleLoadUrl POST https://api.epicgames.dev/overlay-launch-darkly/v1/features
+[2026.01.09-22.00.48:251][ 34]LogExternalChatPresentation: HandleLoadUrl GET https://social-overlay.ol.epicgames.com/af7a7bf7417550623e0029d76e384d7534c21956-prod-social-web-component/assets/AccountQueries-Bzk8X1G6.js
+[2026.01.09-22.00.48:297][ 35]LogExternalChatPresentation: HandleLoadUrl GET https://social-overlay.ol.epicgames.com/af7a7bf7417550623e0029d76e384d7534c21956-prod-social-web-component/assets/FriendPanelFriends-C_VBM9Vd.js
+[2026.01.09-22.00.48:298][ 35]LogExternalChatPresentation: HandleLoadUrl GET https://social-overlay.ol.epicgames.com/af7a7bf7417550623e0029d76e384d7534c21956-prod-social-web-component/assets/FriendListLoadingWrapper.module-C083wlkA.js
+[2026.01.09-22.00.48:298][ 35]LogExternalChatPresentation: HandleLoadUrl GET https://social-overlay.ol.epicgames.com/af7a7bf7417550623e0029d76e384d7534c21956-prod-social-web-component/assets/FriendListLoadingWrapper-BW5GdnxP.css
+[2026.01.09-22.00.48:298][ 35]LogExternalChatPresentation: HandleLoadUrl GET https://social-overlay.ol.epicgames.com/af7a7bf7417550623e0029d76e384d7534c21956-prod-social-web-component/assets/Offline-Bn5MzlCx.js
+[2026.01.09-22.00.48:299][ 35]LogExternalChatPresentation: HandleLoadUrl GET https://social-overlay.ol.epicgames.com/af7a7bf7417550623e0029d76e384d7534c21956-prod-social-web-component/assets/Offline-CZuepglf.css
+[2026.01.09-22.00.48:299][ 35]LogExternalChatPresentation: HandleLoadUrl GET https://social-overlay.ol.epicgames.com/af7a7bf7417550623e0029d76e384d7534c21956-prod-social-web-component/assets/PanelContainer.module-CMJZpGIr.js
+[2026.01.09-22.00.48:299][ 35]LogExternalChatPresentation: HandleLoadUrl GET https://social-overlay.ol.epicgames.com/af7a7bf7417550623e0029d76e384d7534c21956-prod-social-web-component/assets/PanelContainer-DPxCkBJL.css
+[2026.01.09-22.00.48:299][ 35]LogExternalChatPresentation: HandleLoadUrl GET https://social-overlay.ol.epicgames.com/af7a7bf7417550623e0029d76e384d7534c21956-prod-social-web-component/assets/SidePanelTokenCheck-BS7K7_iJ.js
+[2026.01.09-22.00.48:299][ 35]LogExternalChatPresentation: HandleLoadUrl GET https://social-overlay.ol.epicgames.com/af7a7bf7417550623e0029d76e384d7534c21956-prod-social-web-component/assets/SidePanelTokenCheck-DaFeRtTH.css
+[2026.01.09-22.00.48:299][ 35]LogExternalChatPresentation: HandleLoadUrl GET https://social-overlay.ol.epicgames.com/af7a7bf7417550623e0029d76e384d7534c21956-prod-social-web-component/assets/FriendPanelFriends-BorzH54f.css
+[2026.01.09-22.00.48:299][ 35]LogExternalChatPresentation: HandleLoadUrl GET https://social-overlay.ol.epicgames.com/af7a7bf7417550623e0029d76e384d7534c21956-prod-social-web-component/assets/messages-overlay_en-US-DHILzHI4.json
+[2026.01.09-22.00.48:330][ 36]LogExternalChatPresentation: HandleLoadUrl GET https://social-overlay.ol.epicgames.com/af7a7bf7417550623e0029d76e384d7534c21956-prod-social-web-component/assets/Inter-Medium-P1cOs5ep.woff2
+[2026.01.09-22.00.48:330][ 36]LogExternalChatPresentation: HandleLoadUrl GET https://social-overlay.ol.epicgames.com/af7a7bf7417550623e0029d76e384d7534c21956-prod-social-web-component/social-overlay-f35bbfae.png
+[2026.01.09-22.00.48:330][ 36]LogExternalChatPresentation: HandleLoadUrl GET https://social-overlay.ol.epicgames.com/af7a7bf7417550623e0029d76e384d7534c21956-prod-social-web-component/social-overlay-b10d21f6.png
+[2026.01.09-22.00.48:330][ 36]LogExternalChatPresentation: HandleLoadUrl GET https://social-overlay.ol.epicgames.com/af7a7bf7417550623e0029d76e384d7534c21956-prod-social-web-component/social-overlay-8d799ced.png
+[2026.01.09-22.00.48:330][ 36]LogExternalChatPresentation: HandleLoadUrl GET https://social-overlay.ol.epicgames.com/af7a7bf7417550623e0029d76e384d7534c21956-prod-social-web-component/social-overlay-5021c38f.png
+[2026.01.09-22.00.48:330][ 36]LogExternalChatPresentation: HandleLoadUrl GET https://social-overlay.ol.epicgames.com/af7a7bf7417550623e0029d76e384d7534c21956-prod-social-web-component/social-overlay-fb1e7482.png
+[2026.01.09-22.00.48:330][ 36]LogExternalChatPresentation: HandleLoadUrl GET https://social-ban-public-service-prod.social.live.on.epicgames.com/socialban/api/public/v1/7516d08efb7a43cb973c0366e8eaaef1
+[2026.01.09-22.00.48:330][ 36]LogExternalChatPresentation: HandleLoadUrl GET https://api.kws.ol.epicgames.com/v1/epic-settings/public/users/7516d08efb7a43cb973c0366e8eaaef1/values?namespace=profile%2Cchat%2Cparty&settingName=require-pin-to-add-friend%2Cvoice%2Cenhanced-voice-reporting%2Cparty-joinability
+[2026.01.09-22.00.48:330][ 36]LogExternalChatPresentation: HandleLoadUrl GET https://api.kws.ol.epicgames.com/v1/epic-settings/public/users/7516d08efb7a43cb973c0366e8eaaef1/values?namespace=chat&settingName=text%2Cenhanced-text-reporting%2Cfilter-out-mature-language%2Cfilter-out-pii&game=fn
+[2026.01.09-22.00.48:374][ 37]LogExternalChatPresentation: HandleLoadUrl GET https://social-overlay.ol.epicgames.com/af7a7bf7417550623e0029d76e384d7534c21956-prod-social-web-component/assets/Inter-Medium-P1cOs5ep.woff2
+[2026.01.09-22.00.48:421][ 38]LogExternalChatPresentation: HandleLoadUrl POST https://api.epicgames.dev/overlay-graphql/v1/graphql
+[2026.01.09-22.00.48:424][ 38]LogExternalChatPresentation: HandleLoadUrl GET https://social-overlay.ol.epicgames.com/af7a7bf7417550623e0029d76e384d7534c21956-prod-social-web-component/img/idle-shimmer.png
+[2026.01.09-22.00.48:424][ 38]LogExternalChatPresentation: HandleLoadUrl GET https://social-overlay.ol.epicgames.com/af7a7bf7417550623e0029d76e384d7534c21956-prod-social-web-component/img/shimmer.png
+[2026.01.09-22.00.48:512][ 40]LogExternalChatPresentation: HandleLoadUrl GET https://social-overlay.ol.epicgames.com/af7a7bf7417550623e0029d76e384d7534c21956-prod-social-web-component/assets/Inter-Bold-CuhepTt8.woff2
+[2026.01.09-22.00.48:515][ 40]LogExternalChatPresentation: HandleLoadUrl GET https://social-overlay.ol.epicgames.com/af7a7bf7417550623e0029d76e384d7534c21956-prod-social-web-component/assets/Inter-Bold-CuhepTt8.woff2
+[2026.01.09-22.00.48:558][ 41]LogExternalChatPresentation: HandleLoadUrl POST https://api.epicgames.dev/overlay-graphql/v1/graphql
+[2026.01.09-22.00.48:738][ 45]LogExternalChatPresentation: HandleLoadUrl GET https://social-overlay.ol.epicgames.com/af7a7bf7417550623e0029d76e384d7534c21956-prod-social-web-component/assets/ProfilePopover-B9qAREFI.js
+[2026.01.09-22.00.48:738][ 45]LogExternalChatPresentation: HandleLoadUrl GET https://social-overlay.ol.epicgames.com/af7a7bf7417550623e0029d76e384d7534c21956-prod-social-web-component/assets/use-close-party.hook-3cA3xFPa.js
+[2026.01.09-22.00.48:738][ 45]LogExternalChatPresentation: HandleLoadUrl GET https://social-overlay.ol.epicgames.com/af7a7bf7417550623e0029d76e384d7534c21956-prod-social-web-component/assets/LauncherPopoverContent-3NjLM4-r.js
+[2026.01.09-22.00.48:738][ 45]LogExternalChatPresentation: HandleLoadUrl GET https://social-overlay.ol.epicgames.com/af7a7bf7417550623e0029d76e384d7534c21956-prod-social-web-component/assets/LauncherPopoverContent-B8a-ba9-.css
+[2026.01.09-22.00.48:738][ 45]LogExternalChatPresentation: HandleLoadUrl GET https://social-overlay.ol.epicgames.com/af7a7bf7417550623e0029d76e384d7534c21956-prod-social-web-component/assets/ProfilePopover-BVJCP45i.css
+[2026.01.09-22.00.48:738][ 45]LogExternalChatPresentation: HandleLoadUrl GET https://social-overlay.ol.epicgames.com/af7a7bf7417550623e0029d76e384d7534c21956-prod-social-web-component/assets/Inter-Regular-CKDp9E3C.woff2
+[2026.01.09-22.00.48:738][ 45]LogExternalChatPresentation: HandleLoadUrl GET https://social-overlay.ol.epicgames.com/af7a7bf7417550623e0029d76e384d7534c21956-prod-social-web-component/social-overlay-4dc551d6.png
+[2026.01.09-22.00.48:738][ 45]LogExternalChatPresentation: HandleLoadUrl GET https://social-overlay.ol.epicgames.com/af7a7bf7417550623e0029d76e384d7534c21956-prod-social-web-component/social-overlay-92737e7a.png
+[2026.01.09-22.00.48:738][ 45]LogExternalChatPresentation: HandleLoadUrl GET https://social-overlay.ol.epicgames.com/af7a7bf7417550623e0029d76e384d7534c21956-prod-social-web-component/social-overlay-8f506356.png
+[2026.01.09-22.00.48:787][ 46]LogExternalChatPresentation: HandleLoadUrl GET https://social-overlay.ol.epicgames.com/af7a7bf7417550623e0029d76e384d7534c21956-prod-social-web-component/assets/Inter-Regular-CKDp9E3C.woff2
+[2026.01.09-22.00.48:787][ 46]LogExternalChatPresentation: HandleLoadUrl GET https://social-overlay.ol.epicgames.com/af7a7bf7417550623e0029d76e384d7534c21956-prod-social-web-component/social-overlay-817a2cab.png
+[2026.01.09-22.00.48:787][ 46]LogExternalChatPresentation: HandleLoadUrl GET https://social-overlay.ol.epicgames.com/af7a7bf7417550623e0029d76e384d7534c21956-prod-social-web-component/social-overlay-4bc2cb88.png
+[2026.01.09-22.00.48:787][ 46]LogExternalChatPresentation: HandleLoadUrl GET https://social-overlay.ol.epicgames.com/af7a7bf7417550623e0029d76e384d7534c21956-prod-social-web-component/social-overlay-47543c6b.png
+[2026.01.09-22.00.48:789][ 46]LogExternalChatPresentation: HandleLoadUrl GET https://social-overlay.ol.epicgames.com/af7a7bf7417550623e0029d76e384d7534c21956-prod-social-web-component/social-overlay-ea7aefbd.png
+[2026.01.09-22.00.50:124][ 75]LogExternalChatPresentation: HandleLoadUrl POST https://api.epicgames.dev/telemetry/data?AppID=egs-launcher-social&AppVersion=af7a7bf7417550623e0029d76e384d7534c21956&AppEnvironment=prod&UploadType=eteventstream
+[2026.01.09-22.00.52:116][118]LogExternalChatPresentation: HandleLoadUrl POST https://api.epicgames.dev/telemetry/data?AppID=egs-launcher-social&AppVersion=af7a7bf7417550623e0029d76e384d7534c21956&AppEnvironment=prod&UploadType=eteventstream
+[2026.01.09-22.00.53:421][146]LogWebBrowser: Warning: Timed out waiting for startup ack from EpicWebHelper PID 1
+[2026.01.09-22.01.01:202][314]LogSlate: Request Window '' being destroyed
+[2026.01.09-22.01.01:202][314]LogWindowsTextInputMethodSystem: Activated input method: English (United States) - (Keyboard).
+[2026.01.09-22.01.36:378][117]LogExternalChatPresentation: HandleLoadUrl POST https://api.epicgames.dev/telemetry/data?AppID=egs-launcher-social&AppVersion=af7a7bf7417550623e0029d76e384d7534c21956&AppEnvironment=prod&UploadType=eteventstream
+[2026.01.09-22.05.46:432][507]LogSelfUpdateService: ExecuteEpicGamesUpdater: Executing: "C:/Program Files/Epic Games/Launcher/Portal/Binaries/Win64/EpicGamesUpdater.exe" queryinstallation
+[2026.01.09-22.05.46:449][507]LogSelfUpdateService: ExecuteEpicGamesUpdater: "C:/Program Files/Epic Games/Launcher/Portal/Binaries/Win64/EpicGamesUpdater.exe" queryinstallation - SUCCESS.
+[2026.01.09-22.06.26:430][369]LogBuildNotificationToastHandler: | Client Toast Summery - Elapsed time: 5.664167
+[2026.01.09-22.06.26:430][369]LogBuildNotificationToastHandler: | Evaluation Attempt Count  -  7 | Evaluation Count  -  3 | Toasts Fired Count  -  1  |
+[2026.01.09-22.06.36:377][583]LogExternalChatPresentation: HandleLoadUrl POST https://api.epicgames.dev/telemetry/data?AppID=egs-launcher-social&AppVersion=af7a7bf7417550623e0029d76e384d7534c21956&AppEnvironment=prod&UploadType=eteventstream
+[2026.01.09-22.09.46:427][678]LogEOSMessageService: Error: Unable to find port.
+[2026.01.09-22.10.46:462][971]LogSelfUpdateService: ExecuteEpicGamesUpdater: Executing: "C:/Program Files/Epic Games/Launcher/Portal/Binaries/Win64/EpicGamesUpdater.exe" queryinstallation
+[2026.01.09-22.10.46:478][971]LogSelfUpdateService: ExecuteEpicGamesUpdater: "C:/Program Files/Epic Games/Launcher/Portal/Binaries/Win64/EpicGamesUpdater.exe" queryinstallation - SUCCESS.
+[2026.01.09-22.11.36:341][ 47]LogExternalChatPresentation: HandleLoadUrl POST https://api.epicgames.dev/telemetry/data?AppID=egs-launcher-social&AppVersion=af7a7bf7417550623e0029d76e384d7534c21956&AppEnvironment=prod&UploadType=eteventstream
+[2026.01.09-22.13.40:335][720]LogExternalChatPresentation: HandleLoadUrl POST https://api.epicgames.dev/telemetry/data?AppID=egs-launcher-social&AppVersion=af7a7bf7417550623e0029d76e384d7534c21956&AppEnvironment=prod&UploadType=eteventstream
+[2026.01.09-22.14.46:420][145]LogEOSMessageService: Error: Unable to find port.
+[2026.01.09-22.15.46:481][436]LogSelfUpdateService: ExecuteEpicGamesUpdater: Executing: "C:/Program Files/Epic Games/Launcher/Portal/Binaries/Win64/EpicGamesUpdater.exe" queryinstallation
+[2026.01.09-22.15.46:496][436]LogSelfUpdateService: ExecuteEpicGamesUpdater: "C:/Program Files/Epic Games/Launcher/Portal/Binaries/Win64/EpicGamesUpdater.exe" queryinstallation - SUCCESS.
+[2026.01.09-22.16.36:349][511]LogExternalChatPresentation: HandleLoadUrl POST https://api.epicgames.dev/telemetry/data?AppID=egs-launcher-social&AppVersion=af7a7bf7417550623e0029d76e384d7534c21956&AppEnvironment=prod&UploadType=eteventstream
+[2026.01.09-22.19.46:476][612]LogEOSMessageService: Error: Unable to find port.
+[2026.01.09-22.20.46:509][906]LogSelfUpdateService: ExecuteEpicGamesUpdater: Executing: "C:/Program Files/Epic Games/Launcher/Portal/Binaries/Win64/EpicGamesUpdater.exe" queryinstallation
+[2026.01.09-22.20.46:523][906]LogSelfUpdateService: ExecuteEpicGamesUpdater: "C:/Program Files/Epic Games/Launcher/Portal/Binaries/Win64/EpicGamesUpdater.exe" queryinstallation - SUCCESS.
+[2026.01.09-22.20.48:749][955]LogExternalChatPresentation: HandleLoadUrl POST https://api.epicgames.dev/overlay-graphql/v1/graphql
+[2026.01.09-22.20.50:186][986]LogExternalChatPresentation: HandleLoadUrl POST https://api.epicgames.dev/telemetry/data?AppID=egs-launcher-social&AppVersion=af7a7bf7417550623e0029d76e384d7534c21956&AppEnvironment=prod&UploadType=eteventstream
+[2026.01.09-22.21.36:379][983]LogExternalChatPresentation: HandleLoadUrl POST https://api.epicgames.dev/telemetry/data?AppID=egs-launcher-social&AppVersion=af7a7bf7417550623e0029d76e384d7534c21956&AppEnvironment=prod&UploadType=eteventstream
+[2026.01.09-22.24.46:500][ 84]LogEOSMessageService: Error: Unable to find port.
+[2026.01.09-22.25.02:336][426]LogWindowsTextInputMethodSystem: Activated input method: English (United States) - (Keyboard).
+[2026.01.09-22.25.11:642][427]LogWindowsTextInputMethodSystem: Activated input method: English (United States) - (Keyboard).
+[2026.01.09-22.25.11:685][427]LogWindowsTextInputMethodSystem: Activated input method: English (United States) - (Keyboard).
+[2026.01.09-22.25.11:688][427]LogSlate: Request Window '' being destroyed
+[2026.01.09-22.25.11:689][427]LogWindowsTextInputMethodSystem: Activated input method: English (United States) - (Keyboard).
+[2026.01.09-22.25.11:701][427]LogWindows: Error: appError called: Assertion failed: SetWindowRgn( HWnd, Region, false ) [File:D:\build\++Distro\Sync\Engine\Source\Runtime\ApplicationCore\Private\Windows\WindowsWindow.cpp] [Line: 480] 
+
+
+[2026.01.09-22.25.11:701][427]LogWindows: Error: appError called: Assertion failed: SetWindowRgn( HWnd, Region, false ) [File:D:\build\++Distro\Sync\Engine\Source\Runtime\ApplicationCore\Private\Windows\WindowsWindow.cpp] [Line: 480] 
+
+
+[2026.01.09-22.25.11:701][427]LogWindows: Windows GetLastError: The operation completed successfully. (0)

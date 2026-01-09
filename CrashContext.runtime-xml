@@ -1,0 +1,638 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FGenericCrashContext>
+	<RuntimeProperties>
+		<CrashVersion>3</CrashVersion>
+		<ExecutionGuid>CA0D6F3F4CAE9E00E9CDABAE61FBA367</ExecutionGuid>
+		<CrashGUID>UECC-Windows-AB84183A41EB9FA45F48B8B840CABCDC_0000</CrashGUID>
+		<IsEnsure>false</IsEnsure>
+		<IsStall>false</IsStall>
+		<IsAssert>true</IsAssert>
+		<CrashType>Assert</CrashType>
+		<ErrorMessage>Assertion failed: SetWindowRgn( HWnd, Region, false ) [File:D:\build\++Distro\Sync\Engine\Source\Runtime\ApplicationCore\Private\Windows\WindowsWindow.cpp] [Line: 480] 
+
+</ErrorMessage>
+		<CrashReporterMessage>We are very sorry that this crash occurred. Our goal is to prevent crashes like this from occurring in the future. Please help us track down and fix this crash by providing detailed information about what you were doing so that we may reproduce the crash and fix it quickly. You can also get help at &lt;a id=&quot;browser&quot; href=&quot;http://Launcherhelp.epicgames.com&quot; style=&quot;Hyperlink&quot;&gt;Epic Games Store Help&lt;/&gt;.
+
+Thanks for your help in improving the Epic Games Store.</CrashReporterMessage>
+		<CrashReporterMessage>Attended</CrashReporterMessage>
+		<ProcessId>20900</ProcessId>
+		<SecondsSinceStart>1467</SecondsSinceStart>
+		<IsInternalBuild>false</IsInternalBuild>
+		<IsPerforceBuild>false</IsPerforceBuild>
+		<IsWithDebugInfo>true</IsWithDebugInfo>
+		<IsSourceDistribution>false</IsSourceDistribution>
+		<GameName>UE-EpicGamesLauncher</GameName>
+		<ExecutableName>EpicGamesLauncher</ExecutableName>
+		<BuildConfiguration>Shipping</BuildConfiguration>
+		<GameSessionID />
+		<PlatformName>WindowsEditor</PlatformName>
+		<PlatformFullName>Win64 [Windows 11 (25H2) [10.0.26200.7462]  64b]</PlatformFullName>
+		<PlatformNameIni>Windows</PlatformNameIni>
+		<EngineMode>Game</EngineMode>
+		<EngineModeEx>Unset</EngineModeEx>
+		<DeploymentName />
+		<EngineVersion>5.5.4-0+UE5</EngineVersion>
+		<EngineCompatibleVersion>5.5.4-0+UE5</EngineCompatibleVersion>
+		<CommandLine>&quot;C:\Program Files\Epic Games\Launcher\Portal\Binaries\Win64\EpicGamesLauncher.exe&quot; -silent -launchcontext=boot -AllowSoftwareRendering</CommandLine>
+		<LanguageLCID>9</LanguageLCID>
+		<AppDefaultLocale>en-US</AppDefaultLocale>
+		<BuildVersion>19.1.4-49337254+++UE5+Release-Distro-5.5</BuildVersion>
+		<Symbols>19.1.4-49337254***UE5*Release-Distro-5.5-Win64-Shipping</Symbols>
+		<IsUERelease>true</IsUERelease>
+		<IsRequestingExit>false</IsRequestingExit>
+		<UserName />
+		<BaseDir>C:/Program Files/Epic Games/Launcher/Portal/Binaries/Win64/</BaseDir>
+		<RootDir>C:/Program Files/Epic Games/Launcher/</RootDir>
+		<MachineId>7FBF3C474EFEC815D00010A05AE2326E</MachineId>
+		<LoginId>7fbf3c474efec815d00010a05ae2326e</LoginId>
+		<EpicAccountId>7516d08efb7a43cb973c0366e8eaaef1</EpicAccountId>
+		<SourceContext />
+		<UserDescription />
+		<UserActivityHint />
+		<CrashDumpMode>0</CrashDumpMode>
+		<GameStateName />
+		<Misc.NumberOfCores>8</Misc.NumberOfCores>
+		<Misc.NumberOfCoresIncludingHyperthreads>16</Misc.NumberOfCoresIncludingHyperthreads>
+		<Misc.Is64bitOperatingSystem>1</Misc.Is64bitOperatingSystem>
+		<Misc.CPUVendor>AuthenticAMD</Misc.CPUVendor>
+		<Misc.CPUBrand>AMD Ryzen 7 7800X3D 8-Core Processor</Misc.CPUBrand>
+		<Misc.PrimaryGPUBrand>NVIDIA GeForce RTX 4070</Misc.PrimaryGPUBrand>
+		<Misc.OSVersionMajor>Windows 11 (25H2) [10.0.26200.7462]</Misc.OSVersionMajor>
+		<Misc.OSVersionMinor />
+		<Misc.AnticheatProvider />
+		<MemoryStats.TotalPhysical>33397129216</MemoryStats.TotalPhysical>
+		<MemoryStats.TotalVirtual>40913321984</MemoryStats.TotalVirtual>
+		<MemoryStats.PageSize>4096</MemoryStats.PageSize>
+		<MemoryStats.TotalPhysicalGB>32</MemoryStats.TotalPhysicalGB>
+		<MemoryStats.AvailablePhysical>20640346112</MemoryStats.AvailablePhysical>
+		<MemoryStats.AvailableVirtual>20538986496</MemoryStats.AvailableVirtual>
+		<MemoryStats.UsedPhysical>128139264</MemoryStats.UsedPhysical>
+		<MemoryStats.PeakUsedPhysical>251920384</MemoryStats.PeakUsedPhysical>
+		<MemoryStats.UsedVirtual>246358016</MemoryStats.UsedVirtual>
+		<MemoryStats.PeakUsedVirtual>313417728</MemoryStats.PeakUsedVirtual>
+		<MemoryStats.bIsOOM>0</MemoryStats.bIsOOM>
+		<MemoryStats.OOMAllocationSize>0</MemoryStats.OOMAllocationSize>
+		<MemoryStats.OOMAllocationAlignment>0</MemoryStats.OOMAllocationAlignment>
+		<NumMinidumpFramesToIgnore>5</NumMinidumpFramesToIgnore>
+		<CallStack>EpicGamesLauncher
+EpicGamesLauncher
+EpicGamesLauncher
+EpicGamesLauncher
+EpicGamesLauncher
+EpicGamesLauncher
+EpicGamesLauncher
+EpicGamesLauncher
+EpicGamesLauncher
+EpicGamesLauncher
+EpicGamesLauncher
+EpicGamesLauncher
+kernel32
+ntdll</CallStack>
+		<PCallStack>
+
+EpicGamesLauncher 0x00007ff706cd0000 + 87684d 
+EpicGamesLauncher 0x00007ff706cd0000 + 9ba0dd 
+EpicGamesLauncher 0x00007ff706cd0000 + 9b9f3b 
+EpicGamesLauncher 0x00007ff706cd0000 + a84db0 
+EpicGamesLauncher 0x00007ff706cd0000 + a7150c 
+EpicGamesLauncher 0x00007ff706cd0000 + a85699 
+EpicGamesLauncher 0x00007ff706cd0000 + a97910 
+EpicGamesLauncher 0x00007ff706cd0000 + a97704 
+EpicGamesLauncher 0x00007ff706cd0000 + 1c17894 
+EpicGamesLauncher 0x00007ff706cd0000 + 1d85894 
+EpicGamesLauncher 0x00007ff706cd0000 + 1d8817b 
+EpicGamesLauncher 0x00007ff706cd0000 + 22e9f86 
+KERNEL32 0x00007ffa0ec30000 + 2e8d7 
+</PCallStack>
+		<PCallStackHash>FDE172084DD9487CDBFAE55D0CA6207F449F9635</PCallStackHash>
+		<Threads>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 
+KERNELBASE 0x00007ffa0c710000 + 376af 
+EpicGamesLauncher 0x00007ff706cd0000 + 3a42dd 
+EpicGamesLauncher 0x00007ff706cd0000 + 230561e 
+VCRUNTIME140 0x00007ff9f3170000 + e5cf 
+ntdll 0x00007ffa0f5c0000 + 1662ff 
+ntdll 0x00007ffa0f5c0000 + 12327 
+ntdll 0x00007ffa0f5c0000 + a961 
+KERNELBASE 0x00007ffa0c710000 + c782a 
+EpicGamesLauncher 0x00007ff706cd0000 + 3a6a43 
+EpicGamesLauncher 0x00007ff706cd0000 + 336670 
+EpicGamesLauncher 0x00007ff706cd0000 + 2cf33f 
+EpicGamesLauncher 0x00007ff706cd0000 + 2d132c 
+EpicGamesLauncher 0x00007ff706cd0000 + 87684d 
+EpicGamesLauncher 0x00007ff706cd0000 + 9ba0dd 
+EpicGamesLauncher 0x00007ff706cd0000 + 9b9f3b 
+EpicGamesLauncher 0x00007ff706cd0000 + a84db0 
+EpicGamesLauncher 0x00007ff706cd0000 + a7150c 
+EpicGamesLauncher 0x00007ff706cd0000 + a85699 
+EpicGamesLauncher 0x00007ff706cd0000 + a97910 
+EpicGamesLauncher 0x00007ff706cd0000 + a97704 
+EpicGamesLauncher 0x00007ff706cd0000 + 1c17894 
+EpicGamesLauncher 0x00007ff706cd0000 + 1d85894 
+EpicGamesLauncher 0x00007ff706cd0000 + 1d8817b 
+EpicGamesLauncher 0x00007ff706cd0000 + 22e9f86 
+KERNEL32 0x00007ffa0ec30000 + 2e8d7 
+</CallStack>
+				<IsCrashed>true</IsCrashed>
+				<Registers />
+				<ThreadID>24324</ThreadID>
+				<ThreadName>GameThread</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 
+KERNELBASE 0x00007ffa0c710000 + 376af 
+EpicGamesLauncher 0x00007ff706cd0000 + 3a98f3 
+EpicGamesLauncher 0x00007ff706cd0000 + 24cfbe 
+EpicGamesLauncher 0x00007ff706cd0000 + 3aa414 
+EpicGamesLauncher 0x00007ff706cd0000 + 3aa119 
+KERNEL32 0x00007ffa0ec30000 + 2e8d7 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>16636</ThreadID>
+				<ThreadName>BackgroundThreadPool #0</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 
+KERNELBASE 0x00007ffa0c710000 + 376af 
+EpicGamesLauncher 0x00007ff706cd0000 + 3a98f3 
+EpicGamesLauncher 0x00007ff706cd0000 + 24cfbe 
+EpicGamesLauncher 0x00007ff706cd0000 + 3aa414 
+EpicGamesLauncher 0x00007ff706cd0000 + 3aa119 
+KERNEL32 0x00007ffa0ec30000 + 2e8d7 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>28976</ThreadID>
+				<ThreadName>BackgroundThreadPool #1</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 
+KERNELBASE 0x00007ffa0c710000 + 376af 
+EpicGamesLauncher 0x00007ff706cd0000 + 3a98f3 
+EpicGamesLauncher 0x00007ff706cd0000 + 1b2452 
+EpicGamesLauncher 0x00007ff706cd0000 + 1af812 
+EpicGamesLauncher 0x00007ff706cd0000 + 1c898e 
+EpicGamesLauncher 0x00007ff706cd0000 + 1aac01 
+EpicGamesLauncher 0x00007ff706cd0000 + 24d1a3 
+EpicGamesLauncher 0x00007ff706cd0000 + 3aa414 
+EpicGamesLauncher 0x00007ff706cd0000 + 3aa119 
+KERNEL32 0x00007ffa0ec30000 + 2e8d7 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>29000</ThreadID>
+				<ThreadName>Foreground Worker #0</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 
+KERNELBASE 0x00007ffa0c710000 + 376af 
+EpicGamesLauncher 0x00007ff706cd0000 + 3a98f3 
+EpicGamesLauncher 0x00007ff706cd0000 + 1b2452 
+EpicGamesLauncher 0x00007ff706cd0000 + 1af812 
+EpicGamesLauncher 0x00007ff706cd0000 + 1c898e 
+EpicGamesLauncher 0x00007ff706cd0000 + 1aac01 
+EpicGamesLauncher 0x00007ff706cd0000 + 24d1a3 
+EpicGamesLauncher 0x00007ff706cd0000 + 3aa414 
+EpicGamesLauncher 0x00007ff706cd0000 + 3aa119 
+KERNEL32 0x00007ffa0ec30000 + 2e8d7 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>28996</ThreadID>
+				<ThreadName>Foreground Worker #1</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 
+KERNELBASE 0x00007ffa0c710000 + 376af 
+EpicGamesLauncher 0x00007ff706cd0000 + 3a98f3 
+EpicGamesLauncher 0x00007ff706cd0000 + 1b2452 
+EpicGamesLauncher 0x00007ff706cd0000 + 1af812 
+EpicGamesLauncher 0x00007ff706cd0000 + 1c898e 
+EpicGamesLauncher 0x00007ff706cd0000 + 1aac01 
+EpicGamesLauncher 0x00007ff706cd0000 + 24d1a3 
+EpicGamesLauncher 0x00007ff706cd0000 + 3aa414 
+EpicGamesLauncher 0x00007ff706cd0000 + 3aa119 
+KERNEL32 0x00007ffa0ec30000 + 2e8d7 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>28992</ThreadID>
+				<ThreadName>Background Worker #0</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 162244 
+ntdll 0x00007ffa0f5c0000 + cee84 
+KERNELBASE 0x00007ffa0c710000 + 433f1 
+EpicGamesLauncher 0x00007ff706cd0000 + 33bc00 
+EpicGamesLauncher 0x00007ff706cd0000 + 3aa414 
+EpicGamesLauncher 0x00007ff706cd0000 + 3aa119 
+KERNEL32 0x00007ffa0ec30000 + 2e8d7 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>29044</ThreadID>
+				<ThreadName>FAsyncWriter_EpicGamesLauncher</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 165814 
+ntdll 0x00007ffa0f5c0000 + 9c1c3 
+KERNELBASE 0x00007ffa0c710000 + df8b8 
+EpicGamesLauncher 0x00007ff706cd0000 + 2f0eec 
+EpicGamesLauncher 0x00007ff706cd0000 + 1c784d 
+EpicGamesLauncher 0x00007ff706cd0000 + 1c75dc 
+EpicGamesLauncher 0x00007ff706cd0000 + 342cd6 
+EpicGamesLauncher 0x00007ff706cd0000 + 24d1a3 
+EpicGamesLauncher 0x00007ff706cd0000 + 3aa414 
+EpicGamesLauncher 0x00007ff706cd0000 + 3aa119 
+KERNEL32 0x00007ffa0ec30000 + 2e8d7 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>24388</ThreadID>
+				<ThreadName>OutputDeviceRedirector</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 
+KERNELBASE 0x00007ffa0c710000 + 376af 
+EpicGamesLauncher 0x00007ff706cd0000 + 3a98f3 
+EpicGamesLauncher 0x00007ff706cd0000 + 24cfbe 
+EpicGamesLauncher 0x00007ff706cd0000 + 3aa414 
+EpicGamesLauncher 0x00007ff706cd0000 + 3aa119 
+KERNEL32 0x00007ffa0ec30000 + 2e8d7 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>16548</ThreadID>
+				<ThreadName>IOThreadPool #0</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 
+KERNELBASE 0x00007ffa0c710000 + 376af 
+EpicGamesLauncher 0x00007ff706cd0000 + 3a98f3 
+EpicGamesLauncher 0x00007ff706cd0000 + 24cfbe 
+EpicGamesLauncher 0x00007ff706cd0000 + 3aa414 
+EpicGamesLauncher 0x00007ff706cd0000 + 3aa119 
+KERNEL32 0x00007ffa0ec30000 + 2e8d7 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>29212</ThreadID>
+				<ThreadName>IOThreadPool #1</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 
+KERNELBASE 0x00007ffa0c710000 + 376af 
+EpicGamesLauncher 0x00007ff706cd0000 + 3a98f3 
+EpicGamesLauncher 0x00007ff706cd0000 + 24cfbe 
+EpicGamesLauncher 0x00007ff706cd0000 + 3aa414 
+EpicGamesLauncher 0x00007ff706cd0000 + 3aa119 
+KERNEL32 0x00007ffa0ec30000 + 2e8d7 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>28800</ThreadID>
+				<ThreadName>IOThreadPool #2</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 
+KERNELBASE 0x00007ffa0c710000 + 376af 
+EpicGamesLauncher 0x00007ff706cd0000 + 3a98f3 
+EpicGamesLauncher 0x00007ff706cd0000 + 24cfbe 
+EpicGamesLauncher 0x00007ff706cd0000 + 3aa414 
+EpicGamesLauncher 0x00007ff706cd0000 + 3aa119 
+KERNEL32 0x00007ffa0ec30000 + 2e8d7 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>28432</ThreadID>
+				<ThreadName>IOThreadPool #3</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 162714 
+KERNELBASE 0x00007ffa0c710000 + 3df83 
+EpicGamesLauncher 0x00007ff706cd0000 + 209a057 
+EpicGamesLauncher 0x00007ff706cd0000 + 2097e9d 
+EpicGamesLauncher 0x00007ff706cd0000 + 7de5dc 
+EpicGamesLauncher 0x00007ff706cd0000 + 7ddd6b 
+EpicGamesLauncher 0x00007ff706cd0000 + 7dde06 
+EpicGamesLauncher 0x00007ff706cd0000 + 3aa414 
+EpicGamesLauncher 0x00007ff706cd0000 + 3aa119 
+KERNEL32 0x00007ffa0ec30000 + 2e8d7 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>29992</ThreadID>
+				<ThreadName>HttpManagerThread</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 162244 
+ntdll 0x00007ffa0f5c0000 + cee84 
+KERNELBASE 0x00007ffa0c710000 + 433f1 
+EpicGamesLauncher 0x00007ff706cd0000 + cfffb6 
+EpicGamesLauncher 0x00007ff706cd0000 + 3aa414 
+EpicGamesLauncher 0x00007ff706cd0000 + 3aa119 
+KERNEL32 0x00007ffa0ec30000 + 2e8d7 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>29996</ThreadID>
+				<ThreadName>LibwebsocketsThread</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 
+KERNELBASE 0x00007ffa0c710000 + 376af 
+EpicGamesLauncher 0x00007ff706cd0000 + 3a98f3 
+EpicGamesLauncher 0x00007ff706cd0000 + 832df6 
+EpicGamesLauncher 0x00007ff706cd0000 + 3aa414 
+EpicGamesLauncher 0x00007ff706cd0000 + 3aa119 
+KERNEL32 0x00007ffa0ec30000 + 2e8d7 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>30000</ThreadID>
+				<ThreadName>OnlineAsyncTaskThreadMcp DefaultInstance</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 
+KERNELBASE 0x00007ffa0c710000 + 376af 
+EpicGamesLauncher 0x00007ff706cd0000 + 3a98f3 
+EpicGamesLauncher 0x00007ff706cd0000 + 126d20b 
+EpicGamesLauncher 0x00007ff706cd0000 + 3aa414 
+EpicGamesLauncher 0x00007ff706cd0000 + 3aa119 
+KERNEL32 0x00007ffa0ec30000 + 2e8d7 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>30688</ThreadID>
+				<ThreadName>FileReaderService</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 
+KERNELBASE 0x00007ffa0c710000 + 376af 
+EpicGamesLauncher 0x00007ff706cd0000 + 3a98f3 
+EpicGamesLauncher 0x00007ff706cd0000 + 1b2452 
+EpicGamesLauncher 0x00007ff706cd0000 + 1af812 
+EpicGamesLauncher 0x00007ff706cd0000 + 1c898e 
+EpicGamesLauncher 0x00007ff706cd0000 + 1aac01 
+EpicGamesLauncher 0x00007ff706cd0000 + 24d1a3 
+EpicGamesLauncher 0x00007ff706cd0000 + 3aa414 
+EpicGamesLauncher 0x00007ff706cd0000 + 3aa119 
+KERNEL32 0x00007ffa0ec30000 + 2e8d7 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>30716</ThreadID>
+				<ThreadName>Background Worker #1</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 
+KERNELBASE 0x00007ffa0c710000 + 376af 
+EpicGamesLauncher 0x00007ff706cd0000 + 3a98f3 
+EpicGamesLauncher 0x00007ff706cd0000 + 1b2452 
+EpicGamesLauncher 0x00007ff706cd0000 + 1af812 
+EpicGamesLauncher 0x00007ff706cd0000 + 1c898e 
+EpicGamesLauncher 0x00007ff706cd0000 + 1aac01 
+EpicGamesLauncher 0x00007ff706cd0000 + 24d1a3 
+EpicGamesLauncher 0x00007ff706cd0000 + 3aa414 
+EpicGamesLauncher 0x00007ff706cd0000 + 3aa119 
+KERNEL32 0x00007ffa0ec30000 + 2e8d7 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>29792</ThreadID>
+				<ThreadName>Background Worker #2</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 
+KERNELBASE 0x00007ffa0c710000 + 376af 
+EpicGamesLauncher 0x00007ff706cd0000 + 3a98f3 
+EpicGamesLauncher 0x00007ff706cd0000 + 1b2452 
+EpicGamesLauncher 0x00007ff706cd0000 + 1af812 
+EpicGamesLauncher 0x00007ff706cd0000 + 1c898e 
+EpicGamesLauncher 0x00007ff706cd0000 + 1aac01 
+EpicGamesLauncher 0x00007ff706cd0000 + 24d1a3 
+EpicGamesLauncher 0x00007ff706cd0000 + 3aa414 
+EpicGamesLauncher 0x00007ff706cd0000 + 3aa119 
+KERNEL32 0x00007ffa0ec30000 + 2e8d7 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>29796</ThreadID>
+				<ThreadName>Background Worker #3</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 
+KERNELBASE 0x00007ffa0c710000 + 376af 
+EpicGamesLauncher 0x00007ff706cd0000 + 3a98f3 
+EpicGamesLauncher 0x00007ff706cd0000 + 1b2452 
+EpicGamesLauncher 0x00007ff706cd0000 + 1af812 
+EpicGamesLauncher 0x00007ff706cd0000 + 1c898e 
+EpicGamesLauncher 0x00007ff706cd0000 + 1aac01 
+EpicGamesLauncher 0x00007ff706cd0000 + 24d1a3 
+EpicGamesLauncher 0x00007ff706cd0000 + 3aa414 
+EpicGamesLauncher 0x00007ff706cd0000 + 3aa119 
+KERNEL32 0x00007ffa0ec30000 + 2e8d7 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>29772</ThreadID>
+				<ThreadName>Background Worker #4</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 
+KERNELBASE 0x00007ffa0c710000 + 376af 
+EpicGamesLauncher 0x00007ff706cd0000 + 3a98f3 
+EpicGamesLauncher 0x00007ff706cd0000 + 1b2452 
+EpicGamesLauncher 0x00007ff706cd0000 + 1af812 
+EpicGamesLauncher 0x00007ff706cd0000 + 1c898e 
+EpicGamesLauncher 0x00007ff706cd0000 + 1aac01 
+EpicGamesLauncher 0x00007ff706cd0000 + 24d1a3 
+EpicGamesLauncher 0x00007ff706cd0000 + 3aa414 
+EpicGamesLauncher 0x00007ff706cd0000 + 3aa119 
+KERNEL32 0x00007ffa0ec30000 + 2e8d7 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>29804</ThreadID>
+				<ThreadName>Background Worker #5</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 
+KERNELBASE 0x00007ffa0c710000 + 376af 
+EpicGamesLauncher 0x00007ff706cd0000 + 3a98f3 
+EpicGamesLauncher 0x00007ff706cd0000 + 1b2452 
+EpicGamesLauncher 0x00007ff706cd0000 + 1af812 
+EpicGamesLauncher 0x00007ff706cd0000 + 1c898e 
+EpicGamesLauncher 0x00007ff706cd0000 + 1aac01 
+EpicGamesLauncher 0x00007ff706cd0000 + 24d1a3 
+EpicGamesLauncher 0x00007ff706cd0000 + 3aa414 
+EpicGamesLauncher 0x00007ff706cd0000 + 3aa119 
+KERNEL32 0x00007ffa0ec30000 + 2e8d7 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>29800</ThreadID>
+				<ThreadName>Background Worker #6</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 
+KERNELBASE 0x00007ffa0c710000 + 376af 
+EpicGamesLauncher 0x00007ff706cd0000 + 3a98f3 
+EpicGamesLauncher 0x00007ff706cd0000 + 1b2452 
+EpicGamesLauncher 0x00007ff706cd0000 + 1af812 
+EpicGamesLauncher 0x00007ff706cd0000 + 1c898e 
+EpicGamesLauncher 0x00007ff706cd0000 + 1aac01 
+EpicGamesLauncher 0x00007ff706cd0000 + 24d1a3 
+EpicGamesLauncher 0x00007ff706cd0000 + 3aa414 
+EpicGamesLauncher 0x00007ff706cd0000 + 3aa119 
+KERNEL32 0x00007ffa0ec30000 + 2e8d7 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>29780</ThreadID>
+				<ThreadName>Background Worker #7</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 
+KERNELBASE 0x00007ffa0c710000 + 376af 
+EpicGamesLauncher 0x00007ff706cd0000 + 3a98f3 
+EpicGamesLauncher 0x00007ff706cd0000 + 1b2452 
+EpicGamesLauncher 0x00007ff706cd0000 + 1af812 
+EpicGamesLauncher 0x00007ff706cd0000 + 1c898e 
+EpicGamesLauncher 0x00007ff706cd0000 + 1aac01 
+EpicGamesLauncher 0x00007ff706cd0000 + 24d1a3 
+EpicGamesLauncher 0x00007ff706cd0000 + 3aa414 
+EpicGamesLauncher 0x00007ff706cd0000 + 3aa119 
+KERNEL32 0x00007ffa0ec30000 + 2e8d7 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>20084</ThreadID>
+				<ThreadName>Background Worker #8</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 
+KERNELBASE 0x00007ffa0c710000 + 376af 
+EpicGamesLauncher 0x00007ff706cd0000 + 3a98f3 
+EpicGamesLauncher 0x00007ff706cd0000 + 1b2452 
+EpicGamesLauncher 0x00007ff706cd0000 + 1af812 
+EpicGamesLauncher 0x00007ff706cd0000 + 1c898e 
+EpicGamesLauncher 0x00007ff706cd0000 + 1aac01 
+EpicGamesLauncher 0x00007ff706cd0000 + 24d1a3 
+EpicGamesLauncher 0x00007ff706cd0000 + 3aa414 
+EpicGamesLauncher 0x00007ff706cd0000 + 3aa119 
+KERNEL32 0x00007ffa0ec30000 + 2e8d7 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>22496</ThreadID>
+				<ThreadName>Background Worker #9</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 
+KERNELBASE 0x00007ffa0c710000 + 376af 
+EpicGamesLauncher 0x00007ff706cd0000 + 3a98f3 
+EpicGamesLauncher 0x00007ff706cd0000 + 1b2452 
+EpicGamesLauncher 0x00007ff706cd0000 + 1af812 
+EpicGamesLauncher 0x00007ff706cd0000 + 1c898e 
+EpicGamesLauncher 0x00007ff706cd0000 + 1aac01 
+EpicGamesLauncher 0x00007ff706cd0000 + 24d1a3 
+EpicGamesLauncher 0x00007ff706cd0000 + 3aa414 
+EpicGamesLauncher 0x00007ff706cd0000 + 3aa119 
+KERNEL32 0x00007ffa0ec30000 + 2e8d7 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>4036</ThreadID>
+				<ThreadName>Background Worker #10</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 
+KERNELBASE 0x00007ffa0c710000 + 376af 
+EpicGamesLauncher 0x00007ff706cd0000 + 3a98f3 
+EpicGamesLauncher 0x00007ff706cd0000 + 1b2452 
+EpicGamesLauncher 0x00007ff706cd0000 + 1af812 
+EpicGamesLauncher 0x00007ff706cd0000 + 1c898e 
+EpicGamesLauncher 0x00007ff706cd0000 + 1aac01 
+EpicGamesLauncher 0x00007ff706cd0000 + 24d1a3 
+EpicGamesLauncher 0x00007ff706cd0000 + 3aa414 
+EpicGamesLauncher 0x00007ff706cd0000 + 3aa119 
+KERNEL32 0x00007ffa0ec30000 + 2e8d7 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>22500</ThreadID>
+				<ThreadName>Background Worker #11</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 162244 
+ntdll 0x00007ffa0f5c0000 + cee84 
+KERNELBASE 0x00007ffa0c710000 + 433f1 
+EpicGamesLauncher 0x00007ff706cd0000 + 3a81fc 
+EpicGamesLauncher 0x00007ff706cd0000 + 13aa797 
+EpicGamesLauncher 0x00007ff706cd0000 + 33b9dc 
+EpicGamesLauncher 0x00007ff706cd0000 + 3aa414 
+EpicGamesLauncher 0x00007ff706cd0000 + 3aa119 
+KERNEL32 0x00007ffa0ec30000 + 2e8d7 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>28808</ThreadID>
+				<ThreadName>TAsync 0</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 165814 
+ntdll 0x00007ffa0f5c0000 + 94d4e 
+KERNELBASE 0x00007ffa0c710000 + 3e268 
+MSVCP140 0x00007ff980e70000 + 12252 
+EpicGamesLauncher 0x00007ff706cd0000 + 143179a 
+EpicGamesLauncher 0x00007ff706cd0000 + 1441556 
+EpicGamesLauncher 0x00007ff706cd0000 + 1443aef 
+EpicGamesLauncher 0x00007ff706cd0000 + 33b9dc 
+EpicGamesLauncher 0x00007ff706cd0000 + 3aa414 
+EpicGamesLauncher 0x00007ff706cd0000 + 3aa119 
+KERNEL32 0x00007ffa0ec30000 + 2e8d7 
+</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>27128</ThreadID>
+				<ThreadName>TAsync 2</ThreadName>
+			</Thread>
+		</Threads>
+		<TimeOfCrash>639035943130270000</TimeOfCrash>
+		<bAllowToBeContacted>1</bAllowToBeContacted>
+		<CPUBrand>AMD Ryzen 7 7800X3D 8-Core Processor</CPUBrand>
+		<CrashReportClientVersion>1.0</CrashReportClientVersion>
+		<Modules>C:\Program Files\Epic Games\Launcher\Portal\Binaries\Win64\EpicGamesLauncher.exe
+C:\Program Files\Epic Games\Launcher\Engine\Binaries\ThirdParty\NVIDIA\GeForceNOW\Win64\GfnRuntimeSdk.dll
+C:\Program Files\Epic Games\Launcher\Engine\Binaries\ThirdParty\Windows\DirectX\x64\d3dcompiler_47.dll
+C:\Program Files\Epic Games\Launcher\Engine\Binaries\ThirdParty\CEF3\Win64\libcef.dll
+C:\Program Files\Epic Games\Launcher\Engine\Binaries\ThirdParty\CEF3\Win64\libEGL.dll
+C:\Program Files\Epic Games\Launcher\Engine\Binaries\ThirdParty\CEF3\Win64\libGLESv2.dll
+C:\Program Files\Epic Games\Launcher\Engine\Binaries\ThirdParty\CEF3\Win64\d3dcompiler_47.dll
+C:\Program Files\Epic Games\Launcher\Engine\Binaries\ThirdParty\CEF3\Win64\chrome_elf.dll
+C:\Program Files\Epic Games\Launcher\Engine\Binaries\ThirdParty\DbgHelp\dbghelp.dll
+C:\Program Files\Epic Games\Launcher\Portal\Binaries\Win64\msvcp140.dll
+C:\Program Files\Epic Games\Launcher\Portal\Binaries\Win64\VCRUNTIME140.dll
+C:\Program Files\Epic Games\Launcher\Portal\Binaries\Win64\VCRUNTIME140_1.dll</Modules>
+	</RuntimeProperties>
+	<PlatformProperties>
+		<PlatformIsRunningWindows>1</PlatformIsRunningWindows>
+		<PlatformIsRunningWine>false</PlatformIsRunningWine>
+		<IsRunningOnBattery>false</IsRunningOnBattery>
+		<DriveStats.Project.Name>C:/Program Files/Epic Games/Launcher/Portal/Binaries/Win64/</DriveStats.Project.Name>
+		<DriveStats.Project.Type>NVMe</DriveStats.Project.Type>
+		<DriveStats.Project.FreeSpaceKb>1099170232</DriveStats.Project.FreeSpaceKb>
+		<DriveStats.PersistentDownload.Name>C:/Users/memes/AppData/Local/EpicGamesLauncher/Saved/PersistentDownloadDir</DriveStats.PersistentDownload.Name>
+		<DriveStats.PersistentDownload.Type>NVMe</DriveStats.PersistentDownload.Type>
+		<DriveStats.PersistentDownload.FreeSpaceKb>1099170232</DriveStats.PersistentDownload.FreeSpaceKb>
+		<PlatformCallbackResult>0</PlatformCallbackResult>
+		<CrashTrigger>0</CrashTrigger>
+	</PlatformProperties>
+	<EngineData>
+</EngineData>
+	<GameData>
+</GameData>
+</FGenericCrashContext>
