@@ -2,47 +2,45 @@
 <FGenericCrashContext>
 	<RuntimeProperties>
 		<CrashVersion>3</CrashVersion>
-		<ExecutionGuid>CA0D6F3F4CAE9E00E9CDABAE61FBA367</ExecutionGuid>
-		<CrashGUID>UECC-Windows-AB84183A41EB9FA45F48B8B840CABCDC_0000</CrashGUID>
+		<ExecutionGuid>5B983D914DED39FA4B1C47905A68B513</ExecutionGuid>
+		<CrashGUID>UECC-Windows-864C10C046CFE98B286B16921C1DD2C6_0000</CrashGUID>
 		<IsEnsure>false</IsEnsure>
 		<IsStall>false</IsStall>
-		<IsAssert>true</IsAssert>
-		<CrashType>Assert</CrashType>
-		<ErrorMessage>Assertion failed: SetWindowRgn( HWnd, Region, false ) [File:D:\build\++Distro\Sync\Engine\Source\Runtime\ApplicationCore\Private\Windows\WindowsWindow.cpp] [Line: 480] 
-
-</ErrorMessage>
-		<CrashReporterMessage>We are very sorry that this crash occurred. Our goal is to prevent crashes like this from occurring in the future. Please help us track down and fix this crash by providing detailed information about what you were doing so that we may reproduce the crash and fix it quickly. You can also get help at &lt;a id=&quot;browser&quot; href=&quot;http://Launcherhelp.epicgames.com&quot; style=&quot;Hyperlink&quot;&gt;Epic Games Store Help&lt;/&gt;.
-
-Thanks for your help in improving the Epic Games Store.</CrashReporterMessage>
-		<CrashReporterMessage>Attended</CrashReporterMessage>
-		<ProcessId>20900</ProcessId>
-		<SecondsSinceStart>1467</SecondsSinceStart>
+		<IsAssert>false</IsAssert>
+		<CrashType>GPUCrash</CrashType>
+		<ErrorMessage>GPU Crash dump Triggered</ErrorMessage>
+		<CrashReporterMessage>We are very sorry that this crash occurred. Our goal is to prevent crashes like this from occurring in the future. Please help us track down and fix this crash by providing detailed information about what you were doing so that we may reproduce the crash and fix it quickly. Thanks for your help in improving Marvel Rivals.</CrashReporterMessage>
+		<AttendedStatus>Attended</AttendedStatus>
+		<ProcessId>24836</ProcessId>
+		<SecondsSinceStart>157</SecondsSinceStart>
 		<IsInternalBuild>false</IsInternalBuild>
 		<IsPerforceBuild>false</IsPerforceBuild>
 		<IsWithDebugInfo>true</IsWithDebugInfo>
 		<IsSourceDistribution>false</IsSourceDistribution>
-		<GameName>UE-EpicGamesLauncher</GameName>
-		<ExecutableName>EpicGamesLauncher</ExecutableName>
+		<GameName>UE-Marvel</GameName>
+		<ExecutableName>Marvel-Win64-Shipping</ExecutableName>
 		<BuildConfiguration>Shipping</BuildConfiguration>
 		<GameSessionID />
-		<PlatformName>WindowsEditor</PlatformName>
+		<UID>918160189</UID>
+		<DeviceID>A94842625D644C980D3C4EAC66F9D740</DeviceID>
+		<PlatformName>Windows</PlatformName>
 		<PlatformFullName>Win64 [Windows 11 (25H2) [10.0.26200.7462]  64b]</PlatformFullName>
 		<PlatformNameIni>Windows</PlatformNameIni>
 		<EngineMode>Game</EngineMode>
 		<EngineModeEx>Unset</EngineModeEx>
 		<DeploymentName />
-		<EngineVersion>5.5.4-0+UE5</EngineVersion>
-		<EngineCompatibleVersion>5.5.4-0+UE5</EngineCompatibleVersion>
-		<CommandLine>&quot;C:\Program Files\Epic Games\Launcher\Portal\Binaries\Win64\EpicGamesLauncher.exe&quot; -silent -launchcontext=boot -AllowSoftwareRendering</CommandLine>
-		<LanguageLCID>9</LanguageLCID>
+		<EngineVersion>5.3.2-2809676+++depot_marvel+S5.5_release</EngineVersion>
+		<EngineCompatibleVersion>5.3.2-2809676+++depot_marvel+S5.5_release</EngineCompatibleVersion>
+		<CommandLine>Marvel -bylauncher -culture=en -launcher=YYP@ -channel=Steam -app_channel=x20naxx2gb@steam -G7kL2mPq</CommandLine>
+		<LanguageLCID>0</LanguageLCID>
 		<AppDefaultLocale>en-US</AppDefaultLocale>
-		<BuildVersion>19.1.4-49337254+++UE5+Release-Distro-5.5</BuildVersion>
-		<Symbols>19.1.4-49337254***UE5*Release-Distro-5.5-Win64-Shipping</Symbols>
+		<BuildVersion>2809676</BuildVersion>
+		<Symbols>1.1.2809676.2809676-Win64-Shipping</Symbols>
 		<IsUERelease>true</IsUERelease>
 		<IsRequestingExit>false</IsRequestingExit>
 		<UserName />
-		<BaseDir>C:/Program Files/Epic Games/Launcher/Portal/Binaries/Win64/</BaseDir>
-		<RootDir>C:/Program Files/Epic Games/Launcher/</RootDir>
+		<BaseDir>C:/Program Files (x86)/Steam/steamapps/common/MarvelRivals/MarvelGame/Marvel/Binaries/Win64/</BaseDir>
+		<RootDir>C:/Program Files (x86)/Steam/steamapps/common/MarvelRivals/MarvelGame/</RootDir>
 		<MachineId>7FBF3C474EFEC815D00010A05AE2326E</MachineId>
 		<LoginId>7fbf3c474efec815d00010a05ae2326e</LoginId>
 		<EpicAccountId>7516d08efb7a43cb973c0366e8eaaef1</EpicAccountId>
@@ -59,580 +57,1366 @@ Thanks for your help in improving the Epic Games Store.</CrashReporterMessage>
 		<Misc.PrimaryGPUBrand>NVIDIA GeForce RTX 4070</Misc.PrimaryGPUBrand>
 		<Misc.OSVersionMajor>Windows 11 (25H2) [10.0.26200.7462]</Misc.OSVersionMajor>
 		<Misc.OSVersionMinor />
-		<Misc.AnticheatProvider />
 		<MemoryStats.TotalPhysical>33397129216</MemoryStats.TotalPhysical>
 		<MemoryStats.TotalVirtual>40913321984</MemoryStats.TotalVirtual>
 		<MemoryStats.PageSize>4096</MemoryStats.PageSize>
 		<MemoryStats.TotalPhysicalGB>32</MemoryStats.TotalPhysicalGB>
-		<MemoryStats.AvailablePhysical>20640346112</MemoryStats.AvailablePhysical>
-		<MemoryStats.AvailableVirtual>20538986496</MemoryStats.AvailableVirtual>
-		<MemoryStats.UsedPhysical>128139264</MemoryStats.UsedPhysical>
-		<MemoryStats.PeakUsedPhysical>251920384</MemoryStats.PeakUsedPhysical>
-		<MemoryStats.UsedVirtual>246358016</MemoryStats.UsedVirtual>
-		<MemoryStats.PeakUsedVirtual>313417728</MemoryStats.PeakUsedVirtual>
+		<MemoryStats.AvailablePhysical>11760496640</MemoryStats.AvailablePhysical>
+		<MemoryStats.AvailableVirtual>8120737792</MemoryStats.AvailableVirtual>
+		<MemoryStats.UsedPhysical>6143074304</MemoryStats.UsedPhysical>
+		<MemoryStats.PeakUsedPhysical>6163030016</MemoryStats.PeakUsedPhysical>
+		<MemoryStats.UsedVirtual>8159506432</MemoryStats.UsedVirtual>
+		<MemoryStats.PeakUsedVirtual>8489222144</MemoryStats.PeakUsedVirtual>
 		<MemoryStats.bIsOOM>0</MemoryStats.bIsOOM>
 		<MemoryStats.OOMAllocationSize>0</MemoryStats.OOMAllocationSize>
 		<MemoryStats.OOMAllocationAlignment>0</MemoryStats.OOMAllocationAlignment>
-		<NumMinidumpFramesToIgnore>5</NumMinidumpFramesToIgnore>
-		<CallStack>EpicGamesLauncher
-EpicGamesLauncher
-EpicGamesLauncher
-EpicGamesLauncher
-EpicGamesLauncher
-EpicGamesLauncher
-EpicGamesLauncher
-EpicGamesLauncher
-EpicGamesLauncher
-EpicGamesLauncher
-EpicGamesLauncher
-EpicGamesLauncher
+		<NumMinidumpFramesToIgnore>2</NumMinidumpFramesToIgnore>
+		<CallStack>Marvel_Win64_Shipping
+Marvel_Win64_Shipping
+Marvel_Win64_Shipping
+Marvel_Win64_Shipping
+Marvel_Win64_Shipping
+Marvel_Win64_Shipping
+Marvel_Win64_Shipping
+Marvel_Win64_Shipping
+Marvel_Win64_Shipping
+Marvel_Win64_Shipping
+Marvel_Win64_Shipping
+Marvel_Win64_Shipping
+Marvel_Win64_Shipping
 kernel32
 ntdll</CallStack>
-		<PCallStack>
-
-EpicGamesLauncher 0x00007ff706cd0000 + 87684d 
-EpicGamesLauncher 0x00007ff706cd0000 + 9ba0dd 
-EpicGamesLauncher 0x00007ff706cd0000 + 9b9f3b 
-EpicGamesLauncher 0x00007ff706cd0000 + a84db0 
-EpicGamesLauncher 0x00007ff706cd0000 + a7150c 
-EpicGamesLauncher 0x00007ff706cd0000 + a85699 
-EpicGamesLauncher 0x00007ff706cd0000 + a97910 
-EpicGamesLauncher 0x00007ff706cd0000 + a97704 
-EpicGamesLauncher 0x00007ff706cd0000 + 1c17894 
-EpicGamesLauncher 0x00007ff706cd0000 + 1d85894 
-EpicGamesLauncher 0x00007ff706cd0000 + 1d8817b 
-EpicGamesLauncher 0x00007ff706cd0000 + 22e9f86 
-KERNEL32 0x00007ffa0ec30000 + 2e8d7 
-</PCallStack>
-		<PCallStackHash>FDE172084DD9487CDBFAE55D0CA6207F449F9635</PCallStackHash>
+		<PCallStack>Marvel-Win64-Shipping 0x00007ff76f4d0000 + 2390912 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 2391a71 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 23827f7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 2381b31 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 238adbd Marvel-Win64-Shipping 0x00007ff76f4d0000 + 233aeef Marvel-Win64-Shipping 0x00007ff76f4d0000 + 233aa1d Marvel-Win64-Shipping 0x00007ff76f4d0000 + 236f3c3 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 246c846 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 246e534 Marvel-Win64-Shipping 0x00007ff76f4d0000 + dfd588 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</PCallStack>
+		<PCallStackHash>DA39A3EE5E6B4B0D3255BFEF95601890AFD80709</PCallStackHash>
 		<Threads>
 			<Thread>
-				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 
-KERNELBASE 0x00007ffa0c710000 + 376af 
-EpicGamesLauncher 0x00007ff706cd0000 + 3a42dd 
-EpicGamesLauncher 0x00007ff706cd0000 + 230561e 
-VCRUNTIME140 0x00007ff9f3170000 + e5cf 
-ntdll 0x00007ffa0f5c0000 + 1662ff 
-ntdll 0x00007ffa0f5c0000 + 12327 
-ntdll 0x00007ffa0f5c0000 + a961 
-KERNELBASE 0x00007ffa0c710000 + c782a 
-EpicGamesLauncher 0x00007ff706cd0000 + 3a6a43 
-EpicGamesLauncher 0x00007ff706cd0000 + 336670 
-EpicGamesLauncher 0x00007ff706cd0000 + 2cf33f 
-EpicGamesLauncher 0x00007ff706cd0000 + 2d132c 
-EpicGamesLauncher 0x00007ff706cd0000 + 87684d 
-EpicGamesLauncher 0x00007ff706cd0000 + 9ba0dd 
-EpicGamesLauncher 0x00007ff706cd0000 + 9b9f3b 
-EpicGamesLauncher 0x00007ff706cd0000 + a84db0 
-EpicGamesLauncher 0x00007ff706cd0000 + a7150c 
-EpicGamesLauncher 0x00007ff706cd0000 + a85699 
-EpicGamesLauncher 0x00007ff706cd0000 + a97910 
-EpicGamesLauncher 0x00007ff706cd0000 + a97704 
-EpicGamesLauncher 0x00007ff706cd0000 + 1c17894 
-EpicGamesLauncher 0x00007ff706cd0000 + 1d85894 
-EpicGamesLauncher 0x00007ff706cd0000 + 1d8817b 
-EpicGamesLauncher 0x00007ff706cd0000 + 22e9f86 
-KERNEL32 0x00007ffa0ec30000 + 2e8d7 
-</CallStack>
-				<IsCrashed>true</IsCrashed>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5f74e Marvel-Win64-Shipping 0x00007ff76f4d0000 + 2523d48 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 2538340 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 42193bb Marvel-Win64-Shipping 0x00007ff76f4d0000 + 42218bc Marvel-Win64-Shipping 0x00007ff76f4d0000 + 422193a Marvel-Win64-Shipping 0x00007ff76f4d0000 + 4222a18 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 422b174 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 934d692 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
 				<Registers />
-				<ThreadID>24324</ThreadID>
+				<ThreadID>16300</ThreadID>
 				<ThreadName>GameThread</ThreadName>
 			</Thread>
 			<Thread>
-				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 
-KERNELBASE 0x00007ffa0c710000 + 376af 
-EpicGamesLauncher 0x00007ff706cd0000 + 3a98f3 
-EpicGamesLauncher 0x00007ff706cd0000 + 24cfbe 
-EpicGamesLauncher 0x00007ff706cd0000 + 3aa414 
-EpicGamesLauncher 0x00007ff706cd0000 + 3aa119 
-KERNEL32 0x00007ffa0ec30000 + 2e8d7 
-</CallStack>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 1622e4 KERNELBASE 0x00007ffa0c710000 + c29c4 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5a2d8 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5ad94 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f53454 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c61a KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
 				<IsCrashed>false</IsCrashed>
 				<Registers />
-				<ThreadID>16636</ThreadID>
-				<ThreadName>BackgroundThreadPool #0</ThreadName>
+				<ThreadID>17272</ThreadID>
+				<ThreadName>Unknown</ThreadName>
 			</Thread>
 			<Thread>
-				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 
-KERNELBASE 0x00007ffa0c710000 + 376af 
-EpicGamesLauncher 0x00007ff706cd0000 + 3a98f3 
-EpicGamesLauncher 0x00007ff706cd0000 + 24cfbe 
-EpicGamesLauncher 0x00007ff706cd0000 + 3aa414 
-EpicGamesLauncher 0x00007ff706cd0000 + 3aa119 
-KERNEL32 0x00007ffa0ec30000 + 2e8d7 
-</CallStack>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5f74e Marvel-Win64-Shipping 0x00007ff76f4d0000 + d93f83 Marvel-Win64-Shipping 0x00007ff76f4d0000 + d955c6 Marvel-Win64-Shipping 0x00007ff76f4d0000 + d7c330 Marvel-Win64-Shipping 0x00007ff76f4d0000 + dfd764 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
 				<IsCrashed>false</IsCrashed>
 				<Registers />
-				<ThreadID>28976</ThreadID>
-				<ThreadName>BackgroundThreadPool #1</ThreadName>
-			</Thread>
-			<Thread>
-				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 
-KERNELBASE 0x00007ffa0c710000 + 376af 
-EpicGamesLauncher 0x00007ff706cd0000 + 3a98f3 
-EpicGamesLauncher 0x00007ff706cd0000 + 1b2452 
-EpicGamesLauncher 0x00007ff706cd0000 + 1af812 
-EpicGamesLauncher 0x00007ff706cd0000 + 1c898e 
-EpicGamesLauncher 0x00007ff706cd0000 + 1aac01 
-EpicGamesLauncher 0x00007ff706cd0000 + 24d1a3 
-EpicGamesLauncher 0x00007ff706cd0000 + 3aa414 
-EpicGamesLauncher 0x00007ff706cd0000 + 3aa119 
-KERNEL32 0x00007ffa0ec30000 + 2e8d7 
-</CallStack>
-				<IsCrashed>false</IsCrashed>
-				<Registers />
-				<ThreadID>29000</ThreadID>
+				<ThreadID>30512</ThreadID>
 				<ThreadName>Foreground Worker #0</ThreadName>
 			</Thread>
 			<Thread>
-				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 
-KERNELBASE 0x00007ffa0c710000 + 376af 
-EpicGamesLauncher 0x00007ff706cd0000 + 3a98f3 
-EpicGamesLauncher 0x00007ff706cd0000 + 1b2452 
-EpicGamesLauncher 0x00007ff706cd0000 + 1af812 
-EpicGamesLauncher 0x00007ff706cd0000 + 1c898e 
-EpicGamesLauncher 0x00007ff706cd0000 + 1aac01 
-EpicGamesLauncher 0x00007ff706cd0000 + 24d1a3 
-EpicGamesLauncher 0x00007ff706cd0000 + 3aa414 
-EpicGamesLauncher 0x00007ff706cd0000 + 3aa119 
-KERNEL32 0x00007ffa0ec30000 + 2e8d7 
-</CallStack>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5f74e Marvel-Win64-Shipping 0x00007ff76f4d0000 + d93f83 Marvel-Win64-Shipping 0x00007ff76f4d0000 + d955c6 Marvel-Win64-Shipping 0x00007ff76f4d0000 + d7c330 Marvel-Win64-Shipping 0x00007ff76f4d0000 + dfd764 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
 				<IsCrashed>false</IsCrashed>
 				<Registers />
-				<ThreadID>28996</ThreadID>
+				<ThreadID>10460</ThreadID>
 				<ThreadName>Foreground Worker #1</ThreadName>
 			</Thread>
 			<Thread>
-				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 
-KERNELBASE 0x00007ffa0c710000 + 376af 
-EpicGamesLauncher 0x00007ff706cd0000 + 3a98f3 
-EpicGamesLauncher 0x00007ff706cd0000 + 1b2452 
-EpicGamesLauncher 0x00007ff706cd0000 + 1af812 
-EpicGamesLauncher 0x00007ff706cd0000 + 1c898e 
-EpicGamesLauncher 0x00007ff706cd0000 + 1aac01 
-EpicGamesLauncher 0x00007ff706cd0000 + 24d1a3 
-EpicGamesLauncher 0x00007ff706cd0000 + 3aa414 
-EpicGamesLauncher 0x00007ff706cd0000 + 3aa119 
-KERNEL32 0x00007ffa0ec30000 + 2e8d7 
-</CallStack>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5f74e Marvel-Win64-Shipping 0x00007ff76f4d0000 + d93f83 Marvel-Win64-Shipping 0x00007ff76f4d0000 + d955c6 Marvel-Win64-Shipping 0x00007ff76f4d0000 + d7c330 Marvel-Win64-Shipping 0x00007ff76f4d0000 + dfd764 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
 				<IsCrashed>false</IsCrashed>
 				<Registers />
-				<ThreadID>28992</ThreadID>
-				<ThreadName>Background Worker #0</ThreadName>
-			</Thread>
-			<Thread>
-				<CallStack>ntdll 0x00007ffa0f5c0000 + 162244 
-ntdll 0x00007ffa0f5c0000 + cee84 
-KERNELBASE 0x00007ffa0c710000 + 433f1 
-EpicGamesLauncher 0x00007ff706cd0000 + 33bc00 
-EpicGamesLauncher 0x00007ff706cd0000 + 3aa414 
-EpicGamesLauncher 0x00007ff706cd0000 + 3aa119 
-KERNEL32 0x00007ffa0ec30000 + 2e8d7 
-</CallStack>
-				<IsCrashed>false</IsCrashed>
-				<Registers />
-				<ThreadID>29044</ThreadID>
-				<ThreadName>FAsyncWriter_EpicGamesLauncher</ThreadName>
-			</Thread>
-			<Thread>
-				<CallStack>ntdll 0x00007ffa0f5c0000 + 165814 
-ntdll 0x00007ffa0f5c0000 + 9c1c3 
-KERNELBASE 0x00007ffa0c710000 + df8b8 
-EpicGamesLauncher 0x00007ff706cd0000 + 2f0eec 
-EpicGamesLauncher 0x00007ff706cd0000 + 1c784d 
-EpicGamesLauncher 0x00007ff706cd0000 + 1c75dc 
-EpicGamesLauncher 0x00007ff706cd0000 + 342cd6 
-EpicGamesLauncher 0x00007ff706cd0000 + 24d1a3 
-EpicGamesLauncher 0x00007ff706cd0000 + 3aa414 
-EpicGamesLauncher 0x00007ff706cd0000 + 3aa119 
-KERNEL32 0x00007ffa0ec30000 + 2e8d7 
-</CallStack>
-				<IsCrashed>false</IsCrashed>
-				<Registers />
-				<ThreadID>24388</ThreadID>
-				<ThreadName>OutputDeviceRedirector</ThreadName>
-			</Thread>
-			<Thread>
-				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 
-KERNELBASE 0x00007ffa0c710000 + 376af 
-EpicGamesLauncher 0x00007ff706cd0000 + 3a98f3 
-EpicGamesLauncher 0x00007ff706cd0000 + 24cfbe 
-EpicGamesLauncher 0x00007ff706cd0000 + 3aa414 
-EpicGamesLauncher 0x00007ff706cd0000 + 3aa119 
-KERNEL32 0x00007ffa0ec30000 + 2e8d7 
-</CallStack>
-				<IsCrashed>false</IsCrashed>
-				<Registers />
-				<ThreadID>16548</ThreadID>
-				<ThreadName>IOThreadPool #0</ThreadName>
-			</Thread>
-			<Thread>
-				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 
-KERNELBASE 0x00007ffa0c710000 + 376af 
-EpicGamesLauncher 0x00007ff706cd0000 + 3a98f3 
-EpicGamesLauncher 0x00007ff706cd0000 + 24cfbe 
-EpicGamesLauncher 0x00007ff706cd0000 + 3aa414 
-EpicGamesLauncher 0x00007ff706cd0000 + 3aa119 
-KERNEL32 0x00007ffa0ec30000 + 2e8d7 
-</CallStack>
-				<IsCrashed>false</IsCrashed>
-				<Registers />
-				<ThreadID>29212</ThreadID>
-				<ThreadName>IOThreadPool #1</ThreadName>
-			</Thread>
-			<Thread>
-				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 
-KERNELBASE 0x00007ffa0c710000 + 376af 
-EpicGamesLauncher 0x00007ff706cd0000 + 3a98f3 
-EpicGamesLauncher 0x00007ff706cd0000 + 24cfbe 
-EpicGamesLauncher 0x00007ff706cd0000 + 3aa414 
-EpicGamesLauncher 0x00007ff706cd0000 + 3aa119 
-KERNEL32 0x00007ffa0ec30000 + 2e8d7 
-</CallStack>
-				<IsCrashed>false</IsCrashed>
-				<Registers />
-				<ThreadID>28800</ThreadID>
-				<ThreadName>IOThreadPool #2</ThreadName>
-			</Thread>
-			<Thread>
-				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 
-KERNELBASE 0x00007ffa0c710000 + 376af 
-EpicGamesLauncher 0x00007ff706cd0000 + 3a98f3 
-EpicGamesLauncher 0x00007ff706cd0000 + 24cfbe 
-EpicGamesLauncher 0x00007ff706cd0000 + 3aa414 
-EpicGamesLauncher 0x00007ff706cd0000 + 3aa119 
-KERNEL32 0x00007ffa0ec30000 + 2e8d7 
-</CallStack>
-				<IsCrashed>false</IsCrashed>
-				<Registers />
-				<ThreadID>28432</ThreadID>
-				<ThreadName>IOThreadPool #3</ThreadName>
-			</Thread>
-			<Thread>
-				<CallStack>ntdll 0x00007ffa0f5c0000 + 162714 
-KERNELBASE 0x00007ffa0c710000 + 3df83 
-EpicGamesLauncher 0x00007ff706cd0000 + 209a057 
-EpicGamesLauncher 0x00007ff706cd0000 + 2097e9d 
-EpicGamesLauncher 0x00007ff706cd0000 + 7de5dc 
-EpicGamesLauncher 0x00007ff706cd0000 + 7ddd6b 
-EpicGamesLauncher 0x00007ff706cd0000 + 7dde06 
-EpicGamesLauncher 0x00007ff706cd0000 + 3aa414 
-EpicGamesLauncher 0x00007ff706cd0000 + 3aa119 
-KERNEL32 0x00007ffa0ec30000 + 2e8d7 
-</CallStack>
-				<IsCrashed>false</IsCrashed>
-				<Registers />
-				<ThreadID>29992</ThreadID>
-				<ThreadName>HttpManagerThread</ThreadName>
-			</Thread>
-			<Thread>
-				<CallStack>ntdll 0x00007ffa0f5c0000 + 162244 
-ntdll 0x00007ffa0f5c0000 + cee84 
-KERNELBASE 0x00007ffa0c710000 + 433f1 
-EpicGamesLauncher 0x00007ff706cd0000 + cfffb6 
-EpicGamesLauncher 0x00007ff706cd0000 + 3aa414 
-EpicGamesLauncher 0x00007ff706cd0000 + 3aa119 
-KERNEL32 0x00007ffa0ec30000 + 2e8d7 
-</CallStack>
-				<IsCrashed>false</IsCrashed>
-				<Registers />
-				<ThreadID>29996</ThreadID>
-				<ThreadName>LibwebsocketsThread</ThreadName>
-			</Thread>
-			<Thread>
-				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 
-KERNELBASE 0x00007ffa0c710000 + 376af 
-EpicGamesLauncher 0x00007ff706cd0000 + 3a98f3 
-EpicGamesLauncher 0x00007ff706cd0000 + 832df6 
-EpicGamesLauncher 0x00007ff706cd0000 + 3aa414 
-EpicGamesLauncher 0x00007ff706cd0000 + 3aa119 
-KERNEL32 0x00007ffa0ec30000 + 2e8d7 
-</CallStack>
-				<IsCrashed>false</IsCrashed>
-				<Registers />
-				<ThreadID>30000</ThreadID>
-				<ThreadName>OnlineAsyncTaskThreadMcp DefaultInstance</ThreadName>
-			</Thread>
-			<Thread>
-				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 
-KERNELBASE 0x00007ffa0c710000 + 376af 
-EpicGamesLauncher 0x00007ff706cd0000 + 3a98f3 
-EpicGamesLauncher 0x00007ff706cd0000 + 126d20b 
-EpicGamesLauncher 0x00007ff706cd0000 + 3aa414 
-EpicGamesLauncher 0x00007ff706cd0000 + 3aa119 
-KERNEL32 0x00007ffa0ec30000 + 2e8d7 
-</CallStack>
-				<IsCrashed>false</IsCrashed>
-				<Registers />
-				<ThreadID>30688</ThreadID>
-				<ThreadName>FileReaderService</ThreadName>
-			</Thread>
-			<Thread>
-				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 
-KERNELBASE 0x00007ffa0c710000 + 376af 
-EpicGamesLauncher 0x00007ff706cd0000 + 3a98f3 
-EpicGamesLauncher 0x00007ff706cd0000 + 1b2452 
-EpicGamesLauncher 0x00007ff706cd0000 + 1af812 
-EpicGamesLauncher 0x00007ff706cd0000 + 1c898e 
-EpicGamesLauncher 0x00007ff706cd0000 + 1aac01 
-EpicGamesLauncher 0x00007ff706cd0000 + 24d1a3 
-EpicGamesLauncher 0x00007ff706cd0000 + 3aa414 
-EpicGamesLauncher 0x00007ff706cd0000 + 3aa119 
-KERNEL32 0x00007ffa0ec30000 + 2e8d7 
-</CallStack>
-				<IsCrashed>false</IsCrashed>
-				<Registers />
-				<ThreadID>30716</ThreadID>
-				<ThreadName>Background Worker #1</ThreadName>
-			</Thread>
-			<Thread>
-				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 
-KERNELBASE 0x00007ffa0c710000 + 376af 
-EpicGamesLauncher 0x00007ff706cd0000 + 3a98f3 
-EpicGamesLauncher 0x00007ff706cd0000 + 1b2452 
-EpicGamesLauncher 0x00007ff706cd0000 + 1af812 
-EpicGamesLauncher 0x00007ff706cd0000 + 1c898e 
-EpicGamesLauncher 0x00007ff706cd0000 + 1aac01 
-EpicGamesLauncher 0x00007ff706cd0000 + 24d1a3 
-EpicGamesLauncher 0x00007ff706cd0000 + 3aa414 
-EpicGamesLauncher 0x00007ff706cd0000 + 3aa119 
-KERNEL32 0x00007ffa0ec30000 + 2e8d7 
-</CallStack>
-				<IsCrashed>false</IsCrashed>
-				<Registers />
-				<ThreadID>29792</ThreadID>
+				<ThreadID>3684</ThreadID>
 				<ThreadName>Background Worker #2</ThreadName>
 			</Thread>
 			<Thread>
-				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 
-KERNELBASE 0x00007ffa0c710000 + 376af 
-EpicGamesLauncher 0x00007ff706cd0000 + 3a98f3 
-EpicGamesLauncher 0x00007ff706cd0000 + 1b2452 
-EpicGamesLauncher 0x00007ff706cd0000 + 1af812 
-EpicGamesLauncher 0x00007ff706cd0000 + 1c898e 
-EpicGamesLauncher 0x00007ff706cd0000 + 1aac01 
-EpicGamesLauncher 0x00007ff706cd0000 + 24d1a3 
-EpicGamesLauncher 0x00007ff706cd0000 + 3aa414 
-EpicGamesLauncher 0x00007ff706cd0000 + 3aa119 
-KERNEL32 0x00007ffa0ec30000 + 2e8d7 
-</CallStack>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5f74e Marvel-Win64-Shipping 0x00007ff76f4d0000 + d93f83 Marvel-Win64-Shipping 0x00007ff76f4d0000 + d955c6 Marvel-Win64-Shipping 0x00007ff76f4d0000 + d7c330 Marvel-Win64-Shipping 0x00007ff76f4d0000 + dfd764 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
 				<IsCrashed>false</IsCrashed>
 				<Registers />
-				<ThreadID>29796</ThreadID>
+				<ThreadID>8864</ThreadID>
 				<ThreadName>Background Worker #3</ThreadName>
 			</Thread>
 			<Thread>
-				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 
-KERNELBASE 0x00007ffa0c710000 + 376af 
-EpicGamesLauncher 0x00007ff706cd0000 + 3a98f3 
-EpicGamesLauncher 0x00007ff706cd0000 + 1b2452 
-EpicGamesLauncher 0x00007ff706cd0000 + 1af812 
-EpicGamesLauncher 0x00007ff706cd0000 + 1c898e 
-EpicGamesLauncher 0x00007ff706cd0000 + 1aac01 
-EpicGamesLauncher 0x00007ff706cd0000 + 24d1a3 
-EpicGamesLauncher 0x00007ff706cd0000 + 3aa414 
-EpicGamesLauncher 0x00007ff706cd0000 + 3aa119 
-KERNEL32 0x00007ffa0ec30000 + 2e8d7 
-</CallStack>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5f74e Marvel-Win64-Shipping 0x00007ff76f4d0000 + d93f83 Marvel-Win64-Shipping 0x00007ff76f4d0000 + d955c6 Marvel-Win64-Shipping 0x00007ff76f4d0000 + d7c330 Marvel-Win64-Shipping 0x00007ff76f4d0000 + dfd764 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
 				<IsCrashed>false</IsCrashed>
 				<Registers />
-				<ThreadID>29772</ThreadID>
+				<ThreadID>27264</ThreadID>
 				<ThreadName>Background Worker #4</ThreadName>
 			</Thread>
 			<Thread>
-				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 
-KERNELBASE 0x00007ffa0c710000 + 376af 
-EpicGamesLauncher 0x00007ff706cd0000 + 3a98f3 
-EpicGamesLauncher 0x00007ff706cd0000 + 1b2452 
-EpicGamesLauncher 0x00007ff706cd0000 + 1af812 
-EpicGamesLauncher 0x00007ff706cd0000 + 1c898e 
-EpicGamesLauncher 0x00007ff706cd0000 + 1aac01 
-EpicGamesLauncher 0x00007ff706cd0000 + 24d1a3 
-EpicGamesLauncher 0x00007ff706cd0000 + 3aa414 
-EpicGamesLauncher 0x00007ff706cd0000 + 3aa119 
-KERNEL32 0x00007ffa0ec30000 + 2e8d7 
-</CallStack>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5f74e Marvel-Win64-Shipping 0x00007ff76f4d0000 + d93f83 Marvel-Win64-Shipping 0x00007ff76f4d0000 + d955c6 Marvel-Win64-Shipping 0x00007ff76f4d0000 + d7c330 Marvel-Win64-Shipping 0x00007ff76f4d0000 + dfd764 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
 				<IsCrashed>false</IsCrashed>
 				<Registers />
-				<ThreadID>29804</ThreadID>
+				<ThreadID>4116</ThreadID>
 				<ThreadName>Background Worker #5</ThreadName>
 			</Thread>
 			<Thread>
-				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 
-KERNELBASE 0x00007ffa0c710000 + 376af 
-EpicGamesLauncher 0x00007ff706cd0000 + 3a98f3 
-EpicGamesLauncher 0x00007ff706cd0000 + 1b2452 
-EpicGamesLauncher 0x00007ff706cd0000 + 1af812 
-EpicGamesLauncher 0x00007ff706cd0000 + 1c898e 
-EpicGamesLauncher 0x00007ff706cd0000 + 1aac01 
-EpicGamesLauncher 0x00007ff706cd0000 + 24d1a3 
-EpicGamesLauncher 0x00007ff706cd0000 + 3aa414 
-EpicGamesLauncher 0x00007ff706cd0000 + 3aa119 
-KERNEL32 0x00007ffa0ec30000 + 2e8d7 
-</CallStack>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5f74e Marvel-Win64-Shipping 0x00007ff76f4d0000 + d93f83 Marvel-Win64-Shipping 0x00007ff76f4d0000 + d955c6 Marvel-Win64-Shipping 0x00007ff76f4d0000 + d7c330 Marvel-Win64-Shipping 0x00007ff76f4d0000 + dfd764 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
 				<IsCrashed>false</IsCrashed>
 				<Registers />
-				<ThreadID>29800</ThreadID>
+				<ThreadID>2644</ThreadID>
 				<ThreadName>Background Worker #6</ThreadName>
 			</Thread>
 			<Thread>
-				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 
-KERNELBASE 0x00007ffa0c710000 + 376af 
-EpicGamesLauncher 0x00007ff706cd0000 + 3a98f3 
-EpicGamesLauncher 0x00007ff706cd0000 + 1b2452 
-EpicGamesLauncher 0x00007ff706cd0000 + 1af812 
-EpicGamesLauncher 0x00007ff706cd0000 + 1c898e 
-EpicGamesLauncher 0x00007ff706cd0000 + 1aac01 
-EpicGamesLauncher 0x00007ff706cd0000 + 24d1a3 
-EpicGamesLauncher 0x00007ff706cd0000 + 3aa414 
-EpicGamesLauncher 0x00007ff706cd0000 + 3aa119 
-KERNEL32 0x00007ffa0ec30000 + 2e8d7 
-</CallStack>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5f74e Marvel-Win64-Shipping 0x00007ff76f4d0000 + d93f83 Marvel-Win64-Shipping 0x00007ff76f4d0000 + d955c6 Marvel-Win64-Shipping 0x00007ff76f4d0000 + d7c330 Marvel-Win64-Shipping 0x00007ff76f4d0000 + dfd764 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
 				<IsCrashed>false</IsCrashed>
 				<Registers />
-				<ThreadID>29780</ThreadID>
+				<ThreadID>11404</ThreadID>
 				<ThreadName>Background Worker #7</ThreadName>
 			</Thread>
 			<Thread>
-				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 
-KERNELBASE 0x00007ffa0c710000 + 376af 
-EpicGamesLauncher 0x00007ff706cd0000 + 3a98f3 
-EpicGamesLauncher 0x00007ff706cd0000 + 1b2452 
-EpicGamesLauncher 0x00007ff706cd0000 + 1af812 
-EpicGamesLauncher 0x00007ff706cd0000 + 1c898e 
-EpicGamesLauncher 0x00007ff706cd0000 + 1aac01 
-EpicGamesLauncher 0x00007ff706cd0000 + 24d1a3 
-EpicGamesLauncher 0x00007ff706cd0000 + 3aa414 
-EpicGamesLauncher 0x00007ff706cd0000 + 3aa119 
-KERNEL32 0x00007ffa0ec30000 + 2e8d7 
-</CallStack>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5f74e Marvel-Win64-Shipping 0x00007ff76f4d0000 + d93f83 Marvel-Win64-Shipping 0x00007ff76f4d0000 + d955c6 Marvel-Win64-Shipping 0x00007ff76f4d0000 + d7c330 Marvel-Win64-Shipping 0x00007ff76f4d0000 + dfd764 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
 				<IsCrashed>false</IsCrashed>
 				<Registers />
-				<ThreadID>20084</ThreadID>
+				<ThreadID>17072</ThreadID>
 				<ThreadName>Background Worker #8</ThreadName>
 			</Thread>
 			<Thread>
-				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 
-KERNELBASE 0x00007ffa0c710000 + 376af 
-EpicGamesLauncher 0x00007ff706cd0000 + 3a98f3 
-EpicGamesLauncher 0x00007ff706cd0000 + 1b2452 
-EpicGamesLauncher 0x00007ff706cd0000 + 1af812 
-EpicGamesLauncher 0x00007ff706cd0000 + 1c898e 
-EpicGamesLauncher 0x00007ff706cd0000 + 1aac01 
-EpicGamesLauncher 0x00007ff706cd0000 + 24d1a3 
-EpicGamesLauncher 0x00007ff706cd0000 + 3aa414 
-EpicGamesLauncher 0x00007ff706cd0000 + 3aa119 
-KERNEL32 0x00007ffa0ec30000 + 2e8d7 
-</CallStack>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5f74e Marvel-Win64-Shipping 0x00007ff76f4d0000 + d93f83 Marvel-Win64-Shipping 0x00007ff76f4d0000 + d955c6 Marvel-Win64-Shipping 0x00007ff76f4d0000 + d7c330 Marvel-Win64-Shipping 0x00007ff76f4d0000 + dfd764 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
 				<IsCrashed>false</IsCrashed>
 				<Registers />
-				<ThreadID>22496</ThreadID>
+				<ThreadID>21868</ThreadID>
 				<ThreadName>Background Worker #9</ThreadName>
 			</Thread>
 			<Thread>
-				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 
-KERNELBASE 0x00007ffa0c710000 + 376af 
-EpicGamesLauncher 0x00007ff706cd0000 + 3a98f3 
-EpicGamesLauncher 0x00007ff706cd0000 + 1b2452 
-EpicGamesLauncher 0x00007ff706cd0000 + 1af812 
-EpicGamesLauncher 0x00007ff706cd0000 + 1c898e 
-EpicGamesLauncher 0x00007ff706cd0000 + 1aac01 
-EpicGamesLauncher 0x00007ff706cd0000 + 24d1a3 
-EpicGamesLauncher 0x00007ff706cd0000 + 3aa414 
-EpicGamesLauncher 0x00007ff706cd0000 + 3aa119 
-KERNEL32 0x00007ffa0ec30000 + 2e8d7 
-</CallStack>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5f74e Marvel-Win64-Shipping 0x00007ff76f4d0000 + d93f83 Marvel-Win64-Shipping 0x00007ff76f4d0000 + d955c6 Marvel-Win64-Shipping 0x00007ff76f4d0000 + d7c330 Marvel-Win64-Shipping 0x00007ff76f4d0000 + dfd764 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
 				<IsCrashed>false</IsCrashed>
 				<Registers />
-				<ThreadID>4036</ThreadID>
+				<ThreadID>24192</ThreadID>
 				<ThreadName>Background Worker #10</ThreadName>
 			</Thread>
 			<Thread>
-				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 
-KERNELBASE 0x00007ffa0c710000 + 376af 
-EpicGamesLauncher 0x00007ff706cd0000 + 3a98f3 
-EpicGamesLauncher 0x00007ff706cd0000 + 1b2452 
-EpicGamesLauncher 0x00007ff706cd0000 + 1af812 
-EpicGamesLauncher 0x00007ff706cd0000 + 1c898e 
-EpicGamesLauncher 0x00007ff706cd0000 + 1aac01 
-EpicGamesLauncher 0x00007ff706cd0000 + 24d1a3 
-EpicGamesLauncher 0x00007ff706cd0000 + 3aa414 
-EpicGamesLauncher 0x00007ff706cd0000 + 3aa119 
-KERNEL32 0x00007ffa0ec30000 + 2e8d7 
-</CallStack>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5f74e Marvel-Win64-Shipping 0x00007ff76f4d0000 + d93f83 Marvel-Win64-Shipping 0x00007ff76f4d0000 + d955c6 Marvel-Win64-Shipping 0x00007ff76f4d0000 + d7c330 Marvel-Win64-Shipping 0x00007ff76f4d0000 + dfd764 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
 				<IsCrashed>false</IsCrashed>
 				<Registers />
-				<ThreadID>22500</ThreadID>
+				<ThreadID>19440</ThreadID>
 				<ThreadName>Background Worker #11</ThreadName>
 			</Thread>
 			<Thread>
-				<CallStack>ntdll 0x00007ffa0f5c0000 + 162244 
-ntdll 0x00007ffa0f5c0000 + cee84 
-KERNELBASE 0x00007ffa0c710000 + 433f1 
-EpicGamesLauncher 0x00007ff706cd0000 + 3a81fc 
-EpicGamesLauncher 0x00007ff706cd0000 + 13aa797 
-EpicGamesLauncher 0x00007ff706cd0000 + 33b9dc 
-EpicGamesLauncher 0x00007ff706cd0000 + 3aa414 
-EpicGamesLauncher 0x00007ff706cd0000 + 3aa119 
-KERNEL32 0x00007ffa0ec30000 + 2e8d7 
-</CallStack>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5f74e Marvel-Win64-Shipping 0x00007ff76f4d0000 + d93f83 Marvel-Win64-Shipping 0x00007ff76f4d0000 + d955c6 Marvel-Win64-Shipping 0x00007ff76f4d0000 + d7c330 Marvel-Win64-Shipping 0x00007ff76f4d0000 + dfd764 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
 				<IsCrashed>false</IsCrashed>
 				<Registers />
-				<ThreadID>28808</ThreadID>
-				<ThreadName>TAsync 0</ThreadName>
+				<ThreadID>3492</ThreadID>
+				<ThreadName>Background Worker #12</ThreadName>
 			</Thread>
 			<Thread>
-				<CallStack>ntdll 0x00007ffa0f5c0000 + 165814 
-ntdll 0x00007ffa0f5c0000 + 94d4e 
-KERNELBASE 0x00007ffa0c710000 + 3e268 
-MSVCP140 0x00007ff980e70000 + 12252 
-EpicGamesLauncher 0x00007ff706cd0000 + 143179a 
-EpicGamesLauncher 0x00007ff706cd0000 + 1441556 
-EpicGamesLauncher 0x00007ff706cd0000 + 1443aef 
-EpicGamesLauncher 0x00007ff706cd0000 + 33b9dc 
-EpicGamesLauncher 0x00007ff706cd0000 + 3aa414 
-EpicGamesLauncher 0x00007ff706cd0000 + 3aa119 
-KERNEL32 0x00007ffa0ec30000 + 2e8d7 
-</CallStack>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5f74e Marvel-Win64-Shipping 0x00007ff76f4d0000 + d93f83 Marvel-Win64-Shipping 0x00007ff76f4d0000 + d955c6 Marvel-Win64-Shipping 0x00007ff76f4d0000 + d7c330 Marvel-Win64-Shipping 0x00007ff76f4d0000 + dfd764 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>20744</ThreadID>
+				<ThreadName>Background Worker #13</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5f74e Marvel-Win64-Shipping 0x00007ff76f4d0000 + dfd56e Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>20628</ThreadID>
+				<ThreadName>BackgroundThreadPool #0</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5f74e Marvel-Win64-Shipping 0x00007ff76f4d0000 + dfd56e Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>31740</ThreadID>
+				<ThreadName>BackgroundThreadPool #1</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5f74e Marvel-Win64-Shipping 0x00007ff76f4d0000 + d78ecc Marvel-Win64-Shipping 0x00007ff76f4d0000 + dfd764 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>30584</ThreadID>
+				<ThreadName>Reserve Worker #0</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5f74e Marvel-Win64-Shipping 0x00007ff76f4d0000 + d78ecc Marvel-Win64-Shipping 0x00007ff76f4d0000 + dfd764 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>4188</ThreadID>
+				<ThreadName>Reserve Worker #1</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5f74e Marvel-Win64-Shipping 0x00007ff76f4d0000 + d78ecc Marvel-Win64-Shipping 0x00007ff76f4d0000 + dfd764 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>22072</ThreadID>
+				<ThreadName>Reserve Worker #2</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5f74e Marvel-Win64-Shipping 0x00007ff76f4d0000 + d78ecc Marvel-Win64-Shipping 0x00007ff76f4d0000 + dfd764 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>30572</ThreadID>
+				<ThreadName>Reserve Worker #3</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5f74e Marvel-Win64-Shipping 0x00007ff76f4d0000 + d78ecc Marvel-Win64-Shipping 0x00007ff76f4d0000 + dfd764 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>19028</ThreadID>
+				<ThreadName>Reserve Worker #4</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5f74e Marvel-Win64-Shipping 0x00007ff76f4d0000 + d78ecc Marvel-Win64-Shipping 0x00007ff76f4d0000 + dfd764 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>6652</ThreadID>
+				<ThreadName>Reserve Worker #5</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5f74e Marvel-Win64-Shipping 0x00007ff76f4d0000 + d78ecc Marvel-Win64-Shipping 0x00007ff76f4d0000 + dfd764 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>6056</ThreadID>
+				<ThreadName>Reserve Worker #6</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5f74e Marvel-Win64-Shipping 0x00007ff76f4d0000 + d78ecc Marvel-Win64-Shipping 0x00007ff76f4d0000 + dfd764 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>4836</ThreadID>
+				<ThreadName>Reserve Worker #7</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5f74e Marvel-Win64-Shipping 0x00007ff76f4d0000 + d78ecc Marvel-Win64-Shipping 0x00007ff76f4d0000 + dfd764 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>19224</ThreadID>
+				<ThreadName>Reserve Worker #8</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5f74e Marvel-Win64-Shipping 0x00007ff76f4d0000 + d78ecc Marvel-Win64-Shipping 0x00007ff76f4d0000 + dfd764 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>11444</ThreadID>
+				<ThreadName>Reserve Worker #9</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5f74e Marvel-Win64-Shipping 0x00007ff76f4d0000 + d78ecc Marvel-Win64-Shipping 0x00007ff76f4d0000 + dfd764 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>300</ThreadID>
+				<ThreadName>Reserve Worker #10</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5f74e Marvel-Win64-Shipping 0x00007ff76f4d0000 + d78ecc Marvel-Win64-Shipping 0x00007ff76f4d0000 + dfd764 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>26440</ThreadID>
+				<ThreadName>Reserve Worker #11</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5f74e Marvel-Win64-Shipping 0x00007ff76f4d0000 + d78ecc Marvel-Win64-Shipping 0x00007ff76f4d0000 + dfd764 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>30708</ThreadID>
+				<ThreadName>Reserve Worker #12</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5f74e Marvel-Win64-Shipping 0x00007ff76f4d0000 + d78ecc Marvel-Win64-Shipping 0x00007ff76f4d0000 + dfd764 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>4280</ThreadID>
+				<ThreadName>Reserve Worker #13</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5f74e Marvel-Win64-Shipping 0x00007ff76f4d0000 + 30fcabc Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>16568</ThreadID>
+				<ThreadName>FMediaTicker</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 165874 ntdll 0x00007ffa0f5c0000 + 75f3e KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>28456</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 162244 ntdll 0x00007ffa0f5c0000 + cee84 KERNELBASE 0x00007ffa0c710000 + 433f1 EOSSDK-Win64-Shipping 0x00007ff8b1070000 + ade8fb EOSSDK-Win64-Shipping 0x00007ff8b1070000 + ac03c7 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>26504</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 162714 KERNELBASE 0x00007ffa0c710000 + 3df83 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 8d432a8 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 8d419cd Marvel-Win64-Shipping 0x00007ff76f4d0000 + 15fd81c Marvel-Win64-Shipping 0x00007ff76f4d0000 + 15fd26e Marvel-Win64-Shipping 0x00007ff76f4d0000 + 15fd2d6 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>29208</ThreadID>
+				<ThreadName>HttpManagerThread</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 165814 ntdll 0x00007ffa0f5c0000 + 9c1c3 KERNELBASE 0x00007ffa0c710000 + df8b8 Marvel-Win64-Shipping 0x00007ff76f4d0000 + ea64fc Marvel-Win64-Shipping 0x00007ff76f4d0000 + d9446f Marvel-Win64-Shipping 0x00007ff76f4d0000 + d942ac Marvel-Win64-Shipping 0x00007ff76f4d0000 + ef3f36 Marvel-Win64-Shipping 0x00007ff76f4d0000 + dfd764 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>31240</ThreadID>
+				<ThreadName>OutputDeviceRedirector</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5f74e Marvel-Win64-Shipping 0x00007ff76f4d0000 + dfd56e Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>23576</ThreadID>
+				<ThreadName>IOThreadPool #0</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5f74e Marvel-Win64-Shipping 0x00007ff76f4d0000 + dfd56e Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>18364</ThreadID>
+				<ThreadName>IOThreadPool #1</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5f74e Marvel-Win64-Shipping 0x00007ff76f4d0000 + dfd56e Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>16972</ThreadID>
+				<ThreadName>IOThreadPool #2</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5f74e Marvel-Win64-Shipping 0x00007ff76f4d0000 + dfd56e Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>29772</ThreadID>
+				<ThreadName>IOThreadPool #3</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5f74e Marvel-Win64-Shipping 0x00007ff76f4d0000 + 199c9b2 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>21392</ThreadID>
+				<ThreadName>IoService</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5f74e Marvel-Win64-Shipping 0x00007ff76f4d0000 + e73fb2 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>6760</ThreadID>
+				<ThreadName>IoDispatcher</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5f74e Marvel-Win64-Shipping 0x00007ff76f4d0000 + d8ddfb Marvel-Win64-Shipping 0x00007ff76f4d0000 + 29ef0ec Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>20620</ThreadID>
+				<ThreadName>PhysicsThread</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5f74e Marvel-Win64-Shipping 0x00007ff76f4d0000 + d8ddfb Marvel-Win64-Shipping 0x00007ff76f4d0000 + 29ef088 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>22260</ThreadID>
+				<ThreadName>PhysicsAsyncCallThread</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5f74e Marvel-Win64-Shipping 0x00007ff76f4d0000 + d8ddfb Marvel-Win64-Shipping 0x00007ff76f4d0000 + 35685ac Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>28496</ThreadID>
+				<ThreadName>NavigationThread</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5f74e Marvel-Win64-Shipping 0x00007ff76f4d0000 + d8ddfb Marvel-Win64-Shipping 0x00007ff76f4d0000 + 2b1ed2e Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>16864</ThreadID>
+				<ThreadName>MovieSceneAsyncCallThread</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161ce4 KERNELBASE 0x00007ffa0c710000 + 3e56c NvMessageBus 0x00007ff9f3f30000 + 65eca NvMessageBus 0x00007ff9f3f30000 + 62cc6 NvMessageBus 0x00007ff9f3f30000 + 2501ca KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>13840</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 165814 ntdll 0x00007ffa0f5c0000 + 94d4e KERNELBASE 0x00007ffa0c710000 + 3e268 NvMessageBus 0x00007ff9f3f30000 + 1eab39 NvMessageBus 0x00007ff9f3f30000 + 205c2 NvMessageBus 0x00007ff9f3f30000 + 17fda NvMessageBus 0x00007ff9f3f30000 + 2501ca KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>25504</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 165814 ntdll 0x00007ffa0f5c0000 + 94d4e KERNELBASE 0x00007ffa0c710000 + 3e268 nvwgf2umx 0x00007ff9f80b0000 + e8a549 nvwgf2umx 0x00007ff9f80b0000 + e8a742 nvwgf2umx 0x00007ff9f80b0000 + 4256d3 nvwgf2umx 0x00007ff9f80b0000 + 42ab0f nvwgf2umx 0x00007ff9f80b0000 + e5ca1a KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>6168</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af nvwgf2umx 0x00007ff9f80b0000 + 96a1c8 nvwgf2umx 0x00007ff9f80b0000 + e5ca1a KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>10612</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 162714 KERNELBASE 0x00007ffa0c710000 + 3df83 KERNELBASE 0x00007ffa0c710000 + 3de51 nvwgf2umx 0x00007ff9f80b0000 + 1292c6 nvwgf2umx 0x00007ff9f80b0000 + e5ca1a KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>25672</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af nvwgf2umx 0x00007ff9f80b0000 + 9cbaff nvwgf2umx 0x00007ff9f80b0000 + e5ca1a KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>9092</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 165814 ntdll 0x00007ffa0f5c0000 + 94d4e KERNELBASE 0x00007ffa0c710000 + 3e268 msvcp_win 0x00007ffa0cd30000 + 23d2d msvcp_win 0x00007ffa0cd30000 + 1f4a9 D3D12Core 0x00007ff9cfe30000 + 48d5a D3D12Core 0x00007ff9cfe30000 + 48c74 ucrtbase 0x00007ffa0d010000 + 37b0 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>14944</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 165814 ntdll 0x00007ffa0f5c0000 + 94d4e KERNELBASE 0x00007ffa0c710000 + 3e268 msvcp_win 0x00007ffa0cd30000 + 23d2d msvcp_win 0x00007ffa0cd30000 + 1f4a9 D3D12Core 0x00007ff9cfe30000 + 48d5a D3D12Core 0x00007ff9cfe30000 + 48c74 ucrtbase 0x00007ffa0d010000 + 37b0 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>2880</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 165814 ntdll 0x00007ffa0f5c0000 + 94d4e KERNELBASE 0x00007ffa0c710000 + 3e268 msvcp_win 0x00007ffa0cd30000 + 23d2d msvcp_win 0x00007ffa0cd30000 + 1f4a9 D3D12Core 0x00007ff9cfe30000 + 48d5a D3D12Core 0x00007ff9cfe30000 + 48c74 ucrtbase 0x00007ffa0d010000 + 37b0 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>6888</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 165814 ntdll 0x00007ffa0f5c0000 + 94d4e KERNELBASE 0x00007ffa0c710000 + 3e268 msvcp_win 0x00007ffa0cd30000 + 23d2d msvcp_win 0x00007ffa0cd30000 + 1f4a9 D3D12Core 0x00007ff9cfe30000 + 48d5a D3D12Core 0x00007ff9cfe30000 + 48c74 ucrtbase 0x00007ffa0d010000 + 37b0 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>21712</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 162714 KERNELBASE 0x00007ffa0c710000 + 3df83 KERNELBASE 0x00007ffa0c710000 + 3de51 nvwgf2umx 0x00007ff9f80b0000 + 1291a6 nvwgf2umx 0x00007ff9f80b0000 + e5ca1a KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>24796</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 162714 KERNELBASE 0x00007ffa0c710000 + 3df83 KERNELBASE 0x00007ffa0c710000 + 3de51 nvwgf2umx 0x00007ff9f80b0000 + 1291a6 nvwgf2umx 0x00007ff9f80b0000 + e5ca1a KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>31724</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 162714 KERNELBASE 0x00007ffa0c710000 + 3df83 KERNELBASE 0x00007ffa0c710000 + 3de51 nvwgf2umx 0x00007ff9f80b0000 + 1291a6 nvwgf2umx 0x00007ff9f80b0000 + e5ca1a KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>6572</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 165814 ntdll 0x00007ffa0f5c0000 + af5f ntdll 0x00007ffa0f5c0000 + c5ff ntdll 0x00007ffa0f5c0000 + d872 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 23918f3 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 23583a3 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 2368189 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 236c4b0 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 2374b2f Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>30884</ThreadID>
+				<ThreadName>RHIInterruptThread</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + 2374b45 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>10668</ThreadID>
+				<ThreadName>RHISubmissionThread</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 165814 ntdll 0x00007ffa0f5c0000 + af5f ntdll 0x00007ffa0f5c0000 + c5ff ntdll 0x00007ffa0f5c0000 + d872 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 23918f3 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 238b707 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 238b520 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 238c68e Marvel-Win64-Shipping 0x00007ff76f4d0000 + 2494eba Marvel-Win64-Shipping 0x00007ff76f4d0000 + 248fe52 Marvel-Win64-Shipping 0x00007ff76f4d0000 + da07fb Marvel-Win64-Shipping 0x00007ff76f4d0000 + d8de1e Marvel-Win64-Shipping 0x00007ff76f4d0000 + 2532263 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>17380</ThreadID>
+				<ThreadName>RHIThread</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5f74e Marvel-Win64-Shipping 0x00007ff76f4d0000 + ddad8f Marvel-Win64-Shipping 0x00007ff76f4d0000 + d94a66 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 20c4709 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 24a0b3b Marvel-Win64-Shipping 0x00007ff76f4d0000 + 24f605a Marvel-Win64-Shipping 0x00007ff76f4d0000 + 24e341b Marvel-Win64-Shipping 0x00007ff76f4d0000 + 24f2bff Marvel-Win64-Shipping 0x00007ff76f4d0000 + 24f8461 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 20baa13 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 20a3d66 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 20ae58e Marvel-Win64-Shipping 0x00007ff76f4d0000 + d8de1e Marvel-Win64-Shipping 0x00007ff76f4d0000 + 2531efc Marvel-Win64-Shipping 0x00007ff76f4d0000 + 25322b7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>2996</ThreadID>
+				<ThreadName>RenderThread</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 162244 ntdll 0x00007ffa0f5c0000 + cee84 KERNELBASE 0x00007ffa0c710000 + 433f1 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5d8fc Marvel-Win64-Shipping 0x00007ff76f4d0000 + 2532387 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>428</ThreadID>
+				<ThreadName>RTHeartBeat 0</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 165814 ntdll 0x00007ffa0f5c0000 + 94d4e KERNELBASE 0x00007ffa0c710000 + 3e268 MSVCP140 0x00007ff9e5890000 + 12368 sl.interposer 0x00007ff94b900000 + 3a12d sl.interposer 0x00007ff94b900000 + 3decf ucrtbase 0x00007ffa0d010000 + 37b0 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>31384</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 165814 ntdll 0x00007ffa0f5c0000 + 94d4e KERNELBASE 0x00007ffa0c710000 + 3e268 NvTelemetryAPI64 0x00007ff9d93c0000 + 132a59 NvTelemetryAPI64 0x00007ff9d93c0000 + 120ad8 NvTelemetryAPI64 0x00007ff9d93c0000 + 120479 NvTelemetryAPI64 0x00007ff9d93c0000 + 121266 NvTelemetryAPI64 0x00007ff9d93c0000 + 14158a KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
 				<IsCrashed>false</IsCrashed>
 				<Registers />
 				<ThreadID>27128</ThreadID>
-				<ThreadName>TAsync 2</ThreadName>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af nvcuda64 0x00007ff93a7d0000 + 3cbc85 nvcuda64 0x00007ff93a7d0000 + 1e2657 nvcuda64 0x00007ff93a7d0000 + 19434a8 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>2376</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 162714 KERNELBASE 0x00007ffa0c710000 + 3df83 KERNELBASE 0x00007ffa0c710000 + 3de51 nvcuda64 0x00007ff93a7d0000 + 1e2c34 nvcuda64 0x00007ff93a7d0000 + 2bc048 nvcuda64 0x00007ff93a7d0000 + 1e2657 nvcuda64 0x00007ff93a7d0000 + 19434a8 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>26252</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af sl.pcl 0x00007ff9db8d0000 + 18220 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>28520</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 162714 KERNELBASE 0x00007ffa0c710000 + 3df83 KERNELBASE 0x00007ffa0c710000 + 3de51 nvwgf2umx 0x00007ff9f80b0000 + 1291a6 nvwgf2umx 0x00007ff9f80b0000 + e5ca1a KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>4108</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 165874 ntdll 0x00007ffa0f5c0000 + 75f3e KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>3004</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 165874 ntdll 0x00007ffa0f5c0000 + 75f3e KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>29412</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 162714 KERNELBASE 0x00007ffa0c710000 + 3df83 KERNELBASE 0x00007ffa0c710000 + 3de51 nvwgf2umx 0x00007ff9f80b0000 + 1291a6 nvwgf2umx 0x00007ff9f80b0000 + e5ca1a KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>14244</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 162714 KERNELBASE 0x00007ffa0c710000 + 3df83 KERNELBASE 0x00007ffa0c710000 + 3de51 nvwgf2umx 0x00007ff9f80b0000 + 1291a6 nvwgf2umx 0x00007ff9f80b0000 + e5ca1a KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>28516</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 162714 KERNELBASE 0x00007ffa0c710000 + 3df83 combase 0x00007ffa0dd60000 + 12373e combase 0x00007ffa0dd60000 + 11b661 combase 0x00007ffa0dd60000 + 11b519 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>1464</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack />
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>432</ThreadID>
+				<ThreadName>FHeartBeatThread</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af nvwgf2umx 0x00007ff9f80b0000 + 7780d2 nvwgf2umx 0x00007ff9f80b0000 + e5ca1a KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>12736</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 162714 KERNELBASE 0x00007ffa0c710000 + 3df83 KERNELBASE 0x00007ffa0c710000 + 3de51 nvwgf2umx 0x00007ff9f80b0000 + 9c7d47 nvwgf2umx 0x00007ff9f80b0000 + aa59da nvwgf2umx 0x00007ff9f80b0000 + e5ca1a KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>20740</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 165814 ntdll 0x00007ffa0f5c0000 + c30b KERNELBASE 0x00007ffa0c710000 + 3f2d8 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 8fae505 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 8fb0163 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 8fb00fd Marvel-Win64-Shipping 0x00007ff76f4d0000 + 8faf8ac Marvel-Win64-Shipping 0x00007ff76f4d0000 + 8fb1445 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 8fb0259 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 8faf512 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>16056</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 165814 ntdll 0x00007ffa0f5c0000 + c30b KERNELBASE 0x00007ffa0c710000 + 3f2d8 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 8fae505 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 8fb0163 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 8fb00fd Marvel-Win64-Shipping 0x00007ff76f4d0000 + 8faf8ac Marvel-Win64-Shipping 0x00007ff76f4d0000 + 8fb1445 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 8fb0259 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 8faf512 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>30612</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 165814 ntdll 0x00007ffa0f5c0000 + c30b KERNELBASE 0x00007ffa0c710000 + 3f2d8 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 8fae505 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 8fb0163 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 8fb00fd Marvel-Win64-Shipping 0x00007ff76f4d0000 + 8faf8ac Marvel-Win64-Shipping 0x00007ff76f4d0000 + 8fb1445 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 8fb0259 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 8faf512 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>26932</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 165814 ntdll 0x00007ffa0f5c0000 + c30b KERNELBASE 0x00007ffa0c710000 + 3f2d8 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 8fae505 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 8fb0163 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 8fb00fd Marvel-Win64-Shipping 0x00007ff76f4d0000 + 8faf8ac Marvel-Win64-Shipping 0x00007ff76f4d0000 + 8fb1445 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 8fb0259 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 8faf512 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>5696</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 162714 KERNELBASE 0x00007ffa0c710000 + 3df83 KERNELBASE 0x00007ffa0c710000 + 3de51 AUDIOSES 0x00007ff9f5b10000 + 5f5ba AUDIOSES 0x00007ff9f5b10000 + 5f56e KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>2548</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 162714 KERNELBASE 0x00007ffa0c710000 + 3df83 xaudio2_9 0x00007ff94b510000 + 82ad xaudio2_9 0x00007ff94b510000 + 341f7 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>31088</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 162714 KERNELBASE 0x00007ffa0c710000 + 3df83 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 8eff254 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>13012</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + 8e5e165 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>6864</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + 8e426c2 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>24904</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + 8e13e90 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>30904</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 162714 KERNELBASE 0x00007ffa0c710000 + 3df83 CoreMessaging 0x00007ffa07830000 + 1e5d8 CoreMessaging 0x00007ffa07830000 + 1e2b3 CoreMessaging 0x00007ffa07830000 + 1df0e CoreMessaging 0x00007ffa07830000 + 115dc CoreMessaging 0x00007ffa07830000 + 10b67 CoreMessaging 0x00007ffa07830000 + f194 CoreMessaging 0x00007ffa07830000 + ed2d CoreMessaging 0x00007ffa07830000 + 12058 CoreMessaging 0x00007ffa07830000 + 8d6b6 CoreMessaging 0x00007ffa07830000 + 869bf CoreMessaging 0x00007ffa07830000 + 64a4b inputhost 0x00007ff9d90b0000 + 5af5d inputhost 0x00007ff9d90b0000 + 51d59 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>19232</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 165814 ntdll 0x00007ffa0f5c0000 + 94d4e KERNELBASE 0x00007ffa0c710000 + 3e268 CrashHunter_PC3 0x00007ff9051e0000 + 1ce020 CrashHunter_PC3 0x00007ff9051e0000 + 1cdf13 CrashHunter_PC3 0x00007ff9051e0000 + 2e25f KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>10520</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 162714 KERNELBASE 0x00007ffa0c710000 + 3df83 KERNELBASE 0x00007ffa0c710000 + 3de51 CrashHunter_PC3 0x00007ff9051e0000 + 13ec7 CrashHunter_PC3 0x00007ff9051e0000 + 1fcb6d KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>6368</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 162244 ntdll 0x00007ffa0f5c0000 + cee84 KERNELBASE 0x00007ffa0c710000 + 433f1 CrashHunter_PC3 0x00007ff9051e0000 + 41fed CrashHunter_PC3 0x00007ff9051e0000 + 587a1 CrashHunter_PC3 0x00007ff9051e0000 + 11589 CrashHunter_PC3 0x00007ff9051e0000 + 1fcb6d KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>19300</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af KERNELBASE 0x00007ffa0c710000 + 3d446 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 48199bf Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>26508</ThreadID>
+				<ThreadName>CrashFolderMonitorThread</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161ce4 MSWSOCK 0x00007ffa0b060000 + 1908e KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>12104</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161ce4 KERNELBASE 0x00007ffa0c710000 + 3e56c Marvel-Win64-Shipping 0x00007ff76f4d0000 + 8824791 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 862c20d Marvel-Win64-Shipping 0x00007ff76f4d0000 + 861f7a1 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 861ead1 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 8606f3a Marvel-Win64-Shipping 0x00007ff76f4d0000 + 860963e Marvel-Win64-Shipping 0x00007ff76f4d0000 + 861ec7d Marvel-Win64-Shipping 0x00007ff76f4d0000 + 8638c2a Marvel-Win64-Shipping 0x00007ff76f4d0000 + 861ece5 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 8609e18 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 8607fa2 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 860963e Marvel-Win64-Shipping 0x00007ff76f4d0000 + 861ec7d Marvel-Win64-Shipping 0x00007ff76f4d0000 + 8638c2a Marvel-Win64-Shipping 0x00007ff76f4d0000 + 861ece5 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 8710326 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 864c782 ucrtbase 0x00007ffa0d010000 + 37b0 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>7888</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5f74e Marvel-Win64-Shipping 0x00007ff76f4d0000 + 713efd6 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>7088</ThreadID>
+				<ThreadName>HubbleToolThread</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5f74e Marvel-Win64-Shipping 0x00007ff76f4d0000 + 7143616 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>28768</ThreadID>
+				<ThreadName>QSecThread</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 MSWSOCK 0x00007ffa0b060000 + 944a MSWSOCK 0x00007ffa0b060000 + 9124 WS2_32 0x00007ffa0d4d0000 + 11601 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 10a4be1a</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>29892</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 162244 ntdll 0x00007ffa0f5c0000 + cee84 KERNELBASE 0x00007ffa0c710000 + 433f1 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 10a4cec5</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>21024</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 162244 ntdll 0x00007ffa0f5c0000 + cee84 KERNELBASE 0x00007ffa0c710000 + 433f1 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 10ad29cf</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>13544</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5f74e Marvel-Win64-Shipping 0x00007ff76f4d0000 + 102d1c1 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 102d09e Marvel-Win64-Shipping 0x00007ff76f4d0000 + 100ab3f Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>5132</ThreadID>
+				<ThreadName>FAsyncLoadingThread</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 162244 ntdll 0x00007ffa0f5c0000 + cee84 KERNELBASE 0x00007ffa0c710000 + 433f1 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5d8fc Marvel-Win64-Shipping 0x00007ff76f4d0000 + 4106cc1 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>18164</ThreadID>
+				<ThreadName>ScreenSaverInhibitor</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5f74e Marvel-Win64-Shipping 0x00007ff76f4d0000 + 188de9b Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>28116</ThreadID>
+				<ThreadName>AudioMixerNullCallbackThread</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 162714 KERNELBASE 0x00007ffa0c710000 + 3df83 xaudio2_9 0x00007ff94b510000 + 82ad xaudio2_9 0x00007ff94b510000 + 341f7 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>28244</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5f74e Marvel-Win64-Shipping 0x00007ff76f4d0000 + 188e1ca Marvel-Win64-Shipping 0x00007ff76f4d0000 + 188e0be Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>28248</ThreadID>
+				<ThreadName>AudioMixerRenderThread(1)</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af NtUniSdkBase 0x00007ff904c10000 + 104d60 NtUniSdkBase 0x00007ff904c10000 + 104c1f NtUniSdkBase 0x00007ff904c10000 + 10088a NtUniSdkBase 0x00007ff904c10000 + 101b8e NtUniSdkBase 0x00007ff904c10000 + 101f3f NtUniSdkBase 0x00007ff904c10000 + 227ef9 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>28608</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af NtUniSdkBase 0x00007ff904c10000 + 104d60 NtUniSdkBase 0x00007ff904c10000 + 104c1f NtUniSdkBase 0x00007ff904c10000 + 10088a NtUniSdkBase 0x00007ff904c10000 + 101b8e NtUniSdkBase 0x00007ff904c10000 + 101f3f NtUniSdkBase 0x00007ff904c10000 + 227ef9 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>28612</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af NtUniSdkBase 0x00007ff904c10000 + 104d60 NtUniSdkBase 0x00007ff904c10000 + 104c1f NtUniSdkBase 0x00007ff904c10000 + 10088a NtUniSdkBase 0x00007ff904c10000 + 101b8e NtUniSdkBase 0x00007ff904c10000 + 101f3f NtUniSdkBase 0x00007ff904c10000 + 227ef9 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>28616</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af NtUniSdkBase 0x00007ff904c10000 + 104d60 NtUniSdkBase 0x00007ff904c10000 + 104c1f NtUniSdkBase 0x00007ff904c10000 + 10088a NtUniSdkBase 0x00007ff904c10000 + 101b8e NtUniSdkBase 0x00007ff904c10000 + 101f3f NtUniSdkBase 0x00007ff904c10000 + 227ef9 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>28636</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af NtUniSdkBase 0x00007ff904c10000 + 104d60 NtUniSdkBase 0x00007ff904c10000 + 104c1f NtUniSdkBase 0x00007ff904c10000 + 10088a NtUniSdkBase 0x00007ff904c10000 + 101b8e NtUniSdkBase 0x00007ff904c10000 + 101f3f NtUniSdkBase 0x00007ff904c10000 + 227ef9 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>28640</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af libenvsdk 0x00007ff8cbab0000 + a3630 libenvsdk 0x00007ff8cbab0000 + a2bd4 libenvsdk 0x00007ff8cbab0000 + a1301 libenvsdk 0x00007ff8cbab0000 + a0ea9 libenvsdk 0x00007ff8cbab0000 + 32ba05 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>9232</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 165814 ntdll 0x00007ffa0f5c0000 + 94d4e KERNELBASE 0x00007ffa0c710000 + 3e268 libenvsdk 0x00007ff8cbab0000 + 275784 libenvsdk 0x00007ff8cbab0000 + 26c400 libenvsdk 0x00007ff8cbab0000 + 26c278 libenvsdk 0x00007ff8cbab0000 + b9781 libenvsdk 0x00007ff8cbab0000 + b9a78 libenvsdk 0x00007ff8cbab0000 + b950d libenvsdk 0x00007ff8cbab0000 + a0ea9 libenvsdk 0x00007ff8cbab0000 + 32ba05 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>8832</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 165814 ntdll 0x00007ffa0f5c0000 + 94d4e KERNELBASE 0x00007ffa0c710000 + 3e268 libenvsdk 0x00007ff8cbab0000 + 275784 libenvsdk 0x00007ff8cbab0000 + 26c400 libenvsdk 0x00007ff8cbab0000 + 26c278 libenvsdk 0x00007ff8cbab0000 + b9781 libenvsdk 0x00007ff8cbab0000 + b9a78 libenvsdk 0x00007ff8cbab0000 + b950d libenvsdk 0x00007ff8cbab0000 + a0ea9 libenvsdk 0x00007ff8cbab0000 + 32ba05 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>11104</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161ce4 KERNELBASE 0x00007ffa0c710000 + 3e56c Marvel-Win64-Shipping 0x00007ff76f4d0000 + 52ebdd9 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 52f0c7f Marvel-Win64-Shipping 0x00007ff76f4d0000 + 52dfab2 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 52bcb1f ucrtbase 0x00007ffa0d010000 + 37b0 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>27768</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5f74e Marvel-Win64-Shipping 0x00007ff76f4d0000 + 109fa52 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>27176</ThreadID>
+				<ThreadName>FAsyncPurge</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5f74e Marvel-Win64-Shipping 0x00007ff76f4d0000 + 4b33ea6 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 52fbcac Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>30460</ThreadID>
+				<ThreadName>OnlineAsyncTaskThreadMos DefaultInstance</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 162244 ntdll 0x00007ffa0f5c0000 + cee84 KERNELBASE 0x00007ffa0c710000 + 433f1 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 8dfe568 ucrtbase 0x00007ffa0d010000 + 95080 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>9908</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + 8dfae95 ucrtbase 0x00007ffa0d010000 + 95080 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>304</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 165814 ntdll 0x00007ffa0f5c0000 + af5f ntdll 0x00007ffa0f5c0000 + c5ff ntdll 0x00007ffa0f5c0000 + d872 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 23918f3 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 23827f7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 2381b31 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 238adbd Marvel-Win64-Shipping 0x00007ff76f4d0000 + 233aeef Marvel-Win64-Shipping 0x00007ff76f4d0000 + 233aa1d Marvel-Win64-Shipping 0x00007ff76f4d0000 + 236f3c3 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 246c846 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 246e534 Marvel-Win64-Shipping 0x00007ff76f4d0000 + dfd588 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>9048</ThreadID>
+				<ThreadName>PSOCompilePool #0</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>KERNELBASE 0x00007ffa0c710000 + c782a Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c035 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 2390912 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 2391a71 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 23827f7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 2381b31 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 238adbd Marvel-Win64-Shipping 0x00007ff76f4d0000 + 233aeef Marvel-Win64-Shipping 0x00007ff76f4d0000 + 233aa1d Marvel-Win64-Shipping 0x00007ff76f4d0000 + 236f3c3 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 246c846 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 246e534 Marvel-Win64-Shipping 0x00007ff76f4d0000 + dfd588 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>true</IsCrashed>
+				<Registers />
+				<ThreadID>30440</ThreadID>
+				<ThreadName>PSOCompilePool #1</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 165814 ntdll 0x00007ffa0f5c0000 + af5f ntdll 0x00007ffa0f5c0000 + c5ff ntdll 0x00007ffa0f5c0000 + d872 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 23918f3 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 23827f7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 2381b31 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 238adbd Marvel-Win64-Shipping 0x00007ff76f4d0000 + 233aeef Marvel-Win64-Shipping 0x00007ff76f4d0000 + 233aa1d Marvel-Win64-Shipping 0x00007ff76f4d0000 + 236f3c3 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 246c846 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 246e534 Marvel-Win64-Shipping 0x00007ff76f4d0000 + dfd588 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>26320</ThreadID>
+				<ThreadName>PSOCompilePool #2</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 165814 ntdll 0x00007ffa0f5c0000 + af5f ntdll 0x00007ffa0f5c0000 + c5ff ntdll 0x00007ffa0f5c0000 + d872 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 23918f3 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 23827f7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 2381b31 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 238adbd Marvel-Win64-Shipping 0x00007ff76f4d0000 + 233aeef Marvel-Win64-Shipping 0x00007ff76f4d0000 + 233aa1d Marvel-Win64-Shipping 0x00007ff76f4d0000 + 236f3c3 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 246c846 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 246e534 Marvel-Win64-Shipping 0x00007ff76f4d0000 + dfd588 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>8624</ThreadID>
+				<ThreadName>PSOCompilePool #3</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 165814 ntdll 0x00007ffa0f5c0000 + af5f ntdll 0x00007ffa0f5c0000 + c5ff ntdll 0x00007ffa0f5c0000 + d872 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 23918f3 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 23827f7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 2381b31 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 238adbd Marvel-Win64-Shipping 0x00007ff76f4d0000 + 233aeef Marvel-Win64-Shipping 0x00007ff76f4d0000 + 233aa1d Marvel-Win64-Shipping 0x00007ff76f4d0000 + 236f3c3 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 246c846 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 246e534 Marvel-Win64-Shipping 0x00007ff76f4d0000 + dfd588 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>7836</ThreadID>
+				<ThreadName>PSOCompilePool #4</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5f74e Marvel-Win64-Shipping 0x00007ff76f4d0000 + dfd56e Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>29880</ThreadID>
+				<ThreadName>PSOCompilePool #5</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5f74e Marvel-Win64-Shipping 0x00007ff76f4d0000 + dfd56e Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>5156</ThreadID>
+				<ThreadName>PSOCompilePool #6</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 165814 ntdll 0x00007ffa0f5c0000 + af5f ntdll 0x00007ffa0f5c0000 + c5ff ntdll 0x00007ffa0f5c0000 + d872 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 23918f3 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 23827f7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 2381b31 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 238adbd Marvel-Win64-Shipping 0x00007ff76f4d0000 + 233aeef Marvel-Win64-Shipping 0x00007ff76f4d0000 + 233aa1d Marvel-Win64-Shipping 0x00007ff76f4d0000 + 236f3c3 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 246c846 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 246e534 Marvel-Win64-Shipping 0x00007ff76f4d0000 + dfd588 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>5912</ThreadID>
+				<ThreadName>PSOCompilePool #7</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5f74e Marvel-Win64-Shipping 0x00007ff76f4d0000 + dfd56e Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>12740</ThreadID>
+				<ThreadName>PSOCompilePool #8</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5f74e Marvel-Win64-Shipping 0x00007ff76f4d0000 + dfd56e Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>15840</ThreadID>
+				<ThreadName>PSOCompilePool #9</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5f74e Marvel-Win64-Shipping 0x00007ff76f4d0000 + dfd56e Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>15384</ThreadID>
+				<ThreadName>PSOCompilePool #10</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5f74e Marvel-Win64-Shipping 0x00007ff76f4d0000 + dfd56e Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>164</ThreadID>
+				<ThreadName>PSOCompilePool #11</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 165814 ntdll 0x00007ffa0f5c0000 + af5f ntdll 0x00007ffa0f5c0000 + c5ff ntdll 0x00007ffa0f5c0000 + d872 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 23918f3 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 23827f7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 2381b31 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 238adbd Marvel-Win64-Shipping 0x00007ff76f4d0000 + 233aeef Marvel-Win64-Shipping 0x00007ff76f4d0000 + 233aa1d Marvel-Win64-Shipping 0x00007ff76f4d0000 + 236f3c3 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 246c846 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 246e534 Marvel-Win64-Shipping 0x00007ff76f4d0000 + dfd588 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>30484</ThreadID>
+				<ThreadName>PSOCompilePool #12</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 165814 ntdll 0x00007ffa0f5c0000 + c30b KERNELBASE 0x00007ffa0c710000 + 3f2d8 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 8fae505 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 8f94802 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 8faf512 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>20752</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 162244 ntdll 0x00007ffa0f5c0000 + cee84 KERNELBASE 0x00007ffa0c710000 + 433f1 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 10b2926f nvngx_dlssg 0x00000227189b0000 + dd69c9e8</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>7788</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 162244 ntdll 0x00007ffa0f5c0000 + cee84 KERNELBASE 0x00007ffa0c710000 + 433f1 medal-hook64 0x00007ff89d3a0000 + 1cc3 medal-hook64 0x00007ff89d3a0000 + 27ab KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>19888</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>win32u 0x00007ffa0cb10000 + 1324 USER32 0x00007ffa0da90000 + 3f402 gameoverlayrenderer64 0x00007ff94b5b0000 + a9ad7 medal-hook64 0x00007ff89d3a0000 + 2129 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>22056</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af d3d11on12 0x00007ff88d250000 + 107c3 d3d11on12 0x00007ff88d250000 + 5db69 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>12372</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af NtUniSdkSteam 0x00007ff896370000 + 773a4 NtUniSdkSteam 0x00007ff896370000 + 7703d NtUniSdkSteam 0x00007ff896370000 + 71fca NtUniSdkSteam 0x00007ff896370000 + 7307e NtUniSdkSteam 0x00007ff896370000 + 7729f NtUniSdkSteam 0x00007ff896370000 + a95ed KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>27956</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af NtUniSdkNgConsentManager 0x00007ff8947e0000 + aabc0 NtUniSdkNgConsentManager 0x00007ff8947e0000 + aaa7f NtUniSdkNgConsentManager 0x00007ff8947e0000 + a6aca NtUniSdkNgConsentManager 0x00007ff8947e0000 + a7afe NtUniSdkNgConsentManager 0x00007ff8947e0000 + a8a3f NtUniSdkNgConsentManager 0x00007ff8947e0000 + c3e49 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>24180</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af webview_support_helper 0x00007ff894b80000 + 58fa webview_support_helper 0x00007ff894b80000 + 482c webview_support_helper 0x00007ff894b80000 + 10fbc webview_support_helper 0x00007ff894b80000 + 20ef1 webview_support_helper 0x00007ff894b80000 + 20c0f webview_support_helper 0x00007ff894b80000 + 2365c webview_support_helper 0x00007ff894b80000 + 20dcf webview_support_helper 0x00007ff894b80000 + 1f154 webview_support_helper 0x00007ff894b80000 + 2247f webview_support_helper 0x00007ff894b80000 + 337a7 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>18024</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af webview_support_helper 0x00007ff894b80000 + 22552 webview_support_helper 0x00007ff894b80000 + 23622 webview_support_helper 0x00007ff894b80000 + 20dcf webview_support_helper 0x00007ff894b80000 + 1f154 webview_support_helper 0x00007ff894b80000 + 2247f webview_support_helper 0x00007ff894b80000 + 337a7 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>22004</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af NtUniSdkAdsEventReporter 0x00007ff896050000 + 63180 NtUniSdkAdsEventReporter 0x00007ff896050000 + 6303f NtUniSdkAdsEventReporter 0x00007ff896050000 + 5eada NtUniSdkAdsEventReporter 0x00007ff896050000 + 5fb8e NtUniSdkAdsEventReporter 0x00007ff896050000 + 60eff NtUniSdkAdsEventReporter 0x00007ff896050000 + 77119 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>7796</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af NtUniSdkNgBindPassport 0x00007ff895d70000 + 383d0 NtUniSdkNgBindPassport 0x00007ff895d70000 + 3806f NtUniSdkNgBindPassport 0x00007ff895d70000 + 3462a NtUniSdkNgBindPassport 0x00007ff895d70000 + 356de NtUniSdkNgBindPassport 0x00007ff895d70000 + 382ff NtUniSdkNgBindPassport 0x00007ff895d70000 + 19a049 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>31248</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af NtUniSdkNgController 0x00007ff8944d0000 + 563d0 NtUniSdkNgController 0x00007ff8944d0000 + 5628f NtUniSdkNgController 0x00007ff8944d0000 + 51d2a NtUniSdkNgController 0x00007ff8944d0000 + 52d5e NtUniSdkNgController 0x00007ff8944d0000 + 53f2f NtUniSdkNgController 0x00007ff8944d0000 + 87ce1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>22864</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af NtUniSdkDiscordSlayer 0x00007ff895a50000 + 88870 NtUniSdkDiscordSlayer 0x00007ff895a50000 + 8872f NtUniSdkDiscordSlayer 0x00007ff895a50000 + 83d2a NtUniSdkDiscordSlayer 0x00007ff895a50000 + 84c5e NtUniSdkDiscordSlayer 0x00007ff895a50000 + 86c0f NtUniSdkDiscordSlayer 0x00007ff895a50000 + 9c981 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>12460</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af NtUniSdkGMBridge 0x00007ff894c00000 + aa500 NtUniSdkGMBridge 0x00007ff894c00000 + aa3bf NtUniSdkGMBridge 0x00007ff894c00000 + a56aa NtUniSdkGMBridge 0x00007ff894c00000 + a666e NtUniSdkGMBridge 0x00007ff894c00000 + a839f NtUniSdkGMBridge 0x00007ff894c00000 + c3a5d KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>30456</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af webview_support_helper 0x00007ff894b80000 + 58fa webview_support_helper 0x00007ff894b80000 + 482c webview_support_helper 0x00007ff894b80000 + 10fbc webview_support_helper 0x00007ff894b80000 + 20ef1 webview_support_helper 0x00007ff894b80000 + 20c0f webview_support_helper 0x00007ff894b80000 + 2365c webview_support_helper 0x00007ff894b80000 + 20dcf webview_support_helper 0x00007ff894b80000 + 1f154 webview_support_helper 0x00007ff894b80000 + 2247f webview_support_helper 0x00007ff894b80000 + 337a7 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>15864</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af webview_support_helper 0x00007ff894b80000 + 22552 webview_support_helper 0x00007ff894b80000 + 23622 webview_support_helper 0x00007ff894b80000 + 20dcf webview_support_helper 0x00007ff894b80000 + 1f154 webview_support_helper 0x00007ff894b80000 + 2247f webview_support_helper 0x00007ff894b80000 + 337a7 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>19732</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af NtUniSdkNgGfn 0x00007ff8941f0000 + 3aa50 NtUniSdkNgGfn 0x00007ff8941f0000 + 3a6df NtUniSdkNgGfn 0x00007ff8941f0000 + 3668a NtUniSdkNgGfn 0x00007ff8941f0000 + 376be NtUniSdkNgGfn 0x00007ff8941f0000 + 3a97f NtUniSdkNgGfn 0x00007ff8941f0000 + 4fb31 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>31220</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 165814 ntdll 0x00007ffa0f5c0000 + 94d4e KERNELBASE 0x00007ffa0c710000 + 3e268 GfnRuntimeSdk 0x00007ff88ced0000 + 17283d GfnRuntimeSdk 0x00007ff88ced0000 + 172ae6 GfnRuntimeSdk 0x00007ff88ced0000 + 8cfae GfnRuntimeSdk 0x00007ff88ced0000 + 8d3c5 GfnRuntimeSdk 0x00007ff88ced0000 + 7c0cf GfnRuntimeSdk 0x00007ff88ced0000 + 1f3872 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>22352</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af NtUniSdkShare 0x00007ff893ee0000 + 56500 NtUniSdkShare 0x00007ff893ee0000 + 55d2f NtUniSdkShare 0x00007ff893ee0000 + 50c8a NtUniSdkShare 0x00007ff893ee0000 + 52ece NtUniSdkShare 0x00007ff893ee0000 + 540ef NtUniSdkShare 0x00007ff893ee0000 + 69d85 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>4936</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af NtUniSdkNgWebview 0x00007ff88f860000 + b18f0 NtUniSdkNgWebview 0x00007ff88f860000 + b17af NtUniSdkNgWebview 0x00007ff88f860000 + ad85a NtUniSdkNgWebview 0x00007ff88f860000 + ae81e NtUniSdkNgWebview 0x00007ff88f860000 + af76f NtUniSdkNgWebview 0x00007ff88f860000 + cb6e5 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>14672</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af webview_support_helper 0x00007ff894b80000 + 58fa webview_support_helper 0x00007ff894b80000 + 482c webview_support_helper 0x00007ff894b80000 + 10fbc webview_support_helper 0x00007ff894b80000 + 20ef1 webview_support_helper 0x00007ff894b80000 + 20c0f webview_support_helper 0x00007ff894b80000 + 2365c webview_support_helper 0x00007ff894b80000 + 20dcf webview_support_helper 0x00007ff894b80000 + 1f154 webview_support_helper 0x00007ff894b80000 + 2247f webview_support_helper 0x00007ff894b80000 + 337a7 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>24004</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af webview_support_helper 0x00007ff894b80000 + 22552 webview_support_helper 0x00007ff894b80000 + 23622 webview_support_helper 0x00007ff894b80000 + 20dcf webview_support_helper 0x00007ff894b80000 + 1f154 webview_support_helper 0x00007ff894b80000 + 2247f webview_support_helper 0x00007ff894b80000 + 337a7 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>2096</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af NtUniSdkPharos 0x00007ff88f550000 + 573e0 NtUniSdkPharos 0x00007ff88f550000 + 5729f NtUniSdkPharos 0x00007ff88f550000 + 524ea NtUniSdkPharos 0x00007ff88f550000 + 5351e NtUniSdkPharos 0x00007ff88f550000 + 5530f NtUniSdkPharos 0x00007ff88f550000 + 6b2d9 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>26132</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af NtUniSdkProtocol 0x00007ff88f030000 + b59d0 NtUniSdkProtocol 0x00007ff88f030000 + b566f NtUniSdkProtocol 0x00007ff88f030000 + b0aaa NtUniSdkProtocol 0x00007ff88f030000 + b1ade NtUniSdkProtocol 0x00007ff88f030000 + b58ff NtUniSdkProtocol 0x00007ff88f030000 + cf07d KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>6876</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af NtUniSdkQrcode 0x00007ff88e3b0000 + 39220 NtUniSdkQrcode 0x00007ff88e3b0000 + 38eaf NtUniSdkQrcode 0x00007ff88e3b0000 + 3433a NtUniSdkQrcode 0x00007ff88e3b0000 + 353ee NtUniSdkQrcode 0x00007ff88e3b0000 + 3914f NtUniSdkQrcode 0x00007ff88e3b0000 + 4cdbd KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>12708</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af NtUniSdkBase 0x00007ff904c10000 + 104d94 NtUniSdkBase 0x00007ff904c10000 + 104c4d NtUniSdkBase 0x00007ff904c10000 + 10088a NtUniSdkBase 0x00007ff904c10000 + 101b8e NtUniSdkBase 0x00007ff904c10000 + 101f3f NtUniSdkBase 0x00007ff904c10000 + 227ef9 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>464</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 164b94 KERNELBASE 0x00007ffa0c710000 + c4f2f discord_partner_sdk 0x00007ff894fa0000 + 3412e3 discord_partner_sdk 0x00007ff894fa0000 + 221740 discord_partner_sdk 0x00007ff894fa0000 + 221a7a discord_partner_sdk 0x00007ff894fa0000 + 69267f KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>4964</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 165814 ntdll 0x00007ffa0f5c0000 + c30b KERNELBASE 0x00007ffa0c710000 + 3f2d8 discord_partner_sdk 0x00007ff894fa0000 + 428240 discord_partner_sdk 0x00007ff894fa0000 + 42a821 discord_partner_sdk 0x00007ff894fa0000 + 4280c8 discord_partner_sdk 0x00007ff894fa0000 + 69267f KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>30148</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 165814 ntdll 0x00007ffa0f5c0000 + c30b KERNELBASE 0x00007ffa0c710000 + 3f2d8 discord_partner_sdk 0x00007ff894fa0000 + 428240 discord_partner_sdk 0x00007ff894fa0000 + 42a821 discord_partner_sdk 0x00007ff894fa0000 + 4280c8 discord_partner_sdk 0x00007ff894fa0000 + 69267f KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>29840</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 165814 ntdll 0x00007ffa0f5c0000 + c30b KERNELBASE 0x00007ffa0c710000 + 3f2d8 discord_partner_sdk 0x00007ff894fa0000 + 428240 discord_partner_sdk 0x00007ff894fa0000 + 42a821 discord_partner_sdk 0x00007ff894fa0000 + 4280c8 discord_partner_sdk 0x00007ff894fa0000 + 69267f KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>27604</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 165814 ntdll 0x00007ffa0f5c0000 + c30b KERNELBASE 0x00007ffa0c710000 + 3f2d8 discord_partner_sdk 0x00007ff894fa0000 + 428240 discord_partner_sdk 0x00007ff894fa0000 + 42a821 discord_partner_sdk 0x00007ff894fa0000 + 4280c8 discord_partner_sdk 0x00007ff894fa0000 + 69267f KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>7552</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af NgSocialNet 0x00007ff8f8040000 + 86b53 NgSocialNet 0x00007ff8f8040000 + 2e9b5 ucrtbase 0x00007ffa0d010000 + 37b0 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>5148</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161ce4 KERNELBASE 0x00007ffa0c710000 + 3e56c NgSocialNet 0x00007ff8f8040000 + 2c14a NgSocialNet 0x00007ff8f8040000 + 2adda NgSocialNet 0x00007ff8f8040000 + 58ee7 ucrtbase 0x00007ffa0d010000 + 37b0 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>10660</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161ce4 KERNELBASE 0x00007ffa0c710000 + 3e56c NgSocialNet 0x00007ff8f8040000 + 2c14a NgSocialNet 0x00007ff8f8040000 + 753ec NgSocialNet 0x00007ff8f8040000 + 58ee7 ucrtbase 0x00007ffa0d010000 + 37b0 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>8020</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 162244 ntdll 0x00007ffa0f5c0000 + cee84 KERNELBASE 0x00007ffa0c710000 + 433f1 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5d8fc Marvel-Win64-Shipping 0x00007ff76f4d0000 + 740092e Marvel-Win64-Shipping 0x00007ff76f4d0000 + f5c6e7 Marvel-Win64-Shipping 0x00007ff76f4d0000 + f531f1 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>11268</ThreadID>
+				<ThreadName>AcSDKThread</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 165814 ntdll 0x00007ffa0f5c0000 + 94d4e KERNELBASE 0x00007ffa0c710000 + 3e268 pharos 0x00007ff88f420000 + a41d8 pharos 0x00007ff88f420000 + 36def pharos 0x00007ff88f420000 + 3314e pharos 0x00007ff88f420000 + b4db3 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>3284</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161ce4 KERNELBASE 0x00007ffa0c710000 + 3e56c NgSocialNet 0x00007ff8f8040000 + 2c14a NgSocialNet 0x00007ff8f8040000 + 2d40f NgSocialNet 0x00007ff8f8040000 + 6f852 NgSocialNet 0x00007ff8f8040000 + 2e9b5 ucrtbase 0x00007ffa0d010000 + 37b0 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>3952</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 161c44 KERNELBASE 0x00007ffa0c710000 + 376af Marvel-Win64-Shipping 0x00007ff76f4d0000 + 8601bb2 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 864c2af Marvel-Win64-Shipping 0x00007ff76f4d0000 + 870fea2 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 870e581 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 86326fe Marvel-Win64-Shipping 0x00007ff76f4d0000 + 861f7a1 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 861ead1 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 8606f3a Marvel-Win64-Shipping 0x00007ff76f4d0000 + 860963e Marvel-Win64-Shipping 0x00007ff76f4d0000 + 861ec7d Marvel-Win64-Shipping 0x00007ff76f4d0000 + 8638c2a Marvel-Win64-Shipping 0x00007ff76f4d0000 + 861ece5 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 8710326 Marvel-Win64-Shipping 0x00007ff76f4d0000 + 864c782 ucrtbase 0x00007ffa0d010000 + 37b0 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>5820</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 165814 ntdll 0x00007ffa0f5c0000 + 94d4e KERNELBASE 0x00007ffa0c710000 + 3e268 nvngx_dlssg 0x00000227189b0000 + 1a05e9208 nvngx_dlssg 0x00000227189b0000 + 190a04d20 nvngx_dlssg 0x00000227189b0000 + 201e2000 Unknown 0x0000000000000000 + 228 Unknown 0x0000000000000000 + 1 XINPUT1_3 0x0000000000400000 + f8caeff738</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>14724</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 165814 ntdll 0x00007ffa0f5c0000 + 94d4e KERNELBASE 0x00007ffa0c710000 + 3e268 nvngx_dlssg 0x00000227189b0000 + 1a05e9208 nvngx_dlssg 0x00000227189b0000 + 1a01ea832 nvngx_dlssg 0x00000227189b0000 + 1a05e761e nvngx_dlssg 0x00000227189b0000 + 1a01e2000 XINPUT1_3 0x0000000000400000 + f8cd17fc30 nvngx_dlssg 0x00000227189b0000 + 1a09013a2 XINPUT1_3 0x0000000000400000 + f8cd17faf0 nvngx_dlssg 0x00000227189b0000 + 1a01e2000 nvngx_dlssg 0x00000227189b0000 + 1a05e57ac ntdll 0x00007ffa0f5c0000 + 1dc01cb00759d19</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>21308</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 162244 ntdll 0x00007ffa0f5c0000 + cee84 KERNELBASE 0x00007ffa0c710000 + 433f1 nvngx_dlssg 0x00000227189b0000 + 1a05e7db8 XINPUT1_3 0x0000000000400000 + f8cc5fe820 nvngx_dlssg 0x00000227189b0000 + e7650000 ntdll 0x00007ffa0f5c0000 + ffff8005f094bdc0 nvngx_dlssg 0x00000227189b0000 + 1a05e761e XINPUT1_3 0x0000000000400000 + 69219897 XINPUT1_3 0x0000000000400000 + 14d66060 nvngx_dlssg 0x00000227189b0000 + 1d5c0ef89477 nvngx_dlssg 0x00000227189b0000 + 173ca0378 XINPUT1_3 0x0000000000400000 + 5b5e100 nvngx_dlssg 0x00000227189b0000 + 1a03a3905 ntdll 0x00007ffa0f5c0000 + 1dc01cb3ff54157 nvngx_dlssg 0x00000227189b0000 + 173ca0378 ntdll 0x00007ffa0f5c0000 + ffff8005f0a3ffff nvngx_dlssg 0x00000227189b0000 + 1a01f6051</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>14488</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 165874 ntdll 0x00007ffa0f5c0000 + 75f3e KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>26608</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 165814 ntdll 0x00007ffa0f5c0000 + c30b KERNELBASE 0x00007ffa0c710000 + 3f2d8 AudioService 0x00007ff8f75e0000 + 22de9c AudioService 0x00007ff8f75e0000 + 22f326 AudioService 0x00007ff8f75e0000 + 220f27 AudioService 0x00007ff8f75e0000 + 22ebb3 AudioService 0x00007ff8f75e0000 + 5e4c57 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>21056</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 162d74 RPCRT4 0x00007ffa0ed00000 + 41344 RPCRT4 0x00007ffa0ed00000 + 407e6 RPCRT4 0x00007ffa0ed00000 + d7c9c RPCRT4 0x00007ffa0ed00000 + d75fd AUDIOSES 0x00007ff9f5b10000 + 501b0 AUDIOSES 0x00007ff9f5b10000 + 1caa3 AUDIOSES 0x00007ff9f5b10000 + 1c13c AUDIOSES 0x00007ff9f5b10000 + 1aaf4 AUDIOSES 0x00007ff9f5b10000 + 1a9cd AUDIOSES 0x00007ff9f5b10000 + 1a903 gameoverlayrenderer64 0x00007ff94b5b0000 + c8e51 AudioService 0x00007ff8f75e0000 + 2911bc AudioService 0x00007ff8f75e0000 + 28d446 AudioService 0x00007ff8f75e0000 + 288dce AudioService 0x00007ff8f75e0000 + 288832 AudioService 0x00007ff8f75e0000 + 1483de AudioService 0x00007ff8f75e0000 + 147f3e AudioService 0x00007ff8f75e0000 + 147331 AudioService 0x00007ff8f75e0000 + 3164a5 AudioService 0x00007ff8f75e0000 + 3130bf AudioService 0x00007ff8f75e0000 + 2ab363 AudioService 0x00007ff8f75e0000 + 2d589c AudioService 0x00007ff8f75e0000 + 2d546e AudioService 0x00007ff8f75e0000 + 22ebb3 AudioService 0x00007ff8f75e0000 + 5e4c57 KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>31712</ThreadID>
+				<ThreadName>Unknown</ThreadName>
+			</Thread>
+			<Thread>
+				<CallStack>ntdll 0x00007ffa0f5c0000 + 165874 ntdll 0x00007ffa0f5c0000 + 75f3e KERNEL32 0x00007ffa0ec30000 + 2e8d7 ntdll 0x00007ffa0f5c0000 + 8c53c</CallStack>
+				<IsCrashed>false</IsCrashed>
+				<Registers />
+				<ThreadID>30336</ThreadID>
+				<ThreadName>Unknown</ThreadName>
 			</Thread>
 		</Threads>
-		<TimeOfCrash>639035943130270000</TimeOfCrash>
+		<TimeOfCrash>639036005364350000</TimeOfCrash>
 		<bAllowToBeContacted>1</bAllowToBeContacted>
 		<CPUBrand>AMD Ryzen 7 7800X3D 8-Core Processor</CPUBrand>
 		<CrashReportClientVersion>1.0</CrashReportClientVersion>
-		<Modules>C:\Program Files\Epic Games\Launcher\Portal\Binaries\Win64\EpicGamesLauncher.exe
-C:\Program Files\Epic Games\Launcher\Engine\Binaries\ThirdParty\NVIDIA\GeForceNOW\Win64\GfnRuntimeSdk.dll
-C:\Program Files\Epic Games\Launcher\Engine\Binaries\ThirdParty\Windows\DirectX\x64\d3dcompiler_47.dll
-C:\Program Files\Epic Games\Launcher\Engine\Binaries\ThirdParty\CEF3\Win64\libcef.dll
-C:\Program Files\Epic Games\Launcher\Engine\Binaries\ThirdParty\CEF3\Win64\libEGL.dll
-C:\Program Files\Epic Games\Launcher\Engine\Binaries\ThirdParty\CEF3\Win64\libGLESv2.dll
-C:\Program Files\Epic Games\Launcher\Engine\Binaries\ThirdParty\CEF3\Win64\d3dcompiler_47.dll
-C:\Program Files\Epic Games\Launcher\Engine\Binaries\ThirdParty\CEF3\Win64\chrome_elf.dll
-C:\Program Files\Epic Games\Launcher\Engine\Binaries\ThirdParty\DbgHelp\dbghelp.dll
-C:\Program Files\Epic Games\Launcher\Portal\Binaries\Win64\msvcp140.dll
-C:\Program Files\Epic Games\Launcher\Portal\Binaries\Win64\VCRUNTIME140.dll
-C:\Program Files\Epic Games\Launcher\Portal\Binaries\Win64\VCRUNTIME140_1.dll</Modules>
+		<Modules>C:\Program Files (x86)\Steam\steamapps\common\MarvelRivals\MarvelGame\Engine\Plugins\Marketplace\Streamline\Binaries\ThirdParty\Win64\sl.common.dll
+C:\Program Files (x86)\Steam\steamapps\common\MarvelRivals\MarvelGame\Engine\Plugins\Marketplace\Streamline\Binaries\ThirdParty\Win64\nvngx_dlssg.dll
+C:\Program Files (x86)\Steam\steamapps\common\MarvelRivals\MarvelGame\Marvel\Binaries\Win64\Marvel-Win64-Shipping.exe
+C:\Program Files (x86)\Steam\steamapps\common\MarvelRivals\MarvelGame\Marvel\Binaries\Win64\GfnRuntimeSdk.dll
+C:\Program Files (x86)\Steam\steamapps\common\MarvelRivals\MarvelGame\Marvel\Binaries\Win64\NtUniSdkQrcode.dll
+C:\Program Files (x86)\Steam\steamapps\common\MarvelRivals\MarvelGame\Marvel\Binaries\Win64\NtUniSdkRoost.dll
+C:\Program Files (x86)\Steam\steamapps\common\MarvelRivals\MarvelGame\Marvel\Binaries\Win64\NtUniSdkProtocol.dll
+C:\Program Files (x86)\Steam\steamapps\common\MarvelRivals\MarvelGame\Marvel\Binaries\Win64\pharos.dll
+C:\Program Files (x86)\Steam\steamapps\common\MarvelRivals\MarvelGame\Marvel\Binaries\Win64\NtUniSdkPharos.DLL
+C:\Program Files (x86)\Steam\steamapps\common\MarvelRivals\MarvelGame\Marvel\Binaries\Win64\NtUniSdkNgWebview.DLL
+C:\Program Files (x86)\Steam\steamapps\common\MarvelRivals\MarvelGame\Marvel\Binaries\Win64\libiconv.dll
+C:\Program Files (x86)\Steam\steamapps\common\MarvelRivals\MarvelGame\Marvel\Binaries\Win64\opencv_world490.dll
+C:\Program Files (x86)\Steam\steamapps\common\MarvelRivals\MarvelGame\Marvel\Binaries\Win64\libzbar64-0.dll
+C:\Program Files (x86)\Steam\steamapps\common\MarvelRivals\MarvelGame\Marvel\Binaries\Win64\NtQRCode.dll
+C:\Program Files (x86)\Steam\steamapps\common\MarvelRivals\MarvelGame\Marvel\Binaries\Win64\NtUniSdkShare.DLL
+C:\Program Files (x86)\Steam\steamapps\common\MarvelRivals\MarvelGame\Marvel\Binaries\Win64\NtUniSdkNgGfn.dll
+C:\Program Files (x86)\Steam\steamapps\common\MarvelRivals\MarvelGame\Marvel\Binaries\Win64\NtUniSdkNgController.DLL
+C:\Program Files (x86)\Steam\steamapps\common\MarvelRivals\MarvelGame\Marvel\Binaries\Win64\NtUniSdkNgConsentManager.dll
+C:\Program Files (x86)\Steam\steamapps\common\MarvelRivals\MarvelGame\Marvel\Binaries\Win64\webview_support_helper.dll
+C:\Program Files (x86)\Steam\steamapps\common\MarvelRivals\MarvelGame\Marvel\Binaries\Win64\NtUniSdkGMBridge.DLL
+C:\Program Files (x86)\Steam\steamapps\common\MarvelRivals\MarvelGame\Marvel\Binaries\Win64\discord_partner_sdk.dll
+C:\Program Files (x86)\Steam\steamapps\common\MarvelRivals\MarvelGame\Marvel\Binaries\Win64\NtUniSdkDiscordSlayer.dll
+C:\Program Files (x86)\Steam\steamapps\common\MarvelRivals\MarvelGame\Marvel\Binaries\Win64\NtUniSdkNgBindPassport.DLL
+C:\Program Files (x86)\Steam\steamapps\common\MarvelRivals\MarvelGame\Marvel\Binaries\Win64\NtUniSdkAdsEventReporter.dll
+C:\Program Files (x86)\Steam\steamapps\common\MarvelRivals\MarvelGame\Marvel\Binaries\Win64\NtUniSdkSteam.DLL
+C:\Program Files (x86)\Steam\steamapps\common\MarvelRivals\MarvelGame\Engine\Binaries\ThirdParty\Vorbis\Win64\VS2015\libvorbis_64.dll
+C:\Program Files (x86)\Steam\steamapps\common\MarvelRivals\MarvelGame\Engine\Plugins\Marketplace\XeSS\Binaries\ThirdParty\Win64\libxess_fg.dll
+C:\Program Files (x86)\Steam\steamapps\common\MarvelRivals\MarvelGame\Engine\Plugins\Marketplace\XeSS\Binaries\ThirdParty\Win64\libxess.dll
+C:\Program Files (x86)\Steam\steamapps\common\MarvelRivals\MarvelGame\Engine\Plugins\Marketplace\DLSS\Binaries\ThirdParty\Win64\nvngx_dlssd.dll
+C:\Program Files (x86)\Steam\steamapps\common\MarvelRivals\MarvelGame\Engine\Plugins\Marketplace\DLSS\Binaries\ThirdParty\Win64\nvngx_dlss.dll
+C:\Program Files (x86)\Steam\steamapps\common\MarvelRivals\MarvelGame\Marvel\Binaries\Win64\amd_fidelityfx_dx12.dll
+C:\Program Files (x86)\Steam\steamapps\common\MarvelRivals\MarvelGame\Engine\Binaries\Win64\EOSSDK-Win64-Shipping.dll
+C:\Program Files (x86)\Steam\steamapps\common\MarvelRivals\MarvelGame\Marvel\Binaries\Win64\NtUniSdkRoostX.dll
+C:\Program Files (x86)\Steam\steamapps\common\MarvelRivals\MarvelGame\Marvel\Binaries\Win64\libenvsdk.dll
+C:\Program Files (x86)\Steam\steamapps\common\MarvelRivals\MarvelGame\Engine\Binaries\ThirdParty\Windows\XAudio2_9\x64\xaudio2_9redist.dll
+C:\Program Files (x86)\Steam\steamapps\common\MarvelRivals\MarvelGame\Engine\Binaries\ThirdParty\Ogg\Win64\VS2015\libogg_64.dll
+C:\Program Files (x86)\Steam\steamapps\common\MarvelRivals\MarvelGame\Engine\Binaries\ThirdParty\Steamworks\Steamv153\Win64\steam_api64.dll
+C:\Program Files (x86)\Steam\steamapps\common\MarvelRivals\MarvelGame\Engine\Plugins\Marketplace\Streamline\Binaries\ThirdParty\Win64\nvngx_deepdvc.dll
+C:\Program Files (x86)\Steam\steamapps\common\MarvelRivals\MarvelGame\Marvel\Binaries\Win64\ccmini\x64\AudioService.dll
+C:\Program Files (x86)\Steam\steamapps\common\MarvelRivals\MarvelGame\Marvel\Binaries\Win64\NgSocialNet.dll
+C:\Program Files (x86)\Steam\steamapps\common\MarvelRivals\MarvelGame\Engine\Binaries\ThirdParty\NVIDIA\NVaftermath\Win64\GFSDK_Aftermath_Lib.x64.dll
+C:\Program Files (x86)\Steam\steamapps\common\MarvelRivals\MarvelGame\Engine\Binaries\ThirdParty\DbgHelp\dbghelp.dll
+C:\Program Files (x86)\Steam\steamapps\common\MarvelRivals\MarvelGame\Marvel\Binaries\Win64\NtUniSdkBase.dll
+C:\Program Files (x86)\Steam\steamapps\common\MarvelRivals\MarvelGame\Marvel\Binaries\Win64\CrashHunter_PC3.dll
+C:\Program Files (x86)\Steam\steamapps\common\MarvelRivals\MarvelGame\Engine\Plugins\Marketplace\Streamline\Binaries\ThirdParty\Win64\sl.interposer.dll
+C:\Program Files (x86)\Steam\steamapps\common\MarvelRivals\MarvelGame\Engine\Plugins\Marketplace\XeSS\Binaries\ThirdParty\Win64\libxell.dll
+C:\Program Files (x86)\Steam\steamapps\common\MarvelRivals\MarvelGame\Engine\Plugins\Marketplace\Streamline\Binaries\ThirdParty\Win64\sl.reflex.dll
+C:\Program Files (x86)\Steam\steamapps\common\MarvelRivals\MarvelGame\Engine\Binaries\ThirdParty\NVIDIA\GPUDirect\Win64\dvp.dll
+C:\Program Files (x86)\Steam\steamapps\common\MarvelRivals\MarvelGame\Marvel\Binaries\Win64\steam_api64.dll
+C:\Program Files (x86)\Steam\steamapps\common\MarvelRivals\MarvelGame\Engine\Plugins\Marketplace\Streamline\Binaries\ThirdParty\Win64\sl.pcl.dll
+C:\Program Files (x86)\Steam\steamapps\common\MarvelRivals\MarvelGame\Engine\Binaries\ThirdParty\Vorbis\Win64\VS2015\libvorbisfile_64.dll
+C:\Program Files (x86)\Steam\steamapps\common\MarvelRivals\MarvelGame\Engine\Binaries\ThirdParty\Windows\WinPixEventRuntime\x64\WinPixEventRuntime.dll
+C:\Program Files (x86)\Steam\steamapps\common\MarvelRivals\MarvelGame\Marvel\Binaries\Win64\ccmini\x64\cclibdll.dll</Modules>
 	</RuntimeProperties>
 	<PlatformProperties>
 		<PlatformIsRunningWindows>1</PlatformIsRunningWindows>
-		<PlatformIsRunningWine>false</PlatformIsRunningWine>
 		<IsRunningOnBattery>false</IsRunningOnBattery>
-		<DriveStats.Project.Name>C:/Program Files/Epic Games/Launcher/Portal/Binaries/Win64/</DriveStats.Project.Name>
-		<DriveStats.Project.Type>NVMe</DriveStats.Project.Type>
-		<DriveStats.Project.FreeSpaceKb>1099170232</DriveStats.Project.FreeSpaceKb>
-		<DriveStats.PersistentDownload.Name>C:/Users/memes/AppData/Local/EpicGamesLauncher/Saved/PersistentDownloadDir</DriveStats.PersistentDownload.Name>
-		<DriveStats.PersistentDownload.Type>NVMe</DriveStats.PersistentDownload.Type>
-		<DriveStats.PersistentDownload.FreeSpaceKb>1099170232</DriveStats.PersistentDownload.FreeSpaceKb>
 		<PlatformCallbackResult>0</PlatformCallbackResult>
 		<CrashTrigger>0</CrashTrigger>
 	</PlatformProperties>
 	<EngineData>
-</EngineData>
+		<MatchingDPStatus>WindowsNo errors</MatchingDPStatus>
+		<RHI.IntegratedGPU>false</RHI.IntegratedGPU>
+		<RHI.DriverDenylisted>false</RHI.DriverDenylisted>
+		<RHI.D3DDebug>false</RHI.D3DDebug>
+		<RHI.Breadcrumbs>false</RHI.Breadcrumbs>
+		<RHI.DRED>false</RHI.DRED>
+		<RHI.DREDMarkersOnly>true</RHI.DREDMarkersOnly>
+		<RHI.DREDContext>false</RHI.DREDContext>
+		<RHI.Aftermath>false</RHI.Aftermath>
+		<RHI.RHIName>D3D12</RHI.RHIName>
+		<RHI.AdapterName>NVIDIA GeForce RTX 4070</RHI.AdapterName>
+		<RHI.UserDriverVersion>591.74</RHI.UserDriverVersion>
+		<RHI.InternalDriverVersion>32.0.15.9174</RHI.InternalDriverVersion>
+		<RHI.DriverDate>12-30-2025</RHI.DriverDate>
+		<RHI.FeatureLevel>SM6</RHI.FeatureLevel>
+		<RHI.GPUVendor>NVIDIA</RHI.GPUVendor>
+		<RHI.DeviceId>2786</RHI.DeviceId>
+		<DeviceProfile.Name>Windows</DeviceProfile.Name>
+		<Platform.AppHasFocus>true</Platform.AppHasFocus>
+		<RHI.DREDHasBreadcrumbData>true</RHI.DREDHasBreadcrumbData>
+		<RHI.DREDHasPageFaultData>false</RHI.DREDHasPageFaultData>
+	</EngineData>
 	<GameData>
-</GameData>
+		<conditions>{&quot;env_type&quot;:[&quot;shipping&quot;],&quot;launcher&quot;:[&quot;YYP@&quot;],&quot;app_channel&quot;:[&quot;x20naxx2gb@steam&quot;],&quot;branch&quot;:[&quot;S5.5_release&quot;]}</conditions>
+	</GameData>
 </FGenericCrashContext>

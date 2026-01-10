@@ -1,0 +1,14 @@
+﻿{
+	"ue_version": "5.3.2-2809676+++depot_marvel+S5.5_release",
+	"error_code": "DXGI_ERROR_DEVICE_REMOVED with Reason: DXGI_ERROR_DEVICE_HUNG",
+	"type": "Dred",
+	"content": "DRED: Commandlist FD3D12CommandList (GPU 0) on CommandQueue 3D Queue (GPU 0), 3 completed of 190\nOp: 0, Unknown Op\nOp: 1, EndEvent\nOp: 2, BeginEvent [ClearDepthStencil(CustomDepth) 1716x968] - LAST COMPLETED\nOp: 3, EndEvent\nOp: 4, BeginEvent [CustomDepth Parallel(View0)]\nOp: 5, EndEvent\nOp: 6, BeginEvent [LightCompositionTasks_PreLighting]\nOp: 7, BeginEvent [AmbientOcclusionSetup 858x483]\nOp: 8, EndEvent\nOp: 9, BeginEvent [AmbientOcclusionPS 858x483 SetupAsInput=1 Upsample=0 ShaderQuality=3]\nOp: 10, EndEvent\nOp: 11, BeginEvent [AmbientOcclusionPS 1716x965 SetupAsInput=0 Upsample=1 ShaderQuality=3]\nOp: 12, EndEvent\nOp: 13, EndEvent\nOp: 14, BeginEvent [ClearStencil (SceneDepthZ)]\nOp: 15, EndEvent\nOp: 16, BeginEvent [Compute low resolution mask.]\nOp: 17, BeginEvent [DownSample Mask (429 x 242)]\nOp: 18, EndEvent\nOp: 19, BeginEvent [Dilated Mask (429 x 242)]\nOp: 20, EndEvent\nOp: 21, EndEvent\nOp: 22, BeginEvent [DiffuseIndirectAndAO]\nOp: 23, BeginEvent [DiffuseIndirectComposite(DiffuseIndirect=Disabled ApplyAOToSceneColor) 1716x965]\nDRED: No PageFault data.\n",
+	"extra_info": [
+		{
+			"Aftermath": ""
+		},
+		{
+			"BreadCrumbs": "[GPUBreadCrumb]\t3D Queue 0\n[GPUBreadCrumb]\tCopy Queue 0\n[GPUBreadCrumb]\tCompute Queue 0\n"
+		}
+	]
+}
